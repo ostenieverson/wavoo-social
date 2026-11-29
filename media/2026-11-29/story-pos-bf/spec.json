@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-11-29/story-pos-bf",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Domingo pós-Black Friday ☕",
+   "titulo": "O que ==mais pesou== no seu atendimento essa semana?",
+   "texto": "1 = responder todo mundo a tempo\n2 = cliente que perguntou e sumiu\n3 = conversa em vários canais\n4 = outra, me conta\nResponde esse story com o número 👇"
+  }
+ ]
+}
