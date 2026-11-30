@@ -1,0 +1,2 @@
+Story 1 (09:00): pergunta com resposta pela barra nativa (1/2/3). Sem sticker.
+Story 2 (13:00): chamada para o carrossel do feed. Sem sticker. Se postar pelo app, pode adicionar o sticker "Link"/repost do post do feed.

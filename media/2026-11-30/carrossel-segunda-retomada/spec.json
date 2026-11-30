@@ -1,0 +1,71 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-11-30/carrossel-segunda-retomada",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01.png",
+   "selo": "Segunda depois\nda Black Friday",
+   "titulo": "Quem não comprou ==ainda está aqui==",
+   "texto": "A lista de clientes que ficou no seu WhatsApp. E o que fazer com ela hoje."
+  },
+  {
+   "layout": "texto",
+   "imagem": "img02.png",
+   "numero_etapa": "01",
+   "titulo": "Perguntou. ==Não fechou.==",
+   "texto": "Preço, tamanho, frete... e sumiu. **Isso não é um não. É um ainda não.**",
+   "notificacoes": [
+    {"app": "Instagram", "nome": "Carol", "texto": "Ainda tem o vestido azul no M?", "hora": "sex"},
+    {"app": "WhatsApp", "nome": "Fernanda", "texto": "Quanto fica o frete pra Osasco?", "hora": "sex"},
+    {"app": "Instagram", "nome": "@lu.ribeiro", "texto": "comentou: tem no P? 😍", "hora": "sáb"}
+   ]
+  },
+  {
+   "layout": "chat",
+   "titulo": "Uma mensagem ==reabre a conversa==",
+   "contato": "Carol · Instagram",
+   "mensagens": [
+    {"de": "cliente", "texto": "Ainda tem o vestido azul no M? 😍", "hora": "sex 09:12"},
+    {"de": "empresa", "texto": "Oi Carol! Na sexta você perguntou do vestido azul no M e eu demorei 🙏 Separei um pra você até quarta. Quer?", "hora": "seg 09:40"},
+    {"de": "cliente", "texto": "Sério? Passo aí amanhã!", "hora": "seg 09:52"}
+   ]
+  },
+  {
+   "layout": "lista",
+   "tema": "claro",
+   "titulo": "Como chamar de novo: ==4 passos==",
+   "itens": [
+    "Liste **quem perguntou e não fechou**: Direct, WhatsApp e comentários",
+    "Comece por quem perguntou **preço, tamanho ou frete**",
+    "Mensagem curta, **com o nome e o produto** que a pessoa queria",
+    "Sem resposta? **Mais um toque em 2 dias**. Depois, encerre com gentileza"
+   ]
+  },
+  {
+   "layout": "texto",
+   "imagem": "img03.png",
+   "numero_etapa": "02",
+   "titulo": "Nada de ==\"oi, sumida\"==",
+   "texto": "Mensagem genérica parece disparo. **Cite o que a pessoa perguntou: mostra que você lembrou dela.**"
+  },
+  {
+   "layout": "comparacao",
+   "tema": "claro",
+   "titulo": "Na próxima, ==ninguém se perde==",
+   "antes": {"titulo": "Hoje", "itens": ["Perguntas em vários celulares", "Ninguém sabe quem ficou sem resposta", "Retomar depende de lembrar"]},
+   "depois": {"titulo": "WavooAI", "itens": ["WhatsApp e Instagram numa caixa só", "Cada conversa com um responsável", "Retomada automática em 2h, 2 e 7 dias*"]},
+   "texto": "Vários canais e equipe: a partir do Grow. *Retomada automática: Scale e Elite."
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04.png",
+   "titulo": "Essa lista ==vale venda==",
+   "texto": "Quer as mensagens prontas para chamar de novo quem sumiu?",
+   "palavra": "GUIA",
+   "canal": "comentario",
+   "acao": "que eu te mando o guia grátis no Direct"
+  }
+ ]
+}

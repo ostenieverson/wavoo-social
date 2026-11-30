@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-11-30/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Bom dia, segunda ☕",
+   "titulo": "Quantos clientes ==perguntaram e não compraram==?",
+   "texto": "Na Black Friday, aí na sua loja:\n1 = poucos, dá pra contar\n2 = uns 10 ou 20\n3 = perdi a conta\nResponde esse story com o número 👇"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Novo no feed",
+   "titulo": "Quem não comprou ==ainda está aqui==",
+   "texto": "4 passos para chamar de novo quem perguntou na Black Friday e sumiu. Salva o post e manda pra quem cuida das vendas 👇"
+  }
+ ]
+}
