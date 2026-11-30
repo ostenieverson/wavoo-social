@@ -527,6 +527,28 @@
    "pasta": "media/2026-11-29/story-pos-bf",
    "postiz_id": "cmx1o87wc003n1m7egqowwjx4",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-11-30",
+   "formato": "carrossel",
+   "pilar": "ATRAIR",
+   "tema": "Segunda pós-Black Friday: retomar quem perguntou e não comprou (continuação da Bia, 26/11) — 4 passos, nada de \"oi, sumida\", caixa única + retomada automática (Scale/Elite)",
+   "gancho": "Quem não comprou ainda está aqui",
+   "palavra_chave": "GUIA",
+   "pasta": "media/2026-11-30/carrossel-segunda-retomada",
+   "postiz_id": "cmx33q091003p1m7em9a18oma",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-11-30",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Pergunta 1/2/3: quantos clientes perguntaram e não compraram na Black Friday + repost do carrossel",
+   "gancho": "Quantos clientes perguntaram e não compraram?",
+   "palavra_chave": null,
+   "pasta": "media/2026-11-30/stories",
+   "postiz_id": "cmx33q09i003q1m7eu69q0oo5, cmx33q09v003r1m7eb859af0l",
+   "status": "rascunho"
   }
  ]
 }
