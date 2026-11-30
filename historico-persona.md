@@ -17,3 +17,11 @@ Registro dos temas já roteirizados para o perfil pessoal, para não repetir pau
 - Sex 27/11 · CONSTRUÇÃO · O arquivo de instruções (CLAUDE.md) que faz o agente entender o projeto · CTA: BRIEFING (modelo do arquivo)
 - Dom 29/11 · LIÇÃO DE FUNDADOR · 24 anos de código: o erro de construir antes de alguém pedir · CTA: salvar
 - Reserva · OPERAÇÃO · O follow-up que ninguém faz: "perguntou o preço e sumiu" (Wavoo como bastidor) · CTA: mandar pra alguém
+
+## Semana de 30/11/2026
+
+- Seg 30/11 · REAÇÃO IA · Agentes já estão comprando no lugar do cliente (Cyber Week 26–29/11: pedidos por agente 113x 2025, dados Forter; Meta Muse UK 28/11; OpenAI Dots no Plus 28/11) · CTA: COMPRA
+- Qua 02/12 · BASTIDOR ZEVIAPHARMA · O que eu não posso falar do meu próprio suplemento (alegação ANVISA, sem promessa) · CTA: REGRA (parte 2: escolha de fornecedor)
+- Sex 04/12 · FAMÍLIA E ROTINA · Eu fecho o notebook, o time de agentes continua (fila antes de ir pra casa) · CTA: mandar pra alguém
+- Dom 06/12 · FÉ E PROPÓSITO · O que servir adolescentes (Teens que Clamam) me ensinou sobre liderar · CTA: salvar
+- Reserva · CONSTRUÇÃO · Revisando o trabalho do agente: os 3 pontos que eu olho · CTA: REVISÃO (parte 2: revisão completa)
