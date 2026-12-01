@@ -1,0 +1,147 @@
+{
+ "formato": "narrado",
+ "saida": "media/2026-12-01/reel-matricula",
+ "acelerar": 1.12,
+ "cenas": [
+  {
+   "tipo": "frase",
+   "fala": "Dezembro é mês de matrícula. E sua vaga se perde no **WhatsApp**.",
+   "linhas": [
+    "Dezembro é",
+    "mês de matrícula.",
+    "Sua vaga",
+    "se perde no",
+    "==WhatsApp.=="
+   ]
+  },
+  {
+   "tipo": "notifs",
+   "fala": "Vaga, mensalidade, horário de visita… tudo chegando no **mesmo celular**.",
+   "titulo": "Tudo no\n==mesmo celular.==",
+   "itens": [
+    {
+     "app": "WhatsApp",
+     "nome": "Camila",
+     "texto": "Ainda tem vaga no integral pra 2027?",
+     "hora": "agora"
+    },
+    {
+     "app": "Instagram",
+     "nome": "@ana.paula",
+     "texto": "Qual o valor da mensalidade?",
+     "hora": "4 min"
+    },
+    {
+     "app": "Site",
+     "nome": "Visitante",
+     "texto": "Dá pra agendar uma visita?",
+     "hora": "12 min"
+    }
+   ]
+  },
+  {
+   "tipo": "chat",
+   "fala": "A mãe pergunta à noite, ninguém responde, e ela **matricula em outra escola**.",
+   "nome": "Camila",
+   "status": "online",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Ainda tem vaga no integral pra 2027? 🙏",
+     "hora": "21:14"
+    },
+    {
+     "de": "cliente",
+     "texto": "Queria agendar uma visita essa semana",
+     "hora": "21:15"
+    },
+    {
+     "de": "cliente",
+     "texto": "Obrigada, já fechamos em outra escola.",
+     "hora": "16:40"
+    }
+   ],
+   "rodape": "Resposta no dia seguinte · vaga perdida"
+  },
+  {
+   "tipo": "inbox",
+   "fala": "No WavooAI, WhatsApp, Instagram e chat do site caem numa **caixa só**.",
+   "titulo": "Caixa de entrada",
+   "destaque": 0,
+   "conversas": [
+    {
+     "canal": "WhatsApp",
+     "nome": "Camila",
+     "texto": "Ainda tem vaga no integral pra 2027?",
+     "tempo": "agora",
+     "nao_lidas": 1
+    },
+    {
+     "canal": "Instagram",
+     "nome": "@ana.paula",
+     "texto": "Qual o valor da mensalidade?",
+     "tempo": "4 min",
+     "nao_lidas": 1
+    },
+    {
+     "canal": "Site",
+     "nome": "Visitante",
+     "texto": "Dá pra agendar uma visita?",
+     "tempo": "12 min",
+     "nao_lidas": 1
+    }
+   ]
+  },
+  {
+   "tipo": "kanban",
+   "fala": "Cada família vira um **card no funil**: interessado, visita, matriculado.",
+   "colunas": [
+    "Interessado",
+    "Visita",
+    "Matriculado"
+   ],
+   "cards": [
+    {
+     "titulo": "Camila",
+     "sub": "Integral 2027",
+     "coluna": 0
+    },
+    {
+     "titulo": "@ana.paula",
+     "sub": "Mensalidade",
+     "coluna": 0
+    },
+    {
+     "titulo": "Visitante",
+     "sub": "Agendar visita",
+     "coluna": 1
+    }
+   ],
+   "move": {
+    "card": 0,
+    "colunas": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "tipo": "frase",
+   "fala": "E o relatório mostra quanto tempo cada família esperou pela **primeira resposta**.",
+   "kicker": "Relatórios em tempo real",
+   "linhas": [
+    "Quanto tempo",
+    "a família",
+    "==esperou?=="
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Comenta **AGENTE** que eu te mostro no Direct como funciona.",
+   "titulo": "Nenhuma família\nsem resposta",
+   "palavra": "AGENTE",
+   "canal": "comentario",
+   "texto": "Te mostro como funciona no Direct 📩"
+  }
+ ]
+}

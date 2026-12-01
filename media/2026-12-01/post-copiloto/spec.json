@@ -1,0 +1,19 @@
+{
+ "formato": "post",
+ "tema": "escuro",
+ "saida": "media/2026-12-01/post-copiloto",
+ "slides": [
+  {
+   "layout": "chat",
+   "imagem": "img01.png",
+   "selo": "Resposta pronta.\nVocê só revisa.",
+   "titulo": "A IA ==sugere.== Você envia.",
+   "contato": "Paula · Entrega",
+   "mensagens": [
+    {"de": "cliente", "texto": "Oi! Vocês entregam no meu bairro? Qual o prazo?", "hora": "14:02"},
+    {"de": "sistema", "texto": "✨ Nexus IA sugeriu uma resposta"},
+    {"de": "empresa", "texto": "Entregamos, sim! 😊 Me passa seu CEP que eu confirmo o prazo certinho.", "hora": "14:02"}
+   ]
+  }
+ ]
+}

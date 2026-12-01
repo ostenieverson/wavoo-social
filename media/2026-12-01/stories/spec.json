@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-01/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Bom dia, terça ☕",
+   "titulo": "Quantas vezes por dia você digita a ==mesma resposta?==",
+   "texto": "1 = menos de 5\n2 = de 5 a 20\n3 = perdi a conta\nResponde esse story com o número 👇"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Novo no feed",
+   "titulo": "A IA ==sugere.== Você envia.",
+   "texto": "Toca no post e manda pra quem responde seus clientes 👇"
+  }
+ ]
+}
