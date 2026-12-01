@@ -549,6 +549,39 @@
    "pasta": "media/2026-11-30/stories",
    "postiz_id": "cmx33q09i003q1m7eu69q0oo5, cmx33q09v003r1m7eb859af0l",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-01",
+   "formato": "post",
+   "pilar": "PROVAR",
+   "tema": "Nexus IA copiloto: sugere a resposta ao lado da conversa, atendente revisa e envia (Scale/Elite)",
+   "gancho": "A IA sugere. Você envia.",
+   "palavra_chave": "AGENTE",
+   "pasta": "media/2026-12-01/post-copiloto",
+   "postiz_id": "cmx4jjuuf003v1m7ek8fvjdnb",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-01",
+   "formato": "reel-narrado",
+   "pilar": "ATRAIR",
+   "tema": "Série por segmento — escola/curso: dezembro é mês de matrícula; mãe pergunta vaga à noite, ninguém responde, matricula em outra escola; caixa única, funil interessado→visita→matriculado, relatório de 1ª resposta (voz Charon, trilha Quantum Leap (Instrumental))",
+   "gancho": "Dezembro é mês de matrícula. Sua vaga se perde no WhatsApp.",
+   "palavra_chave": "AGENTE",
+   "pasta": "media/2026-12-01/reel-matricula",
+   "postiz_id": "cmx4jjuv4003w1m7e7u3xg3fo",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-01",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Pergunta 1/2/3: quantas vezes por dia você digita a mesma resposta + repost do post do copiloto",
+   "gancho": "Quantas vezes por dia você digita a mesma resposta?",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-01/stories",
+   "postiz_id": "cmx4jjuvq003x1m7ei3duawb7, cmx4jjuwb003y1m7exowf047u",
+   "status": "rascunho"
   }
  ]
 }
