@@ -582,6 +582,26 @@
    "pasta": "media/2026-12-01/stories",
    "postiz_id": "cmx4jjuvq003x1m7ei3duawb7, cmx4jjuwb003y1m7exowf047u",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-02",
+   "formato": "carrossel",
+   "pilar": "SUPORTE",
+   "tema": "Segmentar atendimento entre leads e clientes (atributo de contato, etiquetas, equipes e regras, respostas rápidas por perfil) — repete o post do blog 'Como segmentar o atendimento entre leads e clientes'; sem fotos IA (OpenAI sem créditos)",
+   "gancho": "Lead e cliente na mesma fila?",
+   "palavra_chave": "AGENTE",
+   "pasta": "media/2026-12-02/carrossel-lead-ou-cliente",
+   "postiz_id": "cmx5z2zz500431m7e8unfa9ne"
+  },
+  {
+   "data": "2026-12-02",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Pergunta 1/2/3: você sabe na hora se é lead ou cliente + repost do carrossel + dica crie 3 etiquetas hoje",
+   "gancho": "Chegou mensagem. Você sabe na hora se é lead ou cliente?",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-02/stories",
+   "postiz_id": "cmx5z2zzk00441m7edaqlbyjw, cmx5z2zzx00451m7e2zfy3o27, cmx5z300a00461m7ecqzc9bae"
   }
  ]
 }
