@@ -1,0 +1,111 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-02/carrossel-lead-ou-cliente",
+ "slides": [
+  {
+   "layout": "capa",
+   "selo": "Salve antes\nde responder",
+   "titulo": "Lead e cliente na ==mesma fila?==",
+   "texto": "Cada um precisa de um atendimento diferente.",
+   "notificacoes": [
+    {
+     "app": "WhatsApp",
+     "nome": "Contato novo",
+     "texto": "Oi, quanto fica o orçamento?",
+     "hora": "agora"
+    },
+    {
+     "app": "WhatsApp",
+     "nome": "Cliente · pedido de ontem",
+     "texto": "Meu pedido ainda não chegou",
+     "hora": "agora"
+    }
+   ]
+  },
+  {
+   "layout": "chat",
+   "titulo": "Resposta ==genérica==",
+   "contato": "Cliente · pedido de ontem",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Oi, meu pedido de ontem ainda não chegou",
+     "hora": "09:12"
+    },
+    {
+     "de": "empresa",
+     "texto": "Oi! Que bom seu interesse 😊 Quer conhecer nossos produtos?",
+     "hora": "09:40"
+    },
+    {
+     "de": "cliente",
+     "texto": "Eu já comprei. Quero saber do pedido.",
+     "hora": "09:41"
+    },
+    {
+     "de": "sistema",
+     "texto": "Cliente tratado como lead"
+    }
+   ]
+  },
+  {
+   "layout": "comparacao",
+   "tema": "claro",
+   "titulo": "Querem coisas ==diferentes==",
+   "antes": {
+    "titulo": "Lead",
+    "itens": [
+     "Está decidindo",
+     "Quer informação e clareza",
+     "Precisa confiar em você"
+    ]
+   },
+   "depois": {
+    "titulo": "Cliente",
+    "itens": [
+     "Já comprou",
+     "Quer agilidade",
+     "Quer resolver sem repetir tudo"
+    ]
+   }
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": "01",
+   "titulo": "Crie um ==atributo== de contato",
+   "texto": "Um campo como **Tipo de contato** ou **Status no funil**, preenchido pela equipe ou por integração.",
+   "tema": "escuro"
+  },
+  {
+   "layout": "texto",
+   "tema": "azul",
+   "numero_etapa": "02",
+   "titulo": "Use ==etiquetas== visíveis",
+   "texto": "**Lead**, **Cliente ativo**, **Pós-venda**. Quem abre a conversa já sabe com quem está falando."
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": "03",
+   "titulo": "Cada um no ==time certo==",
+   "texto": "Com **equipes** e **regras de automação**, lead vai para o comercial e cliente vai para o suporte.",
+   "tema": "escuro"
+  },
+  {
+   "layout": "texto",
+   "tema": "claro",
+   "numero_etapa": "04",
+   "titulo": "Respostas rápidas ==por perfil==",
+   "texto": "Um modelo para quem está decidindo, outro para quem já comprou. Ninguém precisa repetir informação."
+  },
+  {
+   "layout": "cta",
+   "titulo": "Cada contato com ==contexto==",
+   "texto": "Quer ver como isso fica no WavooAI?",
+   "palavra": "AGENTE",
+   "canal": "comentario",
+   "acao": "que eu te mando no Direct",
+   "tema": "azul"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-02/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "kicker": "Bom dia, quarta ☕",
+   "titulo": "Chegou mensagem. Você sabe ==na hora== se é lead ou cliente?",
+   "texto": "1 = sei na hora\n2 = às vezes\n3 = só depois de perguntar\nResponde esse story com o número 👇"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Novo no feed",
+   "titulo": "Lead e cliente ==não são== a mesma conversa.",
+   "texto": "4 jeitos de separar no atendimento. Toca no post e salva 👇"
+  },
+  {
+   "layout": "frase",
+   "tema": "claro",
+   "kicker": "Dica de 2 minutos",
+   "titulo": "Crie ==3 etiquetas== hoje",
+   "texto": "**Lead** · **Cliente ativo** · **Pós-venda**\nAmanhã cedo, quem abrir a conversa já sabe com quem está falando."
+  }
+ ]
+}
