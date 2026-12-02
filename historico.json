@@ -591,7 +591,8 @@
    "gancho": "Lead e cliente na mesma fila?",
    "palavra_chave": "AGENTE",
    "pasta": "media/2026-12-02/carrossel-lead-ou-cliente",
-   "postiz_id": "cmx5z2zz500431m7e8unfa9ne"
+   "postiz_id": "cmx5z2zz500431m7e8unfa9ne",
+   "status": "rascunho"
   },
   {
    "data": "2026-12-02",
@@ -601,7 +602,8 @@
    "gancho": "Chegou mensagem. Você sabe na hora se é lead ou cliente?",
    "palavra_chave": null,
    "pasta": "media/2026-12-02/stories",
-   "postiz_id": "cmx5z2zzk00441m7edaqlbyjw, cmx5z2zzx00451m7e2zfy3o27, cmx5z300a00461m7ecqzc9bae"
+   "postiz_id": "cmx5z2zzk00441m7edaqlbyjw, cmx5z2zzx00451m7e2zfy3o27, cmx5z300a00461m7ecqzc9bae",
+   "status": "rascunho"
   }
  ]
 }
