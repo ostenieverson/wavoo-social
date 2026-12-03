@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-03/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Bom dia, quinta ☕",
+   "titulo": "Quem responde ==\"chega antes do Natal?\"== aí?",
+   "texto": "1 = eu mesmo\n2 = cada vendedor no seu celular\n3 = uma caixa compartilhada\nResponde esse story com o número 👇"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Novo no feed",
+   "titulo": "A cliente perguntou o prazo. ==Cada um respondeu uma coisa.==",
+   "texto": "A história da Lu e 4 ajustes antes do Natal. Toca no post e salva 👇"
+  }
+ ]
+}

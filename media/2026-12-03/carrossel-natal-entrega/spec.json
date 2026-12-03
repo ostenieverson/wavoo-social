@@ -1,0 +1,76 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-03/carrossel-natal-entrega",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01.png",
+   "selo": "Pedido\nde Natal",
+   "titulo": "\"Chega ==antes do Natal?==\"",
+   "texto": "A história da Lu, dona de uma loja de presentes."
+  },
+  {
+   "layout": "texto",
+   "imagem": "img02.png",
+   "numero_etapa": "01",
+   "titulo": "Dezembro: o celular ==não para==",
+   "texto": "Pedido, prazo, frete. **Três pessoas respondendo, cada uma do próprio celular.**",
+   "notificacoes": [
+    {"app": "WhatsApp", "nome": "Renata", "texto": "Meu pedido chega antes do dia 24?", "hora": "10:02"},
+    {"app": "Instagram", "nome": "@carla.m", "texto": "Faz embrulho pra presente?", "hora": "10:05"},
+    {"app": "WhatsApp", "nome": "Diego", "texto": "Qual o frete pra Campinas?", "hora": "10:07"}
+   ]
+  },
+  {
+   "layout": "chat",
+   "titulo": "Cada um ==prometeu uma coisa==",
+   "contato": "Renata · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Meu pedido chega antes do dia 24?", "hora": "10:02"},
+    {"de": "empresa", "texto": "Chega sim! Até dia 20 ✨", "hora": "10:40"},
+    {"de": "cliente", "texto": "Hoje é dia 22 e nada. Me disseram dia 20 😕", "hora": "09:15"},
+    {"de": "empresa", "texto": "Oi! Quem te atendeu? Vou verificar…", "hora": "11:30"},
+    {"de": "cliente", "texto": "Pode cancelar, por favor.", "hora": "11:32"}
+   ]
+  },
+  {
+   "layout": "texto",
+   "imagem": "img03.png",
+   "numero_etapa": "02",
+   "titulo": "O problema ==não foi a entrega==",
+   "texto": "Foi ninguém saber **o que já tinha sido prometido** pra cliente."
+  },
+  {
+   "layout": "lista",
+   "tema": "claro",
+   "titulo": "Antes do Natal: ==4 ajustes==",
+   "itens": [
+    "Todas as conversas numa **caixa só**, com o histórico",
+    "Cada cliente com **um responsável** visível",
+    "Resposta pronta de **prazo e frete**, igual pra todos",
+    "Pedido acompanhado em etapas: **pago → separando → enviado**"
+   ]
+  },
+  {
+   "layout": "kanban",
+   "tema": "claro",
+   "titulo": "Cada pedido ==num card==",
+   "colunas": [
+    {"titulo": "Pago", "cards": ["Renata · kit vela", "Diego · caneca"]},
+    {"titulo": "Separando", "cards": ["@carla.m · embrulho"]},
+    {"titulo": "Enviado", "cards": ["Paula · luminária"]}
+   ],
+   "texto": "No WavooAI a conversa vira card com etapa, valor e responsável. CRM Kanban a partir do plano Grow."
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04.png",
+   "titulo": "Natal sem ==\"quem te atendeu?\"==",
+   "texto": "Quer ver como fica o atendimento da sua loja numa caixa só?",
+   "palavra": "AGENTE",
+   "canal": "comentario",
+   "acao": "que eu te mostro no Direct como funciona"
+  }
+ ]
+}

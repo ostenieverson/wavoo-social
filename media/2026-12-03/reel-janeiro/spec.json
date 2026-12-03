@@ -1,0 +1,131 @@
+{
+ "formato": "narrado",
+ "saida": "media/2026-12-03/reel-janeiro",
+ "acelerar": 1.12,
+ "cenas": [
+  {
+   "tipo": "frase",
+   "fala": "Todo ano é igual: em **janeiro** eu organizo o atendimento.",
+   "kicker": "Todo ano é igual",
+   "linhas": [
+    "\"Em ==janeiro==",
+    "eu organizo.\""
+   ]
+  },
+  {
+   "tipo": "notifs",
+   "fala": "Só que dezembro chega com pedido, prazo e orçamento no **mesmo celular**.",
+   "titulo": "Dezembro não\n==espera janeiro.==",
+   "itens": [
+    {
+     "app": "WhatsApp",
+     "nome": "Renata",
+     "texto": "Meu pedido chega antes do dia 24?",
+     "hora": "agora"
+    },
+    {
+     "app": "Instagram",
+     "nome": "@carla.m",
+     "texto": "Faz embrulho pra presente?",
+     "hora": "3 min"
+    },
+    {
+     "app": "WhatsApp",
+     "nome": "Diego",
+     "texto": "Me manda o orçamento de 20 kits?",
+     "hora": "9 min"
+    }
+   ]
+  },
+  {
+   "tipo": "inbox",
+   "fala": "No WavooAI, as conversas caem numa **caixa só**, cada uma com um dono.",
+   "titulo": "Caixa de entrada",
+   "destaque": 0,
+   "conversas": [
+    {
+     "canal": "WhatsApp",
+     "nome": "Renata",
+     "texto": "Meu pedido chega antes do dia 24?",
+     "tempo": "agora",
+     "nao_lidas": 1
+    },
+    {
+     "canal": "Instagram",
+     "nome": "@carla.m",
+     "texto": "Faz embrulho pra presente?",
+     "tempo": "3 min",
+     "nao_lidas": 1
+    },
+    {
+     "canal": "WhatsApp",
+     "nome": "Diego",
+     "texto": "Me manda o orçamento de 20 kits?",
+     "tempo": "9 min",
+     "nao_lidas": 1
+    }
+   ]
+  },
+  {
+   "tipo": "kanban",
+   "fala": "E cada conversa vira um **card no funil**, com etapa e valor.",
+   "colunas": [
+    "Novo",
+    "Orçamento",
+    "Fechado"
+   ],
+   "cards": [
+    {
+     "titulo": "Diego",
+     "sub": "20 kits",
+     "coluna": 0
+    },
+    {
+     "titulo": "@carla.m",
+     "sub": "Embrulho",
+     "coluna": 0
+    },
+    {
+     "titulo": "Renata",
+     "sub": "Pedido de Natal",
+     "coluna": 2
+    }
+   ],
+   "move": {
+    "card": 0,
+    "colunas": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "tipo": "frase",
+   "fala": "Sem fidelidade, sem multa, e com **implantação assistida** pela nossa equipe.",
+   "kicker": "Sem fidelidade · sem multa",
+   "linhas": [
+    "A gente",
+    "ajuda a",
+    "==implantar.=="
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fala": "Quer só conhecer? Tem plano **Free** para sempre, sem cartão.",
+   "kicker": "Quer só conhecer?",
+   "linhas": [
+    "Plano ==Free==",
+    "para sempre,",
+    "sem cartão."
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Manda **AGENTE** no Direct que eu te mostro como funciona.",
+   "titulo": "Não espera\njaneiro",
+   "palavra": "AGENTE",
+   "canal": "direct",
+   "texto": "Te mostro como funciona 📩"
+  }
+ ]
+}
