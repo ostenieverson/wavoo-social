@@ -604,6 +604,39 @@
    "pasta": "media/2026-12-02/stories",
    "postiz_id": "cmx5z2zzk00441m7edaqlbyjw, cmx5z2zzx00451m7e2zfy3o27, cmx5z300a00461m7ecqzc9bae",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-03",
+   "formato": "carrossel-ia",
+   "pilar": "ATRAIR",
+   "tema": "Série por segmento — loja (pedido e entrega): história ilustrativa da Lu, loja de presentes; 3 pessoas respondendo de celulares diferentes prometem prazos diferentes e a cliente cancela antes do Natal; 4 ajustes (caixa só, responsável, resposta padrão de prazo/frete, pedido em etapas) + card no Kanban (Grow)",
+   "gancho": "\"Chega antes do Natal?\"",
+   "palavra_chave": "AGENTE",
+   "pasta": "media/2026-12-03/carrossel-natal-entrega",
+   "postiz_id": "cmx7eot3j004b1m7ep0u6d7pv",
+   "status": "rascunho (11:30)"
+  },
+  {
+   "data": "2026-12-03",
+   "formato": "reel-narrado",
+   "pilar": "CONVERTER",
+   "tema": "Não espere janeiro para organizar o atendimento: caixa única com dono, card no funil, sem fidelidade/multa, implantação assistida, Free para sempre sem cartão (voz Charon, trilha Push (Instrumental))",
+   "gancho": "Todo ano é igual: em janeiro eu organizo o atendimento",
+   "palavra_chave": "AGENTE (direct)",
+   "pasta": "media/2026-12-03/reel-janeiro",
+   "postiz_id": "cmx7eot3z004c1m7ejxxhgmxd",
+   "status": "rascunho (18:30)"
+  },
+  {
+   "data": "2026-12-03",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Pergunta 1/2/3: quem responde \"chega antes do Natal?\" (eu / cada vendedor no seu celular / caixa compartilhada) + repost do carrossel",
+   "gancho": "Quem responde \"chega antes do Natal?\" aí?",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-03/stories",
+   "postiz_id": "cmx7eot4v004d1m7efc854q4c, cmx7eot5b004e1m7ev74tcfej",
+   "status": "rascunho (09:00, 13:00)"
   }
  ]
 }
