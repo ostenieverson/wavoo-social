@@ -1,0 +1,14 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Leia como um criador de conteúdo brasileiro de negócios no Instagram, num anúncio curto que prende: voz masculina jovem, energia alta, ritmo rápido, entonação bem variada, sorriso na voz, tom de conversa com o dono de uma pequena empresa que vende pelo WhatsApp. Ênfase forte na palavra mais importante de cada frase. Nada de locutor nem de pausa longa.",
+ "falas": [
+  {"arquivo": "voz/cena01.mp3", "texto": "Todo ano é igual: em janeiro eu organizo o atendimento."},
+  {"arquivo": "voz/cena02.mp3", "texto": "Só que dezembro chega com pedido, prazo e orçamento no mesmo celular."},
+  {"arquivo": "voz/cena03.mp3", "texto": "No WavooAI, as conversas caem numa caixa só, cada uma com um dono."},
+  {"arquivo": "voz/cena04.mp3", "texto": "E cada conversa vira um card no funil, com etapa e valor."},
+  {"arquivo": "voz/cena05.mp3", "texto": "Sem fidelidade, sem multa, e com implantação assistida pela nossa equipe."},
+  {"arquivo": "voz/cena06.mp3", "texto": "Quer só conhecer? Tem plano Free para sempre, sem cartão."},
+  {"arquivo": "voz/cena07.mp3", "texto": "Manda AGENTE no Direct que eu te mostro como funciona."}
+ ]
+}
