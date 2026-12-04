@@ -637,6 +637,26 @@
    "pasta": "media/2026-12-03/stories",
    "postiz_id": "cmx7eot4v004d1m7efc854q4c, cmx7eot5b004e1m7ev74tcfej",
    "status": "rascunho (09:00, 13:00)"
+  },
+  {
+   "data": "2026-12-04",
+   "formato": "carrossel",
+   "pilar": "CONVERTER",
+   "tema": "5 perguntas antes de assinar um sistema de atendimento no WhatsApp (testar sem cartão, fidelidade/multa, API oficial, conversa vira venda no funil, implantação) + respostas no WavooAI",
+   "gancho": "5 perguntas antes de assinar",
+   "palavra_chave": "AGENTE",
+   "pasta": "media/2026-12-04/carrossel-antes-de-assinar",
+   "postiz_id": "cmx8tilcb004j1m7ewhoi3g0v"
+  },
+  {
+   "data": "2026-12-04",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Pergunta 1/2/3: o que mais pesa ao escolher um sistema (preço, contrato/multa, trabalho de mudar) + repost do carrossel + dica teste com a equipe de verdade",
+   "gancho": "O que mais pesa na hora de escolher um sistema?",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-04/stories",
+   "postiz_id": "cmx8tilcs004k1m7eywif2jn9, cmx8tild9004l1m7eulhi9p1l, cmx8tildm004m1m7e8yylwcq2"
   }
  ]
 }
