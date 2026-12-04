@@ -80,6 +80,10 @@ Formatos disponíveis (script entre parênteses):
 11. NÚMERO-CHOQUE EM PERGUNTA: abre com um número verificável em forma de pergunta ("Quantos clientes você perdeu ontem sem ver?" / dado com fonte) e mostra a conta. Ref.: Comunidade Kommo.
 12. DEPOIMENTO REAL: só com cliente real que autorizou (vídeo dele ou print autorizado). O agente nunca cria depoimento; só sugere no relatório.
 13. DEMO DE UM FLUXO: uma ação real do WavooAI do começo ao fim em tela (ex.: lead do anúncio vira card e recebe o follow-up), com frase-resultado de até 6 palavras no topo. Ref.: ClickMassa + Asaas.
+14. QUADRO NÃO x SIM: tabela "❌ Não fale / ✅ Fale" com frases de WhatsApp lado a lado (render.py `comparacao` em carrossel/post; em reel, linhas entrando uma a uma). Frases sempre nossas.
+15. MENSAGENS PRONTAS: o gancho diz "manda essas 3 mensagens"; as mensagens aparecem em balões (carrossel) ou ficam na legenda (reel com gancho curto). Pede salvar.
+16. ESTÉTICA CADERNO/PAPEL À MÃO (vale para qualquer formato): fundo de papel/caderno, fonte manuscrita (instale @fontsource/caveat via npm se faltar), riscos de caneta, ✓ e ✗ desenhados. Parece feito por gente.
+Aprendizado da pesquisa orgânica de 04/12: no nicho, viraliza ajuda prática (frases, scripts, passo a passo) com cara de gente; produto entra no fim ou na legenda.
 Modo sem voz do render_filme.py: `"sem_voz": true` no spec, `duracao` por cena, `topo` (texto fixo no alto, ex. "POV: …") e legenda inteira de uma vez; exemplo media/2026-12-04/pov-oi/.
 
 ## Laboratório semanal (toda quinta)
