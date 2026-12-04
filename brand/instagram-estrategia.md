@@ -64,6 +64,8 @@ Diagnóstico: de 15/11 a 03/12 todos os reels saíram no mesmo molde ("Você nã
 - NUNCA o mesmo formato em dois reels seguidos. Cada formato no máximo 1x por semana (o reel narrado com telas no máximo 1x a cada 2 semanas).
 - Gancho também roda. Tipos: cena com horário ("18h. Você tranca a loja…"), POV ("POV: você vende pelo WhatsApp e…"), pergunta direta, número com fonte, frase polêmica/opinião, "ninguém te conta que…", desafio/teste ("Responde em 5 s:"), manchete do dia. Proibido repetir o mesmo tipo de gancho em reels seguidos e proibido as aberturas já gastas: "Você não perde venda por…", "Sua empresa não perde…", "O problema não é falta de…".
 - Registre em historico.json: `formato_reel`, `tipo_gancho` e, no laboratório, `experimento` (hipótese em 1 linha).
+Os formatos valem para TODO o feed, não só reels: cada um tem versão em carrossel ou post único (ex.: POV vira carrossel de 4–6 fotos com a mesma piada; lista do especialista vira carrossel para salvar; número-choque vira post único; mini-filme vira carrossel cinematográfico; manchete do dia vira post com a manchete recriada). Carrossel e post também rodam: não repetir o mesmo formato de carrossel em dias seguidos.
+Referência principal: o que viraliza organicamente; anúncio pago é sinal secundário.
 Formatos disponíveis (script entre parênteses):
 1. MINI-FILME (render_filme.py): 25–35 s, 6–8 fotos IA cinematográficas em sequência com movimento de câmera, grão e cor de cinema, narração em 2ª pessoa com o tempo como fio (horários que avançam), legenda grande embaixo, cartela final com a marca. Ref.: @papo_ai, reel 01/12/2026. Exemplo: media/2026-12-08/filme-dezembro/.
 2. CHAT AO VIVO (render_narrado.py, cenas `chat` em sequência): só a conversa de WhatsApp se desenrolando, com som de mensagem, e uma virada no fim (o cliente desiste, ou volta porque o follow-up chegou). Pouca ou nenhuma narração; quem assiste lê.
@@ -82,7 +84,7 @@ Modo sem voz do render_filme.py: `"sem_voz": true` no spec, `duracao` por cena, 
 
 ## Laboratório semanal (toda quinta)
 Objetivo: achar o padrão que viraliza. Toda quinta o reel é um EXPERIMENTO:
-1. Escolha um formato de brand/referencias.md ainda não testado (ou um formato novo visto em WebSearch "reels tendência" da semana) e escreva a hipótese em 1 linha (ex.: "cena cinematográfica com horário prende mais que tela de produto").
+1. O experimento pode ser reel, carrossel ou post. Escolha um formato de brand/referencias.md ainda não testado (ou um formato novo visto em WebSearch "reels tendência" da semana) e escreva a hipótese em 1 linha (ex.: "cena cinematográfica com horário prende mais que tela de produto").
 2. Produza adaptando FORMATO e RITMO, nunca assunto, frases ou arte da referência.
 3. Publique como trial reel (Postiz settings `is_trial_reel: true`, `graduation_strategy: "SS_PERFORMANCE"`): o Instagram mostra primeiro para quem não segue e só leva ao perfil se performar. Ótimo para teste com perfil pequeno.
 4. Registre `experimento` no historico.json. Quando o Osteni informar views/alcance, anote o resultado em referencias.md (seção "Resultados") e promova o formato vencedor no rodízio.
