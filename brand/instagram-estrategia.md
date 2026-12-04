@@ -14,11 +14,11 @@
 | Dia | Feed | Reel automático | Stories |
 |---|---|---|---|
 | Seg | Carrossel ATRAIR | — | 2 |
-| Ter | Post único PROVA | Reel ATRAIR | 2 |
+| Ter | Post único PROVA | Reel do RODÍZIO (ver "Formatos de reel") | 2 |
 | Qua | Carrossel SUPORTE (repete o tema do blog de quarta) | — | 3 |
-| Qui | **Carrossel com imagens IA** (storytelling) | Reel CONVERTER | 2 |
+| Qui | **Carrossel com imagens IA** (storytelling) | **Reel LABORATÓRIO** (formato novo, como trial reel) | 2 |
 | Sex | Carrossel CONVERTER | — | 3 |
-| Sáb | — | **Reel história animada** (storytelling) | 2 |
+| Sáb | — | Reel de HISTÓRIA (alterna mini-filme e história animada) | 2 |
 | Dom | — | — | 1 (pergunta "responde esse story") |
 Horários base (testar e ajustar pelo Insights): feed 11h30, reel 18h30, stories 9h / 13h / 20h (America/Sao_Paulo).
 
@@ -34,9 +34,9 @@ Horários base (testar e ajustar pelo Insights): feed 11h30, reel 18h30, stories
 - Post único 1080x1350: frase forte, dado verificável ou meme de rotina comercial.
 - Story 1080x1920: pergunta aberta com "responde esse story", bastidor, dica, "novo post no feed" (repost), contagem/novidade.
 - REGRA DE STICKER (desde 15/11/2026): a API da Meta NÃO publica stickers interativos (caixa de pergunta, enquete, quiz, link, contagem). NUNCA desenhar uma caixinha, enquete ou botão falso na arte: parece golpe e tira a credibilidade.
-  - Story automático (Postiz): sem nada que pareça clicável. Para interação, use a barra de resposta nativa: "Responde esse story com 1, 2 ou 3" / "Me conta aqui embaixo 👇" (a resposta cai no Direct do WavooAI e conta como sinal forte pro algoritmo).
+  - Story automático (Postiz): sem nada que pareça clicável. Interação pela barra de resposta nativa, mas no tom certo (ver "Stories: tom e tipos").
   - Story com sticker real: só se o Osteni for postar pelo app. Gere a arte LIMPA (fundo + pergunta, com espaço vazio de ~600 px no meio para o sticker), envie com SendUserFile, NÃO agende no Postiz e diga no relatório qual sticker e texto colocar.
-- Reel automático 1080x1920, 15–30 s: 4–7 cenas de texto grande em movimento, sem voz; a trilha vem da biblioteca do Instagram (Postiz audioSearch) ou é adicionada na aprovação.
+- Reel 1080x1920: formato escolhido pelo rodízio da seção "Formatos de reel".
 
 ## Carrossel com imagens IA (toda quinta, mínimo 1x/semana)
 Referência de formato: @lemoncaps.br (posts de 08/11 e 12/11/2026) — foto cinematográfica em tela cheia, degradê escuro embaixo, título grande em caixa alta, frase de apoio com destaque colorido, numeração 01/07 no topo e seta.
@@ -59,13 +59,42 @@ Post "só texto em fundo azul" não para o dedo. Em TODO carrossel/post:
 - Carrossel com música: publicar a versão "carrossel em vídeo" (slides animados como reel, com som em alta) OU deixar o carrossel como rascunho para o Osteni postar pelo app e escolher a música.
 - Story com som: story em vídeo com áudio próprio (voz Charon e/ou trilha) embutido no arquivo.
 
-## Reel narrado estilo anúncio (todo reel que não for o de sábado)
+## Formatos de reel (rodízio obrigatório, desde 04/12/2026)
+Diagnóstico: de 15/11 a 03/12 todos os reels saíram no mesmo molde ("Você não perde X por Y / Perde porque…" + telas do WavooAI), só trocando o público. Resultado: alcance perto de zero. Regra agora:
+- NUNCA o mesmo formato em dois reels seguidos. Cada formato no máximo 1x por semana (o reel narrado com telas no máximo 1x a cada 2 semanas).
+- Gancho também roda. Tipos: cena com horário ("18h. Você tranca a loja…"), POV ("POV: você vende pelo WhatsApp e…"), pergunta direta, número com fonte, frase polêmica/opinião, "ninguém te conta que…", desafio/teste ("Responde em 5 s:"), manchete do dia. Proibido repetir o mesmo tipo de gancho em reels seguidos e proibido as aberturas já gastas: "Você não perde venda por…", "Sua empresa não perde…", "O problema não é falta de…".
+- Registre em historico.json: `formato_reel`, `tipo_gancho` e, no laboratório, `experimento` (hipótese em 1 linha).
+Formatos disponíveis (script entre parênteses):
+1. MINI-FILME (render_filme.py): 25–35 s, 6–8 fotos IA cinematográficas em sequência com movimento de câmera, grão e cor de cinema, narração em 2ª pessoa com o tempo como fio (horários que avançam), legenda grande embaixo, cartela final com a marca. Ref.: @papo_ai, reel 01/12/2026. Exemplo: media/2026-12-08/filme-dezembro/.
+2. CHAT AO VIVO (render_narrado.py, cenas `chat` em sequência): só a conversa de WhatsApp se desenrolando, com som de mensagem, e uma virada no fim (o cliente desiste, ou volta porque o follow-up chegou). Pouca ou nenhuma narração; quem assiste lê.
+3. POV / HUMOR DE ROTINA (render.py cenas de texto + foto IA, sem voz): situação que o dono de PME reconhece e quer mandar pro sócio. Som em alta forte, 7–12 s, loop.
+4. LISTA RELÂMPAGO (render.py, sem voz): "3 coisas que…" com 1 item por segundo e texto enorme, pede salvar. Som em alta.
+5. ANTES x DEPOIS em tela dividida (render_narrado.py/render.py `comparacao`): caos de 3 celulares vs caixa única. Sem voz ou com 2–3 frases.
+6. MANCHETE DO DIA (render.py com print/manchete recriada + narração): notícia real da semana sobre WhatsApp/Meta/IA/consumo e "o que muda pra quem vende no WhatsApp". Fonte obrigatória (WebSearch/WebFetch, link na legenda). No @papo_ai, posts de notícia foram os de maior curtida.
+7. HISTÓRIA ANIMADA EM CAPÍTULOS (render_caso.py): ver seção própria.
+8. REEL NARRADO COM TELAS (render_narrado.py): ver seção própria. Só a cada 2 semanas.
+9. FUNDADOR (gravado pelo Osteni a partir dos roteiros do @ostenisilva): opinião de 20–40 s; o agente só sugere a pauta no relatório.
+
+## Laboratório semanal (toda quinta)
+Objetivo: achar o padrão que viraliza. Toda quinta o reel é um EXPERIMENTO:
+1. Escolha um formato de brand/referencias.md ainda não testado (ou um formato novo visto em WebSearch "reels tendência" da semana) e escreva a hipótese em 1 linha (ex.: "cena cinematográfica com horário prende mais que tela de produto").
+2. Produza adaptando FORMATO e RITMO, nunca assunto, frases ou arte da referência.
+3. Publique como trial reel (Postiz settings `is_trial_reel: true`, `graduation_strategy: "SS_PERFORMANCE"`): o Instagram mostra primeiro para quem não segue e só leva ao perfil se performar. Ótimo para teste com perfil pequeno.
+4. Registre `experimento` no historico.json. Quando o Osteni informar views/alcance, anote o resultado em referencias.md (seção "Resultados") e promova o formato vencedor no rodízio.
+
+## Stories: tom e tipos (desde 04/12/2026)
+Proibido o "comenta/responde 1 = X, 2 = Y, 3 = Z" e qualquer menu numerado: ninguém responde e soa robótico. Proibido também story de pergunta todo dia.
+- Tom: conversa de gente, primeira pessoa, curto, como um dono falando com outro dono. Uma pergunta ABERTA e específica, no máximo 1 story de pergunta por dia e 3 por semana. Ex.: "Qual foi a mensagem mais estranha que um cliente já te mandou? 😂", "Qual horário seu WhatsApp mais lota?", "Me conta a pior desculpa que cliente já deu pra sumir."
+- Tipos para variar (2–3 por dia, todos diferentes): bastidor real do produto ou do time (print de tela nova, "saindo do forno"), dica de 1 frase com print, opinião curta ("Opinião impopular: …"), repost do post/reel do dia com uma frase pessoal, micro-história em 2–3 stories seguidos, contagem para novidade/live, depoimento real (só se houver).
+- Sticker real (enquete, caixinha, quiz) gera muito mais resposta: 1x por semana, gerar a arte limpa e mandar para o Osteni postar pelo app (ver REGRA DE STICKER).
+
+## Reel narrado estilo anúncio (formato 8 do rodízio; no máximo a cada 2 semanas)
 - 20–35 s, 6–8 cenas, uma frase falada por cena (≈ 8–14 palavras), voz Charon. Estrutura: gancho que contraria (0–2 s) → dor concreta (chat/notificações) → produto resolvendo em telas do WavooAI (caixa de entrada, funil, IA sugerindo, follow-up) → CTA com palavra-chave.
 - Visual: fundo claro, telas do WavooAI animadas, tudo em movimento, legenda de 2–3 palavras no ritmo da fala com 1 palavra destacada. Só recursos reais.
 - Gerar: narracao.json (falas) → push → Actions gera voz/cenaNN.mp3 → spec.json com as mesmas falas → `python3 scripts/render_narrado.py <spec>`. Exemplo: media/2026-11-15/reel-espera/.
 - Publicar reel.mp4 (sem música) com som em alta do Postiz: audioSearch com q vazio, escolher instrumental animado, audio_volume 15, video_volume 100. reel-preview.mp4 (trilha sintética) só serve para revisão.
 
-## Reel história animada (todo sábado)
+## Reel história animada (formato 7; sábado, alternando com o mini-filme)
 Inspiração de FORMATO (não de assunto): @lemoncaps.br, reel de 13/11/2026 — infográfico animado em capítulos com barra de progresso no topo, 40–60 s.
 - O assunto é sempre NOSSO: uma situação do dia a dia de quem vende pelo WhatsApp/Instagram, contada como uma história contínua com o MESMO personagem e o MESMO fio do começo ao fim (ex.: "a mensagem das 21h07" seguida até virar venda perdida). Nada de copiar o tema do exemplo nem contar a história de outra empresa só porque ela é famosa.
 - Cada cena continua a anterior (horário que avança, a mesma conversa, a consequência). Teste: lendo só os textos na tela, em sequência, a história faz sentido.

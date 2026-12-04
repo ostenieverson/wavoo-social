@@ -1,0 +1,35 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta-metragem brasileiro, voz masculina próxima e envolvente, falando com o dono de um pequeno negócio. Ritmo firme, pausas curtas e dramáticas só entre os horários, entonação variada, tensão crescendo até a frase 'já comprei, obrigada' (dita com um leve tom de decepção). Na virada, tom confiante e caloroso. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/cena01.mp3",
+   "texto": "Dezembro, oito da manhã. Você abre a confeitaria e o celular já tem trinta mensagens."
+  },
+  {
+   "arquivo": "voz/cena02.mp3",
+   "texto": "Onze e vinte, mão na massa. Uma cliente pergunta se ainda dá pra encomendar pro dia vinte e quatro."
+  },
+  {
+   "arquivo": "voz/cena03.mp3",
+   "texto": "Três e quarenta. Loja cheia. Ninguém viu a mensagem dela."
+  },
+  {
+   "arquivo": "voz/cena04.mp3",
+   "texto": "Sete da noite, ela fecha com outra confeitaria. Que respondeu em dois minutos."
+  },
+  {
+   "arquivo": "voz/cena05.mp3",
+   "texto": "Onze da noite, você finalmente responde. E lê: já comprei, obrigada."
+  },
+  {
+   "arquivo": "voz/cena06.mp3",
+   "texto": "No WavooAI, toda mensagem cai numa caixa só, com alguém responsável. E ninguém fica esperando."
+  },
+  {
+   "arquivo": "voz/cena07.mp3",
+   "texto": "Dezembro não espera. Comenta AGENTE que eu te mostro como funciona."
+  }
+ ]
+}
