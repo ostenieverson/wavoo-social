@@ -74,6 +74,11 @@ Formatos disponíveis (script entre parênteses):
 7. HISTÓRIA ANIMADA EM CAPÍTULOS (render_caso.py): ver seção própria.
 8. REEL NARRADO COM TELAS (render_narrado.py): ver seção própria. Só a cada 2 semanas.
 9. FUNDADOR (gravado pelo Osteni a partir dos roteiros do @ostenisilva): opinião de 20–40 s; o agente só sugere a pauta no relatório.
+10. LISTA DO ESPECIALISTA (render.py/render_filme.py sem voz): "5 erros que…" / "o que vemos em quem organiza o WhatsApp", 1 item por tela, texto enorme, pede salvar. Nunca inventar número de implantações/clientes. Ref.: parceiros Kommo (Biblioteca da Meta).
+11. NÚMERO-CHOQUE EM PERGUNTA: abre com um número verificável em forma de pergunta ("Quantos clientes você perdeu ontem sem ver?" / dado com fonte) e mostra a conta. Ref.: Comunidade Kommo.
+12. DEPOIMENTO REAL: só com cliente real que autorizou (vídeo dele ou print autorizado). O agente nunca cria depoimento; só sugere no relatório.
+13. DEMO DE UM FLUXO: uma ação real do WavooAI do começo ao fim em tela (ex.: lead do anúncio vira card e recebe o follow-up), com frase-resultado de até 6 palavras no topo. Ref.: ClickMassa + Asaas.
+Modo sem voz do render_filme.py: `"sem_voz": true` no spec, `duracao` por cena, `topo` (texto fixo no alto, ex. "POV: …") e legenda inteira de uma vez; exemplo media/2026-12-04/pov-oi/.
 
 ## Laboratório semanal (toda quinta)
 Objetivo: achar o padrão que viraliza. Toda quinta o reel é um EXPERIMENTO:

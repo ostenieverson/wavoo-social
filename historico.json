@@ -657,6 +657,23 @@
    "palavra_chave": null,
    "pasta": "media/2026-12-04/stories",
    "postiz_id": "cmx8tilcs004k1m7eywif2jn9, cmx8tild9004l1m7eulhi9p1l, cmx8tildm004m1m7e8yylwcq2"
+  },
+  {
+   "data": "2026-12-04",
+   "formato": "reel",
+   "formato_reel": "pov-humor",
+   "tipo_gancho": "POV",
+   "pilar": "comunidade",
+   "tema": "POV: cliente manda 'oi', some 3 dias, volta às 23h47 e pede desconto",
+   "gancho": "POV: você vende pelo WhatsApp",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-04/pov-oi",
+   "postiz_ids": [
+    "cmx9jx00q004r1m7ep61ct2yr"
+   ],
+   "horario": "20:30",
+   "audio": "In A Pickle (Instrumental) - Neko Fuzz",
+   "experimento": "humor de identificação (sem produto) gera mais envios que reel de produto"
   }
  ]
 }

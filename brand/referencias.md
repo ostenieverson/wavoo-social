@@ -13,9 +13,27 @@ O laboratório de quinta escolhe daqui um formato ainda não testado (coluna "Te
 | @paidotrafego | Comentário com palavra-chave → resposta pública curta sem @ + DM com botões | Já aplicado na automação de comentários | sim |
 | @neurochatbot | Arte de produto + rosto da equipe; temas de organização, gestão e dados | Ideias de pauta (banco de pautas) e reels com o rosto do fundador. Execução fraca (legenda genérica, CTA único): não copiar | pautas sim |
 | @matheusgomes (persona @ostenisilva) | Selfie falando, tela do PC com título grande, reação a print de notícia | Formato FUNDADOR e MANCHETE DO DIA | — |
+| ClickMassa com o criador Tiago Dionisio (Biblioteca de Anúncios da Meta, ativo desde 06/05/2025, 4 anúncios com o mesmo criativo) | Esquete de humor gravada com pessoas: o cliente que só quer falar com gente vs. robô sem alma, em escritório real | O anúncio mais antigo ainda no ar no nicho = criativo que dá resultado. Humor de identificação. Nossa versão sem atores: POV com fotos IA expressivas; com atores, só se o Osteni gravar | 2026-12-04 (pov-oi) |
+| Comunidade Kommo Brasil e parceiros Kommo (Biblioteca da Meta, nov/2026) | Depoimento de cliente ("muita coisa mudou nos meus negócios"), especialista com lista ("depois de 140 implantações, os 5…"), número-choque em pergunta ("1700 leads perdidos?") | Três estruturas: DEPOIMENTO REAL (precisa de cliente real autorizando), LISTA DO ESPECIALISTA, NÚMERO-CHOQUE | — |
+| ClickMassa + Asaas (Biblioteca da Meta, desde 13 e 19/11/2026, 3 versões) | Demo de UM fluxo concreto em tela ("cliente disse sim? a cobrança já foi") | Demonstração curta de um único fluxo real, com frase-resultado de 5 palavras no topo | — |
 
 ## Resultados dos experimentos
 Preencha quando o Osteni informar os números (views, alcance, % de não seguidores, envios, salvamentos).
 
 | Data | Formato | Hipótese | Resultado | Decisão |
 |---|---|---|---|---|
+
+
+## Pesquisa 2026-12-04
+Fontes: Biblioteca de Anúncios da Meta (Brasil, ativos, vídeo; buscas "atendimento whatsapp", "crm whatsapp", "kommo", "clickmassa"), Google Ads Transparency (kommo.com: cerca de 300 anúncios no Brasil, prévias pouco úteis para reels), buscas na web de tendências. TikTok Creative Center (Top Ads e Tendências) pede login: no próximo ciclo, entrar com uma conta TikTok no navegador integrado ou no Chrome para liberar.
+Achados:
+- O criativo mais antigo ainda ativo no nicho é humor (ClickMassa com criador, no ar desde 05/2025). Humor de identificação dura; anúncio institucional de produto (Zenvia) aparece, mas não se mantém igual.
+- Kommo e parceiros rodam depoimento, especialista com lista e número em pergunta. Quase nada de tela pura de produto.
+- Tendência de formato > tendência de áudio: áudio em alta dura cerca de 1 semana, formato (POV, lista, esquete) dura meses. POV segue entre os formatos mais fortes em 2026 (Rafael Terra, tendências do Instagram 2026).
+Plano até a próxima pesquisa (quarta 09/12):
+- Sex 04/12 20h30 — POV/HUMOR "POV: você vende pelo WhatsApp" (sem voz, som em alta) [publicado: pov-oi].
+- Sáb 05/12 18h30 — MINI-FILME "Dezembro não espera" (piloto filme-dezembro).
+- Dom 06/12 — story com sticker real de enquete (Osteni posta pelo app).
+- Ter 08/12 18h30 — LISTA DO ESPECIALISTA, sem voz: "5 erros que fazem o cliente sumir no WhatsApp" (1 erro por tela, texto enorme, pede salvar).
+- Qui 10/12 (laboratório) — NÚMERO-CHOQUE em pergunta, como trial reel; ou o formato que a pesquisa de quarta indicar.
+- Pendente com o Osteni: algum cliente real (ex.: conta que já usa o agente de IA) topa gravar ou autorizar um depoimento curto? É o formato que a Kommo mais roda.
