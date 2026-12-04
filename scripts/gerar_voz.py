@@ -30,30 +30,39 @@ def tts(texto, voz, instr, key, model):
 def gemini_tts(texto, voz, instr, key):
     """Gemini TTS (camada gratuita da API do Google). Devolve WAV."""
     import base64, io, wave
-    prompt = f"{instr}\n\nTexto: {texto}"
+    prompts = [f"{instr}\n\nTexto: {texto}",
+               f"{instr}\n\nLeia em voz alta exatamente este texto, sem acrescentar nada: {texto}",
+               f"Leia em voz alta, com energia e entonação natural, exatamente: {texto}"]
     last = None
     for model in (os.environ.get("GEMINI_TTS_MODEL") or "gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"):
-        body = {"contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
-        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
-                                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-        try:
-            for tent in range(4):  # camada grátis tem limite por minuto: espera e tenta de novo
+        for prompt in prompts:  # às vezes o modelo devolve texto em vez de áudio: troca o pedido e tenta de novo
+            body = {"contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
+            req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+                                         data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+            try:
+                for tent in range(4):  # camada grátis tem limite por minuto: espera e tenta de novo
+                    try:
+                        with urllib.request.urlopen(req, timeout=180) as r:
+                            data = json.loads(r.read())
+                        break
+                    except urllib.error.HTTPError as e:
+                        if e.code not in (429, 500, 503) or tent == 3:
+                            raise
+                        time.sleep(30 * (tent + 1))
                 try:
-                    with urllib.request.urlopen(req, timeout=180) as r:
-                        data = json.loads(r.read())
-                    break
-                except urllib.error.HTTPError as e:
-                    if e.code not in (429, 500, 503) or tent == 3:
-                        raise
-                    time.sleep(30 * (tent + 1))
-            pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-            buf = io.BytesIO()
-            with wave.open(buf, "wb") as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-            return buf.getvalue(), model
-        except urllib.error.HTTPError as e:
-            last = f"{model}: {e.code} {e.read()[:200].decode(errors='ignore')}"
+                    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                except (KeyError, IndexError, TypeError):
+                    last = f"{model}: sem áudio na resposta ({str(data)[:160]})"
+                    time.sleep(8)
+                    continue
+                buf = io.BytesIO()
+                with wave.open(buf, "wb") as w:
+                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+                return buf.getvalue(), model
+            except urllib.error.HTTPError as e:
+                last = f"{model}: {e.code} {e.read()[:200].decode(errors='ignore')}"
+                break
     raise RuntimeError(last)
 
 
