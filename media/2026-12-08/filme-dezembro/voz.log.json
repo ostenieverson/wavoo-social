@@ -17,9 +17,11 @@
   "erro": "'content'"
  },
  "voz/cena04.mp3": {
-  "status": "erro",
+  "status": "ok",
   "provedor": "gemini",
-  "erro": "'content'"
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Charon",
+  "segundos": 141
  },
  "voz/cena05.mp3": {
   "status": "ok",
@@ -29,9 +31,11 @@
   "segundos": 136
  },
  "voz/cena06.mp3": {
-  "status": "erro",
+  "status": "ok",
   "provedor": "gemini",
-  "erro": "'content'"
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Charon",
+  "segundos": 5
  },
  "voz/cena07.mp3": {
   "status": "ok",
