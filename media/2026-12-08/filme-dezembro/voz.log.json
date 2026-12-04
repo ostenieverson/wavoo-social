@@ -1,8 +1,10 @@
 {
  "voz/cena01.mp3": {
-  "status": "erro",
+  "status": "ok",
   "provedor": "gemini",
-  "erro": "'content'"
+  "modelo": "gemini-2.5-flash-preview-tts",
+  "voz": "Charon",
+  "segundos": 5
  },
  "voz/cena02.mp3": {
   "status": "ok",
@@ -14,7 +16,7 @@
  "voz/cena03.mp3": {
   "status": "erro",
   "provedor": "gemini",
-  "erro": "'content'"
+  "erro": "gemini-2.5-pro-preview-tts: 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
  },
  "voz/cena04.mp3": {
   "status": "ok",
