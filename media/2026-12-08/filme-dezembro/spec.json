@@ -1,0 +1,106 @@
+{
+ "formato": "filme",
+ "saida": "media/2026-12-08/filme-dezembro",
+ "acelerar": 1.06,
+ "cenas": [
+  {
+   "imagem": "img01.png",
+   "hora": "08:00",
+   "movimento": "zoom_in",
+   "foco": "40% 40%",
+   "fala": "Dezembro, oito da manhã. Você abre a confeitaria e o celular já tem **trinta mensagens.**",
+   "notificacao": {
+    "app": "WhatsApp",
+    "nome": "30 novas mensagens",
+    "texto": "Ana: Oi! Vocês fazem bolo pra ceia?",
+    "hora": "agora"
+   }
+  },
+  {
+   "imagem": "img02.png",
+   "hora": "11:20",
+   "movimento": "pan_dir",
+   "foco": "55% 40%",
+   "fala": "Onze e vinte, mão na massa. Uma cliente pergunta se ainda dá pra encomendar pro **dia 24.**",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Ainda dá pra encomendar bolo pro dia 24? 🎂",
+     "hora": "11:20"
+    }
+   ]
+  },
+  {
+   "imagem": "img03.png",
+   "hora": "15:40",
+   "movimento": "zoom_out",
+   "foco": "45% 40%",
+   "fala": "Três e quarenta. Loja cheia. **Ninguém viu** a mensagem dela.",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Ainda dá pra encomendar bolo pro dia 24? 🎂",
+     "hora": "11:20"
+    },
+    {
+     "de": "cliente",
+     "texto": "Oi?? 👀",
+     "hora": "15:40"
+    }
+   ],
+   "min": 2.8
+  },
+  {
+   "imagem": "img04.png",
+   "hora": "19:05",
+   "movimento": "subir",
+   "foco": "50% 35%",
+   "fala": "Sete da noite, ela fecha com **outra confeitaria.** Que respondeu em dois minutos.",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Boa noite! Faz bolo pro dia 24?",
+     "hora": "19:03"
+    },
+    {
+     "de": "loja",
+     "texto": "Faço sim! 😊 Qual sabor você quer?",
+     "hora": "19:05"
+    }
+   ]
+  },
+  {
+   "imagem": "img05.png",
+   "hora": "23:10",
+   "movimento": "zoom_in",
+   "foco": "55% 45%",
+   "fala": "Onze da noite, você finalmente responde. E lê: **já comprei, obrigada.**",
+   "chat": [
+    {
+     "de": "loja",
+     "texto": "Oi, Ana! Dá sim, qual sabor? 😊",
+     "hora": "23:10"
+    },
+    {
+     "de": "cliente",
+     "texto": "Ah, já comprei, obrigada!",
+     "hora": "23:11"
+    }
+   ]
+  },
+  {
+   "imagem": "img06.png",
+   "movimento": "pan_esq",
+   "foco": "50% 15%",
+   "fala": "No WavooAI, toda mensagem cai numa caixa só, com alguém responsável. E **ninguém fica esperando.**"
+  },
+  {
+   "tipo": "cartela",
+   "fala": "Dezembro não espera. Comenta **AGENTE** que eu te mostro como funciona.",
+   "titulo": "Dezembro não espera.",
+   "sub": "Atendimento + CRM + IA num lugar só",
+   "palavra": "AGENTE",
+   "canal": "comentario"
+  }
+ ]
+}

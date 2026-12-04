@@ -141,7 +141,7 @@ def render(spec_path, trilha=False):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",
                         "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB,"
                         f"atempo={acel},aresample=44100,aformat=channel_layouts=stereo", str(pv)], check=True)
-        vozes.append(pv); durs.append(round(adur(pv) + float(c.get("respiro", 0.25)), 3))
+        vozes.append(pv); durs.append(round(max(float(c.get("min", 2.4)), adur(pv) + float(c.get("respiro", 0.25))), 3))
     durs[-1] += 1.6
     total = sum(durs)
     from playwright.sync_api import sync_playwright
@@ -155,7 +155,7 @@ def render(spec_path, trilha=False):
         tmp = tmpd / "page.html"
         for i, c in enumerate(cenas):
             D = durs[i]
-            vd = D - float(c.get("respiro", 0.25)) - (1.6 if i == len(cenas) - 1 else 0)
+            vd = max(1.5, adur(vozes[i])) if adur(vozes[i]) > 0.3 else D * 0.85
             ch = chunks(c.get("fala", "")); tw = sum(w for _, w in ch) or 1
             caps, acc = [], 0.05
             for hh, w in ch:

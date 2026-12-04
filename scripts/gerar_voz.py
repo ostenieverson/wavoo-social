@@ -56,6 +56,11 @@ def gemini_tts(texto, voz, instr, key):
                     last = f"{model}: sem áudio na resposta ({str(data)[:160]})"
                     time.sleep(8)
                     continue
+                dur = len(pcm) / 48000  # 24 kHz, 16 bits, mono
+                if dur > max(6.0, len(texto) / 8.0):  # áudio longo demais = ruído/frases inventadas no fim
+                    last = f"{model}: áudio longo demais ({dur:.0f} s para {len(texto)} caracteres)"
+                    time.sleep(5)
+                    continue
                 buf = io.BytesIO()
                 with wave.open(buf, "wb") as w:
                     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
