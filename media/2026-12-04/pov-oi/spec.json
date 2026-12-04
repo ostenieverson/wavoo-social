@@ -1,0 +1,99 @@
+{
+ "formato": "filme",
+ "sem_voz": true,
+ "saida": "media/2026-12-04/pov-oi",
+ "cenas": [
+  {
+   "imagem": "img01.png",
+   "topo": "POV: você vende pelo WhatsApp",
+   "duracao": 2.2,
+   "movimento": "zoom_in",
+   "foco": "50% 30%",
+   "fala": "O cliente manda só **“oi”** 👀",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "oi",
+     "hora": "08:02"
+    }
+   ]
+  },
+  {
+   "imagem": "img02.png",
+   "topo": "POV: você vende pelo WhatsApp",
+   "duracao": 2.2,
+   "movimento": "zoom_in",
+   "foco": "50% 30%",
+   "fala": "Você responde em **10 segundos** ⚡",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "oi",
+     "hora": "08:02"
+    },
+    {
+     "de": "loja",
+     "texto": "Oi! Tudo bem? Como posso te ajudar? 😊",
+     "hora": "08:02"
+    }
+   ]
+  },
+  {
+   "imagem": "img03.png",
+   "topo": "POV: você vende pelo WhatsApp",
+   "duracao": 2.4,
+   "movimento": "zoom_in",
+   "foco": "50% 30%",
+   "fala": "Ele visualiza… e **some por 3 dias**",
+   "chat": [
+    {
+     "de": "loja",
+     "texto": "Oi! Tudo bem? Como posso te ajudar? 😊",
+     "hora": "✓✓ visto"
+    }
+   ]
+  },
+  {
+   "imagem": "img04.png",
+   "topo": "POV: você vende pelo WhatsApp",
+   "duracao": 2.4,
+   "movimento": "zoom_in",
+   "foco": "50% 35%",
+   "fala": "Volta às **23h47**",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "ainda tem?",
+     "hora": "23:47"
+    }
+   ]
+  },
+  {
+   "imagem": "img05.png",
+   "topo": "POV: você vende pelo WhatsApp",
+   "duracao": 2.6,
+   "movimento": "zoom_out",
+   "foco": "50% 30%",
+   "fala": "E ainda pede **desconto** 🫠",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "ainda tem?",
+     "hora": "23:47"
+    },
+    {
+     "de": "cliente",
+     "texto": "faz por menos? 🙏",
+     "hora": "23:47"
+    }
+   ]
+  },
+  {
+   "tipo": "cartela",
+   "duracao": 2.4,
+   "fala": "",
+   "titulo": "Marca quem vive isso 😂",
+   "sub": "Quem vende pelo WhatsApp entende."
+  }
+ ]
+}

@@ -45,6 +45,7 @@ def page(c, D, caps, img_uri, idx, start, total):
     mov = c.get("movimento") or MOV[idx % len(MOV)]
     foco = c.get("foco", "50% 45%")
     hora = f'<div class="hora a" data-in="0.15"><i></i>{esc(c["hora"])}</div>' if c.get("hora") else ""
+    topo = f'<div class="topo">{esc(c["topo"])}</div>' if c.get("topo") else ""
     chat = ""
     msgs = c.get("chat") or []
     if msgs:
@@ -68,7 +69,7 @@ def page(c, D, caps, img_uri, idx, start, total):
                  f'<div class="cs a" data-in="0.55">{esc(c.get("sub",""))}</div>{kw}</div>')
         bg = '<div class="glow"></div>'
     else:
-        stage = f'{hora}{notif}{chat}'
+        stage = f'{topo}{hora}{notif}{chat}'
         bg = f'<div class="ph" style="background-image:url(\'{img_uri}\');background-position:{foco}" data-mov="{mov}"></div>'
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 {font_css()}
@@ -81,6 +82,8 @@ body{{font-family:Inter,sans-serif;color:#fff;position:relative}}
 .tint{{position:absolute;inset:0;background:linear-gradient(160deg,#ff9a3c14,transparent 40%,#1a3cff1f);mix-blend-mode:overlay}}
 .grain{{position:absolute;inset:-50%;opacity:.10;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}}
 .a{{opacity:0}}
+.topo{{position:absolute;top:120px;left:60px;right:60px;text-align:center;font:900 64px/1.1 Outfit;background:#fff;color:#111;padding:22px 30px;border-radius:26px;box-shadow:0 12px 40px #0006}}
+.topo~.hora{{top:300px}} .topo~.chat,.topo~.hora~.chat{{top:420px}}
 .hora{{position:absolute;top:150px;left:80px;display:flex;align-items:center;gap:18px;font:800 64px Outfit;letter-spacing:2px;text-shadow:0 4px 24px #000}}
 .hora i{{width:14px;height:14px;border-radius:50%;background:#FF4D5E;box-shadow:0 0 18px #FF4D5E}}
 .chat{{position:absolute;left:90px;right:90px;top:330px;display:flex;flex-direction:column;gap:18px}}
@@ -135,14 +138,18 @@ def render(spec_path, trilha=False):
     vozes, durs = [], []
     for i, c in enumerate(cenas):
         src = base / "voz" / f"cena{i+1:02d}.mp3"
+        pv = tmpd / f"v{i+1:02d}.wav"
+        if spec.get("sem_voz") or c.get("sem_voz"):
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", "0.1", str(pv)], check=True)
+            vozes.append(pv); durs.append(float(c.get("duracao", 2.0))); continue
         if not src.exists():
             raise SystemExit(f"falta {src} (rode o workflow de voz)")
-        pv = tmpd / f"v{i+1:02d}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af",
                         "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB,"
                         f"atempo={acel},aresample=44100,aformat=channel_layouts=stereo", str(pv)], check=True)
         vozes.append(pv); durs.append(round(max(float(c.get("min", 2.4)), adur(pv) + float(c.get("respiro", 0.25))), 3))
-    durs[-1] += 1.6
+    if not spec.get("sem_voz"):
+        durs[-1] += 1.6
     total = sum(durs)
     from playwright.sync_api import sync_playwright
     silent = tmpd / "video.mp4"
@@ -158,8 +165,11 @@ def render(spec_path, trilha=False):
             vd = max(1.5, adur(vozes[i])) if adur(vozes[i]) > 0.3 else D * 0.85
             ch = chunks(c.get("fala", "")); tw = sum(w for _, w in ch) or 1
             caps, acc = [], 0.05
-            for hh, w in ch:
-                caps.append([round(acc, 3), hh]); acc += vd * w / tw
+            if spec.get("sem_voz") or c.get("sem_voz"):  # legenda inteira de uma vez
+                caps = [[0.08, " ".join(hh for hh, _ in ch)]] if ch else []
+            else:
+                for hh, w in ch:
+                    caps.append([round(acc, 3), hh]); acc += vd * w / tw
             img = (base / c["imagem"]).resolve() if c.get("imagem") else None
             if img is not None and not img.exists():
                 raise SystemExit(f"falta imagem {img}")
