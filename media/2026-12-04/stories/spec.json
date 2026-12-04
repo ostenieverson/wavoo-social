@@ -1,0 +1,28 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-04/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Bom dia, sexta ☕",
+   "titulo": "O que mais pesa na hora de ==escolher um sistema==?",
+   "texto": "1 = o preço\n2 = medo de contrato e multa\n3 = o trabalho de mudar tudo\nResponde esse story com o número 👇"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Novo no feed",
+   "titulo": "5 perguntas ==antes de assinar== qualquer sistema",
+   "texto": "Salva pra consultar na hora de decidir. E manda pro seu sócio 👇"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st3.png",
+   "kicker": "Dica de sexta",
+   "titulo": "Teste com a ==equipe de verdade==",
+   "texto": "Demonstração mostra o sistema. **O teste com o seu time mostra se ele funciona na sua rotina.** Uma semana de uso real vale mais que qualquer apresentação."
+  }
+ ]
+}

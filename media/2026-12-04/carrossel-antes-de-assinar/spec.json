@@ -1,0 +1,93 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-04/carrossel-antes-de-assinar",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01.png",
+   "selo": "Salve antes\nde assinar",
+   "titulo": "5 perguntas ==antes de assinar==",
+   "texto": "Qualquer sistema de atendimento no WhatsApp. Leva 5 minutos e evita 1 ano de dor de cabeça."
+  },
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "titulo": "Conhece essa conversa?",
+   "contato": "Sócio",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Achei um sistema pro WhatsApp. Assino hoje?",
+     "hora": "19:40"
+    },
+    {
+     "de": "empresa",
+     "texto": "Dá pra testar antes? Tem multa se não der certo?",
+     "hora": "19:42"
+    },
+    {
+     "de": "cliente",
+     "texto": "Hmm… não perguntei 😅",
+     "hora": "19:43"
+    }
+   ],
+   "texto": "Antes de assinar, faça **estas 5 perguntas**."
+  },
+  {
+   "layout": "texto",
+   "imagem": "img02.png",
+   "numero_etapa": "01",
+   "titulo": "Dá pra ==testar sem cartão==?",
+   "texto": "Teste com a sua rotina real, não só na demonstração. **Se precisa do cartão pra testar, desconfie.**"
+  },
+  {
+   "layout": "texto",
+   "tema": "claro",
+   "numero_etapa": "02",
+   "titulo": "Tem ==fidelidade ou multa==?",
+   "texto": "Pergunte o que acontece se você quiser sair em 3 meses. **Sistema bom segura cliente pelo resultado, não pelo contrato.**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": "03",
+   "titulo": "Usa a ==API oficial== do WhatsApp?",
+   "texto": "É o caminho aprovado pela Meta, com templates para falar com o cliente fora da janela de 24h. **Pergunte qual conexão o sistema usa.**"
+  },
+  {
+   "layout": "texto",
+   "imagem": "img03.png",
+   "numero_etapa": "04",
+   "titulo": "A conversa ==vira venda no funil==?",
+   "texto": "Se a negociação fica só no chat, alguém vai anotar na planilha. **Ou esquecer.** Veja se cada conversa vira oportunidade com etapa e responsável."
+  },
+  {
+   "layout": "texto",
+   "tema": "claro",
+   "numero_etapa": "05",
+   "titulo": "Quem te ajuda ==a começar==?",
+   "texto": "Sistema que ninguém configura vira mais uma senha esquecida. **Pergunte se a implantação é com você ou por sua conta.**"
+  },
+  {
+   "layout": "lista",
+   "tema": "claro",
+   "titulo": "As respostas ==no WavooAI==",
+   "itens": [
+    "**Plano Free para sempre**, sem cartão",
+    "**Sem fidelidade nem multa.** Cancela quando quiser",
+    "**WhatsApp API oficial**, Instagram e mais canais nos planos pagos",
+    "**CRM Kanban** ligado à conversa (a partir do Grow)",
+    "**Implantação assistida** para começar certo"
+   ]
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04.png",
+   "titulo": "Assine só ==depois de testar==",
+   "texto": "Te mostro como funciona com a rotina da sua equipe, sem compromisso.",
+   "palavra": "AGENTE",
+   "canal": "comentario",
+   "acao": "que eu te mando no Direct"
+  }
+ ]
+}
