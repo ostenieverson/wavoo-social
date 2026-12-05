@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-05/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Opinião impopular ☕",
+   "titulo": "Em dezembro, ==responder rápido== pesa mais que desconto",
+   "texto": "Quem pergunta preço nessa época quase sempre perguntou pra outras lojas também. **Sai na frente quem responde primeiro.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st2.png",
+   "kicker": "Saiu o mini-filme de hoje 🎬",
+   "titulo": "A encomenda do ==dia 24== que ficou pra depois",
+   "texto": "Fiz pensando em toda confeitaria, loja e salão que vive dezembro no celular. **Tá no feed.** Manda pra quem tá nessa correria 👇"
+  }
+ ]
+}
