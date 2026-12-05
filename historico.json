@@ -674,6 +674,23 @@
    "horario": "20:30",
    "audio": "In A Pickle (Instrumental) - Neko Fuzz",
    "experimento": "humor de identificação (sem produto) gera mais envios que reel de produto"
+  },
+  {
+   "data": "2026-12-05",
+   "formato": "reel",
+   "formato_reel": "mini-filme",
+   "tipo_gancho": "cena com horário",
+   "pilar": "dor",
+   "tema": "Confeiteira em dezembro perde encomenda do dia 24 por demora (11h20 → 23h10)",
+   "gancho": "Dezembro, oito da manhã. Trinta mensagens.",
+   "palavra_chave": "AGENTE",
+   "pasta": "media/2026-12-08/filme-dezembro",
+   "postiz_ids": [
+    "cmxa5xbgx004s1m7e03187cf6"
+   ],
+   "horario": "18:30",
+   "audio": "Understory - Ross Lara (15%)",
+   "experimento": "foto cinematográfica + horários prende mais que telas do produto"
   }
  ]
 }

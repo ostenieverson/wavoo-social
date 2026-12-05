@@ -49,7 +49,7 @@ Plano até a próxima pesquisa (quarta 09/12):
 O que viraliza no nosso nicho NÃO é produto: é ajuda prática para quem vende pelo WhatsApp — frases prontas, "não fale isso / fale isso", mensagens para recuperar cliente sumido, passo a passo para salvar — quase sempre com uma pessoa real ou estética feita à mão. Os posts de 3 mil a 45 mil curtidas são de criadores de vendas, não de empresas de software. Lição para o @wavooai: entregar o script de graça (o produto aparece só no fim ou na legenda) e parecer feito por gente.
 Plano revisado até quarta 09/12 (substitui o anterior):
 - Sex 04/12 20h30 — reel POV/HUMOR (pov-oi) [agendado].
-- Sáb 05/12 18h30 — reel MINI-FILME "Dezembro não espera" (filme-dezembro).
+- Sáb 05/12 18h30 — reel MINI-FILME "Dezembro não espera" (filme-dezembro) [agendado].
 - Dom 06/12 — stories (1 com enquete real postada pelo Osteni).
 - Seg 07/12 11h30 — CARROSSEL MENSAGENS PRONTAS em estética de caderno/papel: "Cliente sumiu em dezembro? Manda essas 3 mensagens" (cada mensagem num balão de WhatsApp sobre papel; CTA salvar + "comenta GUIA" para o guia com 20 mensagens).
 - Ter 08/12 18h30 — REEL QUADRO NÃO x SIM, sem voz, som em alta: "❌ Não fale isso / ✅ Fale isso no WhatsApp em dezembro" com 6–8 trocas de frase aparecendo linha a linha (frases NOSSAS, diferentes das da referência). Substitui a lista do especialista.
