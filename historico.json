@@ -717,6 +717,31 @@
    "horario": "09:00",
    "status": "rascunho",
    "obs": "Foto reaproveitada de media/2026-12-03/carrossel-natal-entrega/img02.png. Home wavoo.com.br não pôde ser lida (permissão não respondida); nenhum fato de produto usado. Semana contada de domingo: 1ª pergunta da nova semana."
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "carrossel",
+   "pilar": "ATRAIR",
+   "tema": "Mensagens prontas de dezembro: respostas para as 4 perguntas que mais se repetem até o Natal (prazo, Pix, horário do dia 24, estoque) com colchetes para personalizar + caixa única com histórico e responsável (formato 15 MENSAGENS PRONTAS)",
+   "gancho": "Copie essas respostas de dezembro",
+   "palavra_chave": "GUIA",
+   "pasta": "media/2026-12-07/carrossel-respostas-dezembro",
+   "postiz_id": "cmxd3vgn8004z1m7ekrhhor6n",
+   "horario": "11:30",
+   "status": "rascunho",
+   "obs": "Home wavoo.com.br inacessível nesta execução (WebFetch sem permissão, proxy bloqueia); fatos de produto de brand/produto.md (24/11), só recursos básicos (caixa única, histórico, responsável)."
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Dica de segunda (escreva hoje a resposta de prazo do Natal) + repost do carrossel com frase pessoal (sem pergunta)",
+   "gancho": "Escreve hoje a resposta de prazo do Natal",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-07/stories",
+   "postiz_id": "cmxd3vgnp00501m7et8vsw3tt, cmxd3vgob00511m7ey4wzp5ek",
+   "horario": "09:00, 13:00",
+   "status": "rascunho"
   }
  ]
 }
