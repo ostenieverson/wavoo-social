@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-07/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Dica de segunda ☕",
+   "titulo": "Escreve hoje a ==resposta de prazo== do Natal",
+   "texto": "Uma frase só, com a data limite pra pedido. **Todo mundo da equipe responde igual** e ninguém promete o que não dá."
+  },
+  {
+   "layout": "frase",
+   "imagem": "st2.png",
+   "kicker": "Saiu no feed agora 📌",
+   "titulo": "As 4 respostas que eu deixaria ==prontas até o dia 24==",
+   "texto": "Prazo, Pix, horário e estoque. **É só copiar e trocar o que está entre colchetes.** Manda pra quem atende o WhatsApp com você 👇"
+  }
+ ]
+}

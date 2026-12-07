@@ -1,0 +1,166 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-07/carrossel-respostas-dezembro",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01.png",
+   "selo": "Salve pra\ndezembro",
+   "titulo": "Copie essas ==respostas de dezembro==",
+   "texto": "As 4 perguntas que seu cliente vai repetir até o Natal. E o que responder."
+  },
+  {
+   "layout": "texto",
+   "imagem": "img02.png",
+   "numero_etapa": "01",
+   "titulo": "A mesma pergunta, ==o dia inteiro==",
+   "texto": "Prazo, Pix, horário, estoque. **Cada um responde de um jeito** e o cliente fica sem certeza.",
+   "notificacoes": [
+    {
+     "app": "WhatsApp",
+     "nome": "Fernanda",
+     "texto": "Chega antes do dia 24?",
+     "hora": "10:02"
+    },
+    {
+     "app": "Instagram",
+     "nome": "@joao.p",
+     "texto": "No Pix tem desconto?",
+     "hora": "10:04"
+    },
+    {
+     "app": "WhatsApp",
+     "nome": "Marta",
+     "texto": "Vocês abrem no dia 24?",
+     "hora": "10:06"
+    }
+   ]
+  },
+  {
+   "layout": "chat",
+   "titulo": "Resposta solta ==esfria a venda==",
+   "contato": "Fernanda · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Se eu pedir hoje, chega antes do Natal?",
+     "hora": "10:02"
+    },
+    {
+     "de": "empresa",
+     "texto": "Acho que chega sim",
+     "hora": "11:47"
+    },
+    {
+     "de": "cliente",
+     "texto": "Acha? 🤔 É presente, preciso ter certeza",
+     "hora": "11:49"
+    },
+    {
+     "de": "cliente",
+     "texto": "Vou ver em outro lugar, obrigada",
+     "hora": "11:58"
+    }
+   ]
+  },
+  {
+   "layout": "chat",
+   "titulo": "02 · Resposta de ==prazo==",
+   "contato": "Fernanda · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Se eu pedir hoje, chega antes do Natal?",
+     "hora": "10:02"
+    },
+    {
+     "de": "empresa",
+     "texto": "Chega sim, se o pedido sair até dia [X] 🎁 Te mando o rastreio assim que postar. Separo o seu agora?",
+     "hora": "10:03"
+    },
+    {
+     "de": "cliente",
+     "texto": "Separa! Me manda o Pix",
+     "hora": "10:04"
+    }
+   ]
+  },
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "titulo": "03 · Resposta de ==Pix==",
+   "contato": "@joao.p · Instagram",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "No Pix tem desconto?",
+     "hora": "10:04"
+    },
+    {
+     "de": "empresa",
+     "texto": "No Pix fica R$ [valor]. Quer que eu já separe o seu e te mande a chave?",
+     "hora": "10:05"
+    }
+   ]
+  },
+  {
+   "layout": "texto",
+   "imagem": "img03.png",
+   "numero_etapa": "04",
+   "titulo": "\"Vocês ==abrem no dia 24?==\"",
+   "texto": "\"Dia 24 até **[hora]**. Mas pode pedir por aqui agora que eu deixo separado pra você retirar.\""
+  },
+  {
+   "layout": "chat",
+   "titulo": "05 · Resposta de ==estoque==",
+   "contato": "Bruna · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Ainda tem esse na cor azul?",
+     "hora": "15:20"
+    },
+    {
+     "de": "empresa",
+     "texto": "Tem sim, últimas unidades. Reservo no seu nome até [hora]?",
+     "hora": "15:21"
+    },
+    {
+     "de": "sistema",
+     "texto": "Dica: toda resposta termina com uma pergunta que puxa o próximo passo"
+    }
+   ]
+  },
+  {
+   "layout": "comparacao",
+   "tema": "claro",
+   "titulo": "Resposta pronta ==pra equipe toda==",
+   "antes": {
+    "titulo": "Hoje",
+    "itens": [
+     "Cada um responde do próprio celular",
+     "Ninguém sabe o que já foi prometido",
+     "Cliente recebe respostas diferentes"
+    ]
+   },
+   "depois": {
+    "titulo": "No WavooAI",
+    "itens": [
+     "Todas as conversas numa caixa só",
+     "Histórico completo de cada cliente",
+     "Cada conversa com um responsável"
+    ]
+   }
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04.png",
+   "titulo": "Quer ==mais 20 mensagens prontas?==",
+   "texto": "O guia grátis \"Cliente sumiu?\" tem a cadência de 4 toques e 20 mensagens pra copiar.",
+   "palavra": "GUIA",
+   "canal": "comentario",
+   "acao": "que eu te mando o guia grátis no Direct"
+  }
+ ]
+}
