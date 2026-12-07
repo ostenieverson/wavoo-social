@@ -25,3 +25,11 @@ Registro dos temas já roteirizados para o perfil pessoal, para não repetir pau
 - Sex 04/12 · FAMÍLIA E ROTINA · Eu fecho o notebook, o time de agentes continua (fila antes de ir pra casa) · CTA: mandar pra alguém
 - Dom 06/12 · FÉ E PROPÓSITO · O que servir adolescentes (Teens que Clamam) me ensinou sobre liderar · CTA: salvar
 - Reserva · CONSTRUÇÃO · Revisando o trabalho do agente: os 3 pontos que eu olho · CTA: REVISÃO (parte 2: revisão completa)
+
+## Semana de 07/12/2026
+
+- Seg 07/12 · REAÇÃO IA · Segurança de agentes virou pauta: quanto acesso você dá pro seu agente? (Akamai Agent Security 01/12, F5 compra Zenity 03/12, OpenAI+Anthropic sobre criptografia 05/12) · CTA: ACESSO
+- Qua 09/12 · BASTIDOR ZEVIAPHARMA · Parte 2: como eu escolhi o fornecedor do suplemento · CTA: FORNECEDOR
+- Sex 11/12 · FAMÍLIA E ROTINA · Meu dia em 45 segundos: código, casa e igreja · CTA: mandar pra alguém
+- Dom 13/12 · FÉ E PROPÓSITO · Sucesso pra mim tem nomes (família, servir, construir com gratidão) · CTA: salvar
+- Reserva · CONSTRUÇÃO · O dia em que o agente quebrou algo e o que mudei no processo · CTA: ERRO (parte 2: correção na tela)
