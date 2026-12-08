@@ -1,0 +1,28 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-08/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Bastidor de terça 🛠️",
+   "titulo": "Hoje é dia de ==arrumar a casa== por aqui",
+   "texto": "Bio nova, destaques novos e um perfil que mostra em 5 segundos o que você encontra aqui: **dica prática pra vender pelo WhatsApp.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st2.png",
+   "kicker": "A partir de amanhã 📌",
+   "titulo": "Uma dica de WhatsApp ==que você usa no mesmo dia==",
+   "texto": "Amanhã: pra onde vai o cliente que some no meio da conversa. **Segue o perfil pra não perder.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st3.png",
+   "kicker": "Me conta 👇",
+   "titulo": "Qual seu ==maior problema== no WhatsApp hoje?",
+   "texto": "Responde aqui na mensagem, do jeito que for. **No domingo eu respondo as mais pedidas.**"
+  }
+ ]
+}

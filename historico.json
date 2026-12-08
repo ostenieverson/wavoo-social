@@ -742,6 +742,28 @@
    "postiz_id": "cmxd3vgnp00501m7et8vsw3tt, cmxd3vgob00511m7ey4wzp5ek",
    "horario": "09:00, 13:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-08",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Plano 7 dias, Dia 1 (sem feed): bastidor da arrumação do perfil + CTA seguir (dica de WhatsApp diária a partir de amanhã) + pergunta aberta 'Qual seu maior problema no WhatsApp hoje?' (respostas guardadas para o Dia 6)",
+   "gancho": "Hoje é dia de arrumar a casa por aqui",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-08/stories",
+   "postiz_id": "PENDENTE"
+  },
+  {
+   "data": "2026-12-08",
+   "formato": "perfil",
+   "pilar": "CONVERTER",
+   "tema": "Kit do perfil: 4 capas de destaque (Começar aqui, Dicas de WhatsApp, Resultados, Guia grátis) + story 'Começar aqui', enviados ao Osteni sem agendar",
+   "gancho": "Aqui é WhatsApp que vende, sem enrolação",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-08/perfil",
+   "postiz_id": null
   }
  ]
 }
