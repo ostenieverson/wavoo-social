@@ -11,16 +11,16 @@
 - Conteúdo original. Nada de repost ou marca d'água de outra rede.
 
 ## Cadência diária (2 a 5 publicações/dia contando Stories)
-| Dia | Feed | Reel automático | Stories |
-|---|---|---|---|
-| Seg | Carrossel ATRAIR | — | 2 |
-| Ter | Post único PROVA | Reel do RODÍZIO (ver "Formatos de reel") | 2 |
-| Qua | Carrossel SUPORTE (repete o tema do blog de quarta) | — | 3 |
-| Qui | **Carrossel com imagens IA** (storytelling) | **Reel LABORATÓRIO** (formato novo, como trial reel) | 2 |
-| Sex | Carrossel CONVERTER | — | 3 |
-| Sáb | — | Reel de HISTÓRIA (alterna mini-filme e história animada) | 2 |
-| Dom | — | — | 1 (pergunta "responde esse story") |
-Horários base (testar e ajustar pelo Insights): feed 11h30, reel 18h30, stories 9h / 13h / 20h (America/Sao_Paulo).
+| Dia | Feed (1 por dia) | Stories |
+|---|---|---|
+| Seg | Carrossel ATRAIR (11h30) | 2 |
+| Ter | Post único (PROVA, quadro "não fale / fale", número com fonte ou chat de situação) (11h30) | 2 |
+| Qua | Carrossel SUPORTE: post mais recente do blog vira carrossel (11h30) | 3 |
+| Qui | **Reel LABORATÓRIO** (formato novo, trial reel) (18h30) | 2 |
+| Sex | Carrossel CONVERTER (11h30) | 3 |
+| Sáb | Reel de HISTÓRIA (alterna mini-filme e história animada) (18h30) | 2 |
+| Dom | — (só stories) | 1–2 |
+Regra (v2, 07/12/2026): 1 publicação de feed por dia; carrossel 3x por semana (é o formato com mais views do perfil), reel 2x por semana. Horários só nas janelas 11h30–13h ou 18h–20h.
 
 ## Pilares
 - ATRAIR (40%): dores de quem vende pelo WhatsApp. Lead esquecido, demora na primeira resposta, vendedor que sai e leva o histórico, follow-up que ninguém faz, atendimento fora do horário, mensagens espalhadas em vários celulares.
@@ -145,3 +145,12 @@ Ideias adaptadas da observação de concorrentes (ex.: @neurochatbot, nov/2026).
 7. [feito 2026-11-17] "Quanto maior a equipe, mais o WhatsApp vira bagunça": 1 celular por atendente vs. caixa compartilhada com responsável por conversa.
 8. Rosto do fundador (Osteni) em reels curtos de opinião, alternando com os sem rosto: aumenta confiança no produto.
 O que NÃO repetir deles: legenda genérica, mesma legenda em posts diferentes, CTA só "agende uma demonstração", arte sem gancho. O engajamento deles é baixo apesar de 10 mil seguidores: vale a ideia, não a execução.
+
+
+## Regras do agente v2 (07/12/2026) — ver brand/agente-prompt.md
+- Meta da semana é conversão, não volume: quem nunca viu o perfil precisa entender em 5 segundos por que seguir @wavoo.ai. Se a peça não passa nesse teste, reescrever o gancho antes da arte.
+- Tom: direto, confiante, "você", frases curtas, sem linguagem corporativa nem jargão de marketing; fale como quem atende loja todo dia.
+- 1 ideia central e 1 CTA por peça (nunca seguir + salvar + comentar + enviar juntos). Em pelo menos 3 peças por semana o CTA é SEGUIR, com motivo concreto ("segue para receber a resposta pronta de amanhã"). Nos outros dias alternar salvar, enviar ou comentar, sempre com motivo.
+- GUIA é recompensa de um post útil, nunca o tema do post. A DM do guia termina com uma pergunta que vira conversa.
+- Proibido sugerir follow-back, troca de follows ou compra de seguidores.
+- Fim de semana: medir por peça visitas ao perfil, novos seguidores, salvamentos e compartilhamentos (não só views). Formato sem salvamento, compartilhamento ou seguidor em 2 posts seguidos: trocar o gancho, não o tema.

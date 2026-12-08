@@ -52,6 +52,6 @@ Plano revisado até quarta 09/12 (substitui o anterior):
 - Sáb 05/12 18h30 — reel MINI-FILME "Dezembro não espera" (filme-dezembro) [agendado].
 - Dom 06/12 — stories (1 com enquete real postada pelo Osteni).
 - Seg 07/12 11h30 — CARROSSEL MENSAGENS PRONTAS em estética de caderno/papel: "Cliente sumiu em dezembro? Manda essas 3 mensagens" (cada mensagem num balão de WhatsApp sobre papel; CTA salvar + "comenta GUIA" para o guia com 20 mensagens).
-- Ter 08/12 18h30 — REEL QUADRO NÃO x SIM, sem voz, som em alta: "❌ Não fale isso / ✅ Fale isso no WhatsApp em dezembro" com 6–8 trocas de frase aparecendo linha a linha (frases NOSSAS, diferentes das da referência). Substitui a lista do especialista.
+- Ter 08/12 11h30 — POST ÚNICO QUADRO NÃO x SIM (cadência v2: terça é post único): "❌ Não fale isso / ✅ Fale isso no WhatsApp em dezembro" com 5–6 trocas de frase NOSSAS, estética de caderno/papel; CTA seguir ("segue pra receber as próximas frases prontas").
 - Qua 09/12 — carrossel de suporte (blog), e a pesquisa semanal às 18h47.
-- Qui 10/12 — laboratório definido pela pesquisa de quarta.
+- Qui 10/12 18h30 — REEL LABORATÓRIO definido pela pesquisa de quarta (trial reel).
