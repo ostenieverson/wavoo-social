@@ -40,8 +40,8 @@ Plano até a próxima pesquisa (quarta 09/12):
 - Sex 04/12 20h30 — POV/HUMOR "POV: você vende pelo WhatsApp" (sem voz, som em alta) [publicado: pov-oi].
 - Sáb 05/12 18h30 — MINI-FILME "Dezembro não espera" (piloto filme-dezembro).
 - Dom 06/12 — story com sticker real de enquete (Osteni posta pelo app).
-- Ter 08/12 18h30 — LISTA DO ESPECIALISTA, sem voz: "5 erros que fazem o cliente sumir no WhatsApp" (1 erro por tela, texto enorme, pede salvar).
-- Qui 10/12 (laboratório) — NÚMERO-CHOQUE em pergunta, como trial reel; ou o formato que a pesquisa de quarta indicar.
+- (substituído) Ter 08/12 18h30 — LISTA DO ESPECIALISTA, sem voz: "5 erros que fazem o cliente sumir no WhatsApp" (1 erro por tela, texto enorme, pede salvar).
+- (substituído) Qui 10/12 (laboratório) — NÚMERO-CHOQUE em pergunta, como trial reel; ou o formato que a pesquisa de quarta indicar.
 - Pendente com o Osteni: algum cliente real (ex.: conta que já usa o agente de IA) topa gravar ou autorizar um depoimento curto? É o formato que a Kommo mais roda.
 
 
