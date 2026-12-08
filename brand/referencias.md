@@ -55,3 +55,7 @@ Plano revisado até quarta 09/12 (substitui o anterior):
 - Ter 08/12 11h30 — POST ÚNICO QUADRO NÃO x SIM (cadência v2: terça é post único): "❌ Não fale isso / ✅ Fale isso no WhatsApp em dezembro" com 5–6 trocas de frase NOSSAS, estética de caderno/papel; CTA seguir ("segue pra receber as próximas frases prontas").
 - Qua 09/12 — carrossel de suporte (blog), e a pesquisa semanal às 18h47.
 - Qui 10/12 18h30 — REEL LABORATÓRIO definido pela pesquisa de quarta (trial reel).
+
+
+## Plano da semana 08/12 a 14/12 — SUBSTITUI os planos acima
+Vale o plano de crescimento de 7 dias: brand/plano-7-dias.md (dia a dia, com tema, formato e CTA). A pesquisa semanal de 09/12 deve planejar a partir de 15/12 (semana 2), sem mexer nesta semana.

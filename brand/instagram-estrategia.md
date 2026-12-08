@@ -20,7 +20,7 @@
 | Sex | Carrossel CONVERTER (11h30) | 3 |
 | Sáb | Reel de HISTÓRIA (alterna mini-filme e história animada) (18h30) | 2 |
 | Dom | — (só stories) | 1–2 |
-Regra (v2, 07/12/2026): 1 publicação de feed por dia; carrossel 3x por semana (é o formato com mais views do perfil), reel 2x por semana. Horários só nas janelas 11h30–13h ou 18h–20h.
+Semana 08/12 a 14/12: vale brand/plano-7-dias.md (tem prioridade sobre esta tabela). Regra (v2, 07/12/2026): no máximo 1 publicação de feed por dia; carrossel 3x por semana (é o formato com mais views do perfil), reel 2x por semana. Horários só nas janelas 11h30–13h ou 18h–20h.
 
 ## Pilares
 - ATRAIR (40%): dores de quem vende pelo WhatsApp. Lead esquecido, demora na primeira resposta, vendedor que sai e leva o histórico, follow-up que ninguém faz, atendimento fora do horário, mensagens espalhadas em vários celulares.
