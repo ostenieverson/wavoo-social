@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reel animado "caso de negócio" (estilo infográfico em capítulos) para o @wavooai.
+"""Reel animado "caso de negócio" (estilo infográfico em capítulos) para o @wavoo.ai.
 
 Uso:
   python3 scripts/render_caso.py media/AAAA-MM-DD/caso-x/spec.json
@@ -253,7 +253,7 @@ body::before{{content:"";position:absolute;inset:0;{grain}{'' if c['grain'] else
 </style></head><body>
 <div class="chap">{segs}</div>
 {scene_html(s)}
-<div class="foot"><img src="file://{LOGOS / c['logo']}"><span>@wavooai</span></div>
+<div class="foot"><img src="file://{LOGOS / c['logo']}"><span>@wavoo.ai</span></div>
 <script>
 const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
 const fmt=(n,dots)=>dots?n.toLocaleString('pt-BR'):String(n);

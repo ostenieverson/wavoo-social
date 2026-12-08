@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MINI-FILME: reel cinematográfico com fotos IA em movimento, narração (voz Charon) e legenda grande. @wavooai.
+"""MINI-FILME: reel cinematográfico com fotos IA em movimento, narração (voz Charon) e legenda grande. @wavoo.ai.
 
 Uso:
   python3 scripts/render_filme.py media/AAAA-MM-DD/<slug>/spec.json [--trilha]

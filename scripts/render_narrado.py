@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reel narrado estilo anúncio (fundo claro, telas do WavooAI animadas, legenda curta sincronizada) para o @wavooai.
+"""Reel narrado estilo anúncio (fundo claro, telas do WavooAI animadas, legenda curta sincronizada) para o @wavoo.ai.
 
 Uso:
   python3 scripts/render_narrado.py media/AAAA-MM-DD/<slug>/spec.json [--trilha]
@@ -265,7 +265,7 @@ body{{background:{BG};color:{NAVY};font-family:Inter,sans-serif;position:relativ
 <div class="prog"><i></i></div>
 <div class="wrap">{scene_html(s, D)}</div>
 <div class="cap"><div id="cap"></div></div>
-<div class="foot"><img src="file://{LOGO}"><span>@wavooai</span></div>
+<div class="foot"><img src="file://{LOGO}"><span>@wavoo.ai</span></div>
 <script>
 const CAPS={caps_js}, D={D:.3f}, IDX={idx}, TOTAL={total:.3f}, START={start:.3f};
 const back=x=>{{const c1=1.70158,c3=c1+1;x=Math.min(1,Math.max(0,x));return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);}};

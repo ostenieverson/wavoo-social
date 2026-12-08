@@ -127,9 +127,9 @@ def body_for(slide, fmt, idx, total, theme):
         main = f'{badge}{kick}<h2 class="t-l">{titulo}</h2>{texto}'
 
     counter = f'<span>{idx+1}/{total}</span>' if fmt == "carrossel" and total > 1 and not foto else ('<span>→</span>' if foto and fmt == "carrossel" and idx < total - 1 else "")
-    foot = f'<div class="foot">{wordmark(c)}<span>@wavooai</span>{counter}</div>'
+    foot = f'<div class="foot">{wordmark(c)}<span>@wavoo.ai</span>{counter}</div>'
     if fmt == "reel":
-        foot = f'<div class="foot reel">{wordmark(c)}<span>@wavooai</span></div>'
+        foot = f'<div class="foot reel">{wordmark(c)}<span>@wavoo.ai</span></div>'
     bg = (f'<div class="bgimg" style="background-image:url(\'file://{foto}\')"></div><div class="shade"></div>') if foto else ""
     top = f'<div class="topcount">{str(idx+1).zfill(2)}/{str(total).zfill(2)}</div>' if foto and fmt == "carrossel" and total > 1 else ""
     if slide.get("notificacoes"):

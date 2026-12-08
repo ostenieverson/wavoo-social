@@ -1,4 +1,4 @@
-# Referências de formato — @wavooai
+# Referências de formato — @wavoo.ai
 
 Perfis e peças que o Osteni indicou como inspiração e achados das pesquisas semanais. PESO DAS FONTES: a referência principal é o que está viralizando organicamente (reels, carrosséis e posts com muitas visualizações, envios e comentários no Instagram e no TikTok). Anúncio pago é sinal secundário: tempo no ar não prova resultado (a própria Meta recomenda trocar criativo que cansa), serve só para ver estruturas e ganchos. Use para FORMATO, RITMO e LINGUAGEM VISUAL; nunca copie assunto, frase, roteiro ou arte. Cada linha diz o que aproveitar.
 O laboratório de quinta escolhe daqui um formato ainda não testado (coluna "Testado").
@@ -46,7 +46,7 @@ Plano até a próxima pesquisa (quarta 09/12):
 
 
 ## Pesquisa 2026-12-04 (parte orgânica, Instagram logado, busca #vendaspelowhatsapp)
-O que viraliza no nosso nicho NÃO é produto: é ajuda prática para quem vende pelo WhatsApp — frases prontas, "não fale isso / fale isso", mensagens para recuperar cliente sumido, passo a passo para salvar — quase sempre com uma pessoa real ou estética feita à mão. Os posts de 3 mil a 45 mil curtidas são de criadores de vendas, não de empresas de software. Lição para o @wavooai: entregar o script de graça (o produto aparece só no fim ou na legenda) e parecer feito por gente.
+O que viraliza no nosso nicho NÃO é produto: é ajuda prática para quem vende pelo WhatsApp — frases prontas, "não fale isso / fale isso", mensagens para recuperar cliente sumido, passo a passo para salvar — quase sempre com uma pessoa real ou estética feita à mão. Os posts de 3 mil a 45 mil curtidas são de criadores de vendas, não de empresas de software. Lição para o @wavoo.ai: entregar o script de graça (o produto aparece só no fim ou na legenda) e parecer feito por gente.
 Plano revisado até quarta 09/12 (substitui o anterior):
 - Sex 04/12 20h30 — reel POV/HUMOR (pov-oi) [agendado].
 - Sáb 05/12 18h30 — reel MINI-FILME "Dezembro não espera" (filme-dezembro) [agendado].
