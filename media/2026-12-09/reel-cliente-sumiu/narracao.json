@@ -1,0 +1,12 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Leia como um criador de conteúdo brasileiro de negócios no Instagram, num reel curto que prende: voz masculina jovem, energia alta, ritmo rápido, entonação bem variada, tom de conversa com o dono de uma loja que vende pelo WhatsApp. Ênfase forte na palavra mais importante de cada frase. Nada de locutor nem de pausa longa.",
+ "falas": [
+  {"arquivo": "voz/cena01.mp3", "texto": "Seu cliente não sumiu. Ele só comprou de quem respondeu primeiro."},
+  {"arquivo": "voz/cena02.mp3", "texto": "Dez e catorze da manhã: ela pergunta se ainda tem no tamanho M."},
+  {"arquivo": "voz/cena03.mp3", "texto": "A resposta chega às três da tarde. Tarde demais: ela já comprou em outra loja."},
+  {"arquivo": "voz/cena04.mp3", "texto": "Agora a mesma pergunta, respondida em um minuto. Venda fechada."},
+  {"arquivo": "voz/cena05.mp3", "texto": "Segue a Wavoo pra receber uma dica de WhatsApp por dia."}
+ ]
+}
