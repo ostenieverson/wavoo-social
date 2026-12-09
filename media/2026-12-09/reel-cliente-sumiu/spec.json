@@ -1,0 +1,92 @@
+{
+ "formato": "narrado",
+ "saida": "media/2026-12-09/reel-cliente-sumiu",
+ "acelerar": 1.12,
+ "cenas": [
+  {
+   "tipo": "frase",
+   "kicker": "O cliente que some 👻",
+   "linhas": [
+    "Seu cliente ==não sumiu.==",
+    "Ele comprou de quem **respondeu primeiro.**"
+   ],
+   "fala": "Seu cliente **não sumiu**. Ele só comprou de quem **respondeu primeiro**."
+  },
+  {
+   "tipo": "chat",
+   "nome": "Bia",
+   "status": "online",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Esse vestido azul ainda tem no M?",
+     "hora": "10:14"
+    },
+    {
+     "de": "cliente",
+     "texto": "Consigo retirar hoje? 🙏",
+     "hora": "10:15"
+    }
+   ],
+   "rodape": "Visto às 10:16 · sem resposta",
+   "fala": "Dez e catorze da manhã: ela pergunta se ainda tem no **tamanho M**.",
+   "respiro": 0.7
+  },
+  {
+   "tipo": "chat",
+   "nome": "Bia",
+   "status": "online",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Oi? 😅",
+     "hora": "11:48"
+    },
+    {
+     "de": "loja",
+     "texto": "Oiii, tem sim! Quer que separe?",
+     "hora": "15:03"
+    },
+    {
+     "de": "cliente",
+     "texto": "Ah, já comprei em outra loja. Obrigada!",
+     "hora": "15:21"
+    }
+   ],
+   "fala": "A resposta chega às três da tarde. **Tarde demais**: ela já comprou em outra loja.",
+   "rodape": "5 horas depois…",
+   "respiro": 0.7
+  },
+  {
+   "tipo": "chat",
+   "nome": "Bia",
+   "status": "online",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Esse vestido azul ainda tem no M?",
+     "hora": "10:14"
+    },
+    {
+     "de": "loja",
+     "texto": "Tem sim! Separo pra você retirar hoje às 17h?",
+     "hora": "10:15"
+    },
+    {
+     "de": "cliente",
+     "texto": "Separa! Te mando o Pix agora 💙",
+     "hora": "10:16"
+    }
+   ],
+   "fala": "Agora a mesma pergunta, respondida em **um minuto**. Venda fechada.",
+   "rodape": "Respondido em 1 minuto ⚡",
+   "respiro": 0.7
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Segue a ==@wavoo.ai==",
+   "texto": "Uma dica de WhatsApp por dia, pra você vender mais sem perder cliente na fila.",
+   "fala": "Segue a **Wavoo** pra receber uma dica de WhatsApp por dia."
+  }
+ ]
+}

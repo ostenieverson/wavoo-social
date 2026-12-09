@@ -1,0 +1,16 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-09/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Bastidor de quarta 🎬",
+   "titulo": "Hoje às 19h sai o reel ==do cliente que some==",
+   "texto": "Montei em cima de uma cena que todo lojista conhece: a pergunta que fica sem resposta até de tarde. **Spoiler: a cena das 15h dói.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Me conta 👇",
+   "titulo": "Em quanto tempo você ==responde um cliente== hoje?",
+   "texto": "Sem julgamento, do jeito que for: responde aqui na mensagem. **No domingo eu junto as respostas e comento.**"},
+  {"layout": "frase", "imagem": "st3.png", "kicker": "Saiu no feed 🎬",
+   "titulo": "Seu cliente não sumiu. ==Ele comprou de quem respondeu primeiro.==",
+   "texto": "O reel tá no perfil. **Segue a @wavoo.ai pra receber a dica de WhatsApp de amanhã.**"}
+ ]
+}
