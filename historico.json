@@ -764,6 +764,36 @@
    "cta": "seguir",
    "pasta": "media/2026-12-08/perfil",
    "postiz_id": "cmxekz6gu005e1m7eubvkblff, cmxekz6h8005f1m7exxg4ut73, cmxekz6hw005g1m7emfm9pklu, cmxekz6il005h1m7e7o85sf6f (capas como story, 18h00-18h15, ordem inversa)"
+  },
+  {
+   "data": "2026-12-09",
+   "formato": "reel",
+   "pilar": "ATRAIR",
+   "tema": "Plano 7 dias, Dia 2: o cliente que some — chat da Bia (personagem) pergunta às 10h14, resposta às 15h03, ela já comprou em outra loja; a mesma pergunta respondida em 1 minuto fecha a venda (voz Charon, ~21 s)",
+   "gancho": "Seu cliente não sumiu. Ele comprou de quem respondeu primeiro.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-09/reel-cliente-sumiu",
+   "postiz_id": "cmxfyzgcs005p1m7eb1rnmuab",
+   "horario": "19:00",
+   "status": "rascunho",
+   "formato_reel": "chat-ao-vivo",
+   "tipo_gancho": "frase-tese",
+   "som": "Lost Boyz (Instrumental) — Mani Draper"
+  },
+  {
+   "data": "2026-12-09",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Plano 7 dias, Dia 2: bastidor do reel (19h) + pergunta aberta 'Em quanto tempo você responde um cliente hoje?' (respostas guardadas para o Dia 6) + repost do reel com CTA seguir",
+   "gancho": "Hoje às 19h sai o reel do cliente que some",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-09/stories",
+   "postiz_id": "cmxfyzgd8005q1m7eu4eny6tt, cmxfyzge1005r1m7en1pqrlur, cmxfyzgeu005s1m7ef5494hg7",
+   "horario": "09:00, 13:00, 20:00",
+   "status": "rascunho",
+   "obs": "Home wavoo.com.br não lida nesta execução (WebFetch sem permissão); peças não citam recursos do produto."
   }
  ]
 }
