@@ -1,0 +1,13 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-10/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Saiu no feed ✍️",
+   "titulo": "5 respostas prontas pra ==copiar e colar==",
+   "texto": "Preço, entrega, troca, \"vou pensar\" e o cliente que sumiu. **Tá no carrossel de hoje. Salva pra ter na mão.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Parte 2 · bônus 👟",
+   "titulo": "\"Se eu levar dois, ==faz desconto?==\"",
+   "texto": "Responde assim: **\"Levando os dois, fica R$ [valor] no Pix. Separo os dois pra você?\"** Desconto que você já tinha planejado, e a conversa anda."}
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-10/carrossel-5-respostas",
+ "slides": [
+  {"layout": "capa", "imagem": "img01.png", "selo": "Salve e\ncopie",
+   "titulo": "5 respostas prontas que ==seguram a venda==",
+   "texto": "Preço, entrega, troca, \"vou pensar\" e o cliente que sumiu. **É só copiar.**"},
+  {"layout": "texto", "imagem": "img02.png",
+   "titulo": "As frases que ==travam a venda==",
+   "texto": "Você ouve todo dia. **Resposta improvisada vira cliente perdido.**",
+   "notificacoes": [
+    {"app": "WhatsApp", "nome": "Carla", "texto": "Achei caro 😕", "hora": "10:12"},
+    {"app": "WhatsApp", "nome": "Rafa", "texto": "Entrega no meu bairro?", "hora": "10:15"},
+    {"app": "Instagram", "nome": "@jo.santos", "texto": "E se não servir?", "hora": "10:21"}
+   ]},
+  {"layout": "chat", "titulo": "01 · \"Achei ==caro==\"", "contato": "Carla · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Achei caro 😕", "hora": "10:12"},
+    {"de": "empresa", "texto": "Entendo! Esse é couro legítimo, com garantia de [X] dias. Quer que eu te mostre uma opção a partir de R$ [valor]?", "hora": "10:13"},
+    {"de": "cliente", "texto": "Quero! Manda as duas", "hora": "10:13"}
+   ]},
+  {"layout": "chat", "tema": "claro", "titulo": "02 · ==Entrega== e prazo", "contato": "Rafa · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Entrega no meu bairro? Chega quando?", "hora": "10:15"},
+    {"de": "empresa", "texto": "Entrega sim! Pedindo até [hora], chega [dia]. O frete pra aí fica R$ [valor]. Fecho o seu?", "hora": "10:16"},
+    {"de": "cliente", "texto": "Fecha 🙌", "hora": "10:16"}
+   ]},
+  {"layout": "texto", "imagem": "img03.png", "numero_etapa": "03",
+   "titulo": "\"E se ==não servir?==\"",
+   "texto": "\"Troca em até **[X] dias**, é só trazer com a etiqueta. Me fala seu número que eu separo o par certo?\""},
+  {"layout": "chat", "titulo": "04 · \"Vou ==pensar==\"", "contato": "Paula · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Vou pensar e te falo", "hora": "14:40"},
+    {"de": "empresa", "texto": "Claro, sem pressa 😊 Ficou dúvida de tamanho ou de valor? Se quiser, seguro o par até amanhã às [hora].", "hora": "14:41"},
+    {"de": "cliente", "texto": "Foi o tamanho. Ela calça 37, serve?", "hora": "14:43"}
+   ]},
+  {"layout": "chat", "tema": "claro", "titulo": "05 · O cliente ==que sumiu==", "contato": "Bruno · WhatsApp",
+   "mensagens": [
+    {"de": "sistema", "texto": "2 dias sem resposta"},
+    {"de": "empresa", "texto": "Oi, [nome]! Aquele par ainda tá separado aqui 👟 Quer que eu mande uma foto dele no pé pra você decidir?", "hora": "11:05"},
+    {"de": "cliente", "texto": "Nossa, esqueci! Manda sim", "hora": "11:20"}
+   ]},
+  {"layout": "comparacao", "titulo": "Agora imagina ==a equipe toda==",
+   "antes": {"titulo": "Cada um no seu celular", "itens": ["Cada um improvisa a resposta", "O \"vou pensar\" fica pra trás", "Ninguém volta em quem sumiu"]},
+   "depois": {"titulo": "No WavooAI", "itens": ["Todas as conversas numa caixa só", "Histórico do cliente na tela", "Retomada automática no dia certo*"]},
+   "texto": "*Retomada automática nos planos Scale e Elite."},
+  {"layout": "cta", "imagem": "img04.png",
+   "titulo": "Salva pra usar ==na próxima mensagem==",
+   "texto": "Troca o que está entre colchetes pelo seu preço, prazo e regra de troca. **Quando o cliente perguntar, a resposta já tá pronta.**"}
+ ]
+}
