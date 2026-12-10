@@ -794,6 +794,34 @@
    "horario": "09:00, 13:00, 20:00",
    "status": "rascunho",
    "obs": "Home wavoo.com.br não lida nesta execução (WebFetch sem permissão); peças não citam recursos do produto."
+  },
+  {
+   "data": "2026-12-10",
+   "formato": "carrossel-ia",
+   "pilar": "ATRAIR",
+   "tema": "Plano 7 dias, Dia 3: 5 respostas prontas (preço 'achei caro', entrega/prazo, troca 'e se não servir?', 'vou pensar', cliente que sumiu há 2 dias) em loja de calçados (personagem ilustrativa) + comparação equipe: caixa única, histórico, retomada automática (Scale/Elite)",
+   "gancho": "5 respostas prontas que seguram a venda",
+   "cta": "salvar",
+   "palavra_chave": null,
+   "formato_reel": null,
+   "tipo_gancho": null,
+   "pasta": "media/2026-12-10/carrossel-5-respostas",
+   "postiz_id": "cmxhe2k3u005x1m7eplupoxb0",
+   "horario": "12:00"
+  },
+  {
+   "data": "2026-12-10",
+   "formato": "stories",
+   "pilar": "SUPORTE",
+   "tema": "Plano 7 dias, Dia 3: repost do carrossel (salvar) + parte 2 bônus 'Se eu levar dois, faz desconto?' com resposta pronta (sem pergunta: 2 da semana já usadas)",
+   "gancho": "5 respostas prontas pra copiar e colar",
+   "cta": "salvar",
+   "palavra_chave": null,
+   "formato_reel": null,
+   "tipo_gancho": null,
+   "pasta": "media/2026-12-10/stories",
+   "postiz_id": "cmxhe2k4k005y1m7epqplxv8f, cmxhe2k5c005z1m7ejnvs4qkd",
+   "horario": "13:00, 20:00"
   }
  ]
 }
