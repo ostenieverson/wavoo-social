@@ -1,0 +1,29 @@
+{
+ "formato": "filme",
+ "sem_voz": true,
+ "saida": "media/2026-12-11/reel-erro-fim-do-dia",
+ "cenas": [
+  {"imagem": "img01.png", "topo": "Qual erro mais faz loja perder venda no WhatsApp?", "duracao": 2.8, "movimento": "zoom_in", "foco": "50% 35%",
+   "fala": "Não é o **preço**. ❌"},
+  {"imagem": "img02.png", "topo": "Qual erro mais faz loja perder venda no WhatsApp?", "duracao": 3.0, "movimento": "zoom_in", "foco": "50% 40%", "hora": "18:52",
+   "fala": "É deixar cliente **sem resposta** no fim do dia.",
+   "notificacao": {"app": "WhatsApp", "nome": "Carla", "texto": "Ainda tem o vestido no M?", "hora": "agora"}},
+  {"imagem": "img03.png", "duracao": 3.0, "movimento": "pan_dir", "foco": "50% 40%", "hora": "19:10",
+   "fala": "Você fecha a loja e pensa: **amanhã** eu respondo.",
+   "chat": [{"de": "cliente", "texto": "Ainda tem o vestido no M?", "hora": "18:52"}, {"de": "cliente", "texto": "Chega até sábado?", "hora": "18:53"}]},
+  {"imagem": "img04.png", "duracao": 3.2, "movimento": "zoom_in", "foco": "50% 30%", "hora": "09:05",
+   "fala": "De manhã ela **já comprou** em outro lugar.",
+   "chat": [{"de": "loja", "texto": "Bom dia, Carla! Tem sim 😊", "hora": "09:05"}, {"de": "cliente", "texto": "Ah, já comprei ontem à noite. Obrigada!", "hora": "09:12"}]},
+  {"imagem": "img05.png", "topo": "Antes de fechar a loja:", "duracao": 2.6, "movimento": "subir", "foco": "50% 35%",
+   "fala": "**2 passos** pra fila do fim do dia 👇"},
+  {"imagem": "img05.png", "topo": "Antes de fechar a loja:", "duracao": 3.6, "movimento": "zoom_out", "foco": "50% 35%",
+   "fala": "**1.** Quem chegou primeiro, responde **primeiro**.",
+   "chat": [{"de": "loja", "texto": "Carla, tem no M sim! Separo pra você? 😊", "hora": "18:55"}]},
+  {"imagem": "img06.png", "topo": "Antes de fechar a loja:", "duracao": 3.8, "movimento": "zoom_in", "foco": "50% 35%",
+   "fala": "**2.** Quem espera retorno recebe resposta **hoje**.",
+   "chat": [{"de": "loja", "texto": "Fernanda, confirmei: chega sábado, sim ✅", "hora": "18:58"}]},
+  {"tipo": "cartela", "duracao": 3.2, "fala": "",
+   "titulo": "Manda pra um lojista que precisa ver isso 📲",
+   "sub": "Cliente sem resposta à noite compra de outro de manhã."}
+ ]
+}

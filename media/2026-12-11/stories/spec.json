@@ -1,0 +1,13 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-11/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Bastidor 🎬",
+   "titulo": "Editando o reel de ==hoje às 19h==",
+   "texto": "O erro que mais faz loja perder venda no WhatsApp. **Spoiler: não é preço.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Opinião curta",
+   "titulo": "Desconto não salva ==venda sem resposta==",
+   "texto": "Quem esperou a noite toda já comprou de quem respondeu. **O reel de hoje tem 2 passos pra fechar a loja sem ninguém na fila.**"}
+ ]
+}
