@@ -1,0 +1,12 @@
+{
+ "st1.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 13
+ },
+ "st2.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 78
+ }
+}
