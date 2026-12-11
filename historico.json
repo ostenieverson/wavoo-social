@@ -822,6 +822,32 @@
    "pasta": "media/2026-12-10/stories",
    "postiz_id": "cmxhe2k4k005y1m7epqplxv8f, cmxhe2k5c005z1m7ejnvs4qkd",
    "horario": "13:00, 20:00"
+  },
+  {
+   "data": "2026-12-11",
+   "formato": "reel",
+   "pilar": "ATRAIR",
+   "tema": "Plano 7 dias, Dia 4: o erro silencioso — lojista de roupas (personagem) fecha a loja às 19h10 com a cliente Carla sem resposta ('ainda tem o vestido no M?'); de manhã ela já comprou em outro lugar; 2 passos antes de fechar: quem chegou primeiro responde primeiro, quem espera retorno recebe hoje (sem voz, 25 s, trilha I'm A Star (Instrumental))",
+   "gancho": "Qual erro mais faz loja perder venda no WhatsApp?",
+   "cta": "compartilhar",
+   "palavra_chave": null,
+   "formato_reel": "lista-relampago",
+   "tipo_gancho": "pergunta direta",
+   "pasta": "media/2026-12-11/reel-erro-fim-do-dia",
+   "postiz_id": "cmxitu7kb00631m7era6trpef",
+   "horario": "19:00"
+  },
+  {
+   "data": "2026-12-11",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Plano 7 dias, Dia 4: bastidor (editando o reel das 19h, spoiler: não é preço) + opinião curta 'desconto não salva venda sem resposta' (sem pergunta)",
+   "gancho": "Editando o reel de hoje às 19h",
+   "cta": null,
+   "palavra_chave": null,
+   "pasta": "media/2026-12-11/stories",
+   "postiz_id": "cmxitu7ks00641m7e9xf59ock, cmxitu7lh00651m7egeahdjpf",
+   "horario": "12:00, 19:30"
   }
  ]
 }
