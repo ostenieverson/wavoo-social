@@ -848,6 +848,32 @@
    "pasta": "media/2026-12-11/stories",
    "postiz_id": "cmxitu7ks00641m7e9xf59ock, cmxitu7lh00651m7egeahdjpf",
    "horario": "12:00, 19:30"
+  },
+  {
+   "data": "2026-12-12",
+   "formato": "carrossel-ia",
+   "pilar": "PROVAR",
+   "tema": "Plano 7 dias, Dia 5: prova antes x depois — loja de bolsas (personagem ilustrativo) no mesmo sábado: 3 celulares sem dono e a cliente Júlia que pergunta às 10h14, recebe resposta às 14h20 e já comprou em outra loja x caixa única com responsável e histórico, resposta em 1 min, card no Kanban (Grow), IA sugere resposta (Scale/Elite); situação-modelo dita na legenda",
+   "gancho": "O mesmo sábado, antes e depois",
+   "cta": "seguir",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-12/carrossel-antes-depois",
+   "postiz_id": "cmxk931ga00691m7ecjmj9pjj",
+   "horario": "12:00",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-12",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Plano 7 dias, Dia 5: repost do carrossel antes/depois (13h) + opinião curta 'organizar não é contratar mais gente, é saber quem responde' (20h) + story de sticker real 'Qual dúvida de WhatsApp tá travando sua loja?' enviado ao Osteni para postar pelo app (3ª pergunta da semana; respostas viram os stories de domingo)",
+   "gancho": "Qual dúvida de WhatsApp tá travando sua loja?",
+   "cta": "seguir",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-12/stories",
+   "postiz_id": "cmxk931gq006a1m7evl4ktibb, cmxk931h7006b1m7e1o0ruba2",
+   "horario": "13:00, 20:00",
+   "status": "rascunho"
   }
  ]
 }
