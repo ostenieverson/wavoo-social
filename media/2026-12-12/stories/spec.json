@@ -1,0 +1,13 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-12/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Saiu no feed 👀",
+   "titulo": "O mesmo sábado, ==antes e depois==",
+   "texto": "Desliza o carrossel de hoje e vê **de que lado a sua loja tá agora.**"},
+  {"layout": "frase", "imagem": "st3.png", "kicker": "Opinião de sábado",
+   "titulo": "Organizar não é ==contratar mais gente==",
+   "texto": "É saber **quem responde cada cliente.** O resto vem depois."}
+ ]
+}

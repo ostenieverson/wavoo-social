@@ -1,0 +1,51 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-12/carrossel-antes-depois",
+ "slides": [
+  {"layout": "capa", "imagem": "img01.png", "selo": "Qual é\na sua loja?",
+   "titulo": "O mesmo sábado, ==antes e depois==",
+   "texto": "Mesma loja, mesmos clientes, mesmas perguntas. **Só o atendimento mudou.**"},
+  {"layout": "texto", "imagem": "img02.png", "numero_etapa": "ANTES",
+   "titulo": "Três celulares, ==nenhum dono==",
+   "texto": "Cada vendedor responde no seu. **Ninguém sabe quem já respondeu quem.**",
+   "notificacoes": [
+    {"app": "WhatsApp", "nome": "Júlia", "texto": "Ainda tem a bolsa caramelo?", "hora": "10:14"},
+    {"app": "Instagram", "nome": "@rafa.lima", "texto": "Faz entrega hoje?", "hora": "10:22"},
+    {"app": "WhatsApp", "nome": "Marcos", "texto": "E aí, separou minha carteira?", "hora": "10:31"}
+   ]},
+  {"layout": "chat", "titulo": "Antes: a resposta ==chega tarde==", "contato": "Júlia · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Oi! Ainda tem a bolsa caramelo?", "hora": "10:14"},
+    {"de": "sistema", "texto": "4 horas sem resposta"},
+    {"de": "empresa", "texto": "Oi Júlia, tem sim! Quer que separe?", "hora": "14:20"},
+    {"de": "cliente", "texto": "Ah, já comprei em outra loja. Obrigada!", "hora": "14:26"}
+   ]},
+  {"layout": "lista", "tema": "claro", "titulo": "Antes: o que ==ninguém via==",
+   "itens": ["Cliente respondido duas vezes, ou nenhuma", "Prazo de entrega diferente em cada celular", "\"Te chamo segunda\" que nunca chegou", "Dono sem saber quanto tinha em negociação"]},
+  {"layout": "texto", "imagem": "img03.png", "numero_etapa": "DEPOIS",
+   "titulo": "Uma caixa só, ==com dono==",
+   "texto": "WhatsApp e Instagram na mesma fila. **Cada conversa com responsável e histórico à vista.**"},
+  {"layout": "chat", "tema": "claro", "titulo": "Depois: a Júlia ==fecha na hora==", "contato": "Júlia · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Oi! Ainda tem a bolsa caramelo?", "hora": "10:14"},
+    {"de": "sistema", "texto": "Atribuída a Lucas · histórico: comprou em outubro"},
+    {"de": "empresa", "texto": "Oi Júlia! Tem sim 😊 Separo pra você retirar hoje ou mando entregar?", "hora": "10:15"},
+    {"de": "cliente", "texto": "Separa! Passo aí às 15h", "hora": "10:16"}
+   ]},
+  {"layout": "kanban", "titulo": "Depois: cada conversa ==vira card==",
+   "colunas": [
+    {"titulo": "Interessado", "cards": ["Rafa · entrega hoje?", "Marcos · carteira"]},
+    {"titulo": "Separado", "cards": ["Júlia · bolsa caramelo"]},
+    {"titulo": "Vendido", "cards": ["Paula · mochila", "Bia · cinto"]}
+   ],
+   "texto": "Você vê o funil inteiro sem abrir celular por celular. *CRM Kanban a partir do plano Grow."},
+  {"layout": "comparacao", "titulo": "O que ==mudou de verdade==",
+   "antes": {"titulo": "Antes", "itens": ["Cada um no seu celular", "Resposta depende de quem viu", "Retorno fica na memória"]},
+   "depois": {"titulo": "No WavooAI", "itens": ["Uma caixa, com dono", "Histórico na tela", "IA sugere a resposta ao lado*"]},
+   "texto": "*Nexus IA nos planos Scale e Elite. Situação-modelo, para ilustrar."},
+  {"layout": "cta", "imagem": "img04.png",
+   "titulo": "Amanhã tem ==resposta pra você==",
+   "texto": "Domingo eu respondo nos stories as perguntas de WhatsApp que vocês mandaram. **Segue a @wavoo.ai pra não perder.**"}
+ ]
+}
