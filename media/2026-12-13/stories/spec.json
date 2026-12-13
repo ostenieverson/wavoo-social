@@ -1,0 +1,53 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-13/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Domingo de dúvidas ☕ 1/3",
+   "titulo": "\"Como responder todo mundo ==sem perder ninguém==?\"",
+   "texto": "Antes de responder, olha a fila: **quem chegou primeiro e quem tá esperando retorno.** Esses dois saem antes de qualquer outro."
+  },
+  {
+   "layout": "chat",
+   "kicker": "Domingo de dúvidas ☕ 2/3",
+   "titulo": "\"E quando o cliente diz ==vou pensar==?\"",
+   "contato": "Ana · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Gostei, mas vou pensar",
+     "hora": "16:40"
+    },
+    {
+     "de": "empresa",
+     "texto": "Claro! Te chamo amanhã às 10h pra ver se ficou alguma dúvida, pode ser?",
+     "hora": "16:41"
+    },
+    {
+     "de": "cliente",
+     "texto": "Pode sim 👍",
+     "hora": "16:41"
+    }
+   ],
+   "texto": "Não insiste na hora. **Combina o retorno. E chama mesmo.**",
+   "imagem": "st2.png"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st3.png",
+   "kicker": "Domingo de dúvidas ☕ 3/3",
+   "titulo": "\"Resposta pronta não fica ==robótica==?\"",
+   "texto": "Pronta não é robótica. Deixa um **[nome] e um detalhe do pedido** pra trocar. Personaliza em 5 segundos."
+  },
+  {
+   "layout": "frase",
+   "imagem": "st4.png",
+   "kicker": "Amanhã, 12h 👀",
+   "titulo": "4 passos pra ==organizar o WhatsApp== da loja",
+   "texto": "E um guia pra consultar no balcão. **Ficou alguma dúvida de fora? Manda no Direct** que ela vira story da semana."
+  }
+ ]
+}
