@@ -874,6 +874,19 @@
    "postiz_id": "cmxk931gq006a1m7evl4ktibb, cmxk931h7006b1m7e1o0ruba2",
    "horario": "13:00, 20:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-13",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Plano 7 dias, Dia 6 (sem feed): 'Domingo de dúvidas' em micro-história de 3 stories — responder todo mundo sem perder ninguém (fila: quem chegou primeiro e quem espera retorno), 'vou pensar' (combinar o retorno, chat), resposta pronta não fica robótica ([nome] + detalhe) — + aviso do carrossel de 4 passos/GUIA de segunda e convite a mandar dúvida no Direct (sem story de pergunta: cota semanal de 3 já usada). Dúvidas genéricas de lojista, sem atribuir a seguidores (respostas reais do Dia 1/5 não acessíveis ao agente). Roteiro de vídeo do Osteni em roteiro-video-osteni.md",
+   "gancho": "Como responder todo mundo sem perder ninguém?",
+   "palavra_chave": null,
+   "cta": "responder (Direct)",
+   "pasta": "media/2026-12-13/stories",
+   "horario": "12:00, 12:01, 13:00, 19:00",
+   "postiz_id": "cmxlogi7p006c1m7eozlv8mof, cmxlogi83006d1m7ee4a5ud3y, cmxlogi8n006e1m7eq9sk67az, cmxlogi9c006f1m7e1j21gjeu",
+   "pauta_reel_semana2": "\"E quando o cliente diz vou pensar?\" (combinar o retorno)"
   }
  ]
 }
