@@ -887,6 +887,32 @@
    "horario": "12:00, 12:01, 13:00, 19:00",
    "postiz_id": "cmxlogi7p006c1m7eozlv8mof, cmxlogi83006d1m7ee4a5ud3y, cmxlogi8n006e1m7eq9sk67az, cmxlogi9c006f1m7e1j21gjeu",
    "pauta_reel_semana2": "\"E quando o cliente diz vou pensar?\" (combinar o retorno)"
+  },
+  {
+   "data": "2026-12-14",
+   "formato": "carrossel-ia",
+   "pilar": "ATRAIR",
+   "tema": "Plano 7 dias, Dia 7: WhatsApp cheio sem venda — 4 passos sem ferramenta (marcar quem tá perto de comprar com etiqueta 'quente', terminar toda conversa com um combinado, arquivar o que já acabou, 15 min por dia só de retorno) em loja de cosméticos e presentes (personagem ilustrativa, cliente Renata) + comparação quando a equipe cresce (caixa com dono e histórico, Kanban Grow, retomada Scale/Elite); guia 'Cliente sumiu?' como recompensa no último slide",
+   "gancho": "WhatsApp cheio, venda que não vem?",
+   "cta": "comentar GUIA",
+   "palavra_chave": "GUIA",
+   "pasta": "media/2026-12-14/carrossel-guia-4-passos",
+   "postiz_id": "cmxn3xhiu006l1m7ectgqoy7p",
+   "horario": "12:00",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-14",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Plano 7 dias, Dia 7: dica-teste 'conta quantas conversas terminaram em ok' + aviso do post das 12h (11h45), repost do carrossel 'o passo 2 é o que quase todo mundo pula, testa em 3 conversas e me conta no Direct' (13h), opinião impopular 'WhatsApp cheio não é sinal de venda, é fila sem dono' (19h). Sem story de pergunta",
+   "gancho": "Conta quantas conversas terminaram em \"ok\"",
+   "cta": "responder (Direct)",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-14/stories",
+   "postiz_id": "cmxn3xhj9006m1m7e1xkbpxjb, cmxn3xhju006n1m7eaobu9lbe, cmxn3xhkf006o1m7esubm2bav",
+   "horario": "11:45, 13:00, 19:00",
+   "status": "rascunho"
   }
  ]
 }
