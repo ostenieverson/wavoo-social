@@ -33,3 +33,11 @@ Registro dos temas já roteirizados para o perfil pessoal, para não repetir pau
 - Sex 11/12 · FAMÍLIA E ROTINA · Meu dia em 45 segundos: código, casa e igreja · CTA: mandar pra alguém
 - Dom 13/12 · FÉ E PROPÓSITO · Sucesso pra mim tem nomes (família, servir, construir com gratidão) · CTA: salvar
 - Reserva · CONSTRUÇÃO · O dia em que o agente quebrou algo e o que mudei no processo · CTA: ERRO (parte 2: correção na tela)
+
+## Semana de 14/12/2026
+
+- Seg 14/12 · REAÇÃO IA · O agente que trabalha sem você pedir: o que faz sozinho e o que passa por aprovação (Google Gemini agent + minis 09/12, Claude Duet fora do preview 10/12, EY 99% com problema 03/12) · CTA: COLEGA
+- Qua 16/12 · BASTIDOR ZEVIAPHARMA · O rótulo do suplemento: 3 decisões da embalagem · CTA: RÓTULO
+- Sex 18/12 · CONSTRUÇÃO · Tarefa grande não vai inteira pro agente: como cortar em pedaços · CTA: PEDAÇOS (parte 2: tarefa real cortada)
+- Dom 20/12 · FÉ E PROPÓSITO + FAMÍLIA · Semana do Natal: o notebook fecha · CTA: mandar pra alguém
+- Reserva · CONSTRUÇÃO · 2026 em retrospectiva: o que construí com um time de agentes · CTA: 2027
