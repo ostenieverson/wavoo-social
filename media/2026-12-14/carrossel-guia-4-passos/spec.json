@@ -1,0 +1,115 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-14/carrossel-guia-4-passos",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01.png",
+   "selo": "Organize em\n4 passos",
+   "titulo": "WhatsApp cheio, ==venda que não vem?==",
+   "texto": "4 passos pra fazer hoje no seu WhatsApp. **Sem ferramenta nova, sem contratar ninguém.**"
+  },
+  {
+   "layout": "chat",
+   "titulo": "Toda conversa ==termina em \"ok\"==",
+   "contato": "Renata · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Quanto tá o kit de hidratação?",
+     "hora": "11:02"
+    },
+    {
+     "de": "empresa",
+     "texto": "R$ 89 😊",
+     "hora": "11:40"
+    },
+    {
+     "de": "cliente",
+     "texto": "Ok",
+     "hora": "11:41"
+    },
+    {
+     "de": "sistema",
+     "texto": "Ninguém falou mais nada"
+    }
+   ],
+   "texto": "Mensagem não falta. **Falta saber quem tá perto de comprar e o que fazer depois.**"
+  },
+  {
+   "layout": "texto",
+   "imagem": "img02.png",
+   "titulo": "Marque quem ==tá perto de comprar==",
+   "texto": "Perguntou preço, prazo ou Pix? Etiqueta **\"quente\"**. Essas você responde antes de todo o resto.",
+   "kicker": "Passo 1 de 4"
+  },
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "titulo": "Termine com ==um combinado==",
+   "contato": "Renata · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Quanto tá o kit de hidratação?",
+     "hora": "11:02"
+    },
+    {
+     "de": "empresa",
+     "texto": "R$ 89, Renata! Separo um pra você retirar hoje ou mando o Pix?",
+     "hora": "11:03"
+    },
+    {
+     "de": "cliente",
+     "texto": "Manda o Pix 🙌",
+     "hora": "11:04"
+    }
+   ],
+   "texto": "Troque o **\"qualquer coisa me chama\"** por uma pergunta com próximo passo.",
+   "kicker": "Passo 2 de 4"
+  },
+  {
+   "layout": "texto",
+   "titulo": "Arquive o que ==já acabou==",
+   "texto": "Pedido entregue, dúvida respondida, \"obrigado\" recebido: **arquiva.** Na frente fica só conversa que ainda pede ação.",
+   "kicker": "Passo 3 de 4"
+  },
+  {
+   "layout": "texto",
+   "imagem": "img03.png",
+   "titulo": "15 minutos por dia ==só de retorno==",
+   "texto": "Sempre no mesmo horário. Abre as conversas paradas e manda uma mensagem curta **com o nome e o produto.**",
+   "kicker": "Passo 4 de 4"
+  },
+  {
+   "layout": "comparacao",
+   "titulo": "Quando a equipe ==cresce==",
+   "antes": {
+    "titulo": "Na mão",
+    "itens": [
+     "Etiqueta em cada celular",
+     "Retorno depende da memória",
+     "Ninguém vê o todo"
+    ]
+   },
+   "depois": {
+    "titulo": "No WavooAI",
+    "itens": [
+     "Uma caixa, com dono e histórico",
+     "Card com etapa no funil*",
+     "Retomada automática**"
+    ]
+   },
+   "texto": "*CRM Kanban a partir do Grow. **Follow-up automático no Scale e no Elite."
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04.png",
+   "titulo": "Quer isso ==pronto pra consultar?==",
+   "texto": "Fiz um guia grátis com a cadência de retorno e 20 mensagens prontas pra copiar. **Eu te mando no Direct.**",
+   "palavra": "GUIA",
+   "canal": "comentario"
+  }
+ ]
+}

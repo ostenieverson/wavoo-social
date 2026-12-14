@@ -1,0 +1,16 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-14/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Segunda, antes de abrir a loja ☕",
+   "titulo": "Conta quantas conversas ==terminaram em \"ok\"==",
+   "texto": "Cada uma é alguém que perguntou e ficou sem próximo passo. **Às 12h sai o post com os 4 passos pra mudar isso.**"},
+  {"layout": "frase", "kicker": "Tá no feed 👆",
+   "titulo": "O passo 2 é o que ==quase todo mundo pula==",
+   "texto": "Trocar o \"qualquer coisa me chama\" por uma pergunta com próximo passo. **Testa hoje em 3 conversas e me conta no Direct.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Opinião impopular",
+   "titulo": "WhatsApp cheio ==não é sinal de venda==",
+   "texto": "É sinal de fila sem dono. **Venda vem de saber quem tá perto de comprar.**"}
+ ]
+}
