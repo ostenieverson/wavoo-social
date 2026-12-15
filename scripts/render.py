@@ -114,6 +114,12 @@ def body_for(slide, fmt, idx, total, theme):
         mk = slide.get("_mock")
         img = f'<div class="mockwrap"><img class="mockimg" src="file://{mk}"></div>' if mk else ""
         main = f'{kick}<h2 class="t-l">{titulo}</h2>{texto}{img}'
+    elif lay == "tweet":  # cartão estilo post de rede social (meme); autor fictício, sem @ real
+        resp = slide.get("respondendo", "")
+        rp = f'<div class="tw-q">{rich(resp)}</div>' if resp else ""
+        main = (f'{kick}<div class="tw"><div class="tw-h"><div class="tw-av">{html.escape(slide.get("emoji", "🛍️"))}</div>'
+                f'<div><b>{html.escape(slide.get("autor", "Quem vende pelo WhatsApp"))}</b><small>{html.escape(slide.get("quando", "agora"))}</small></div></div>'
+                f'{rp}<div class="tw-t">{rich(slide.get("titulo", ""))}</div></div>{texto}')
     elif lay == "enquete":  # story: deixa espaço para o sticker
         main = f'{kick}<h1 class="t-xl center">{titulo}</h1>{texto}<div class="sticker">{rich(slide.get("sticker","espaço do sticker"))}</div>'
     elif lay == "cena":  # reel
@@ -218,6 +224,12 @@ body:has(.bgimg)::before{{display:none}}
 .nt-ic{{flex:none;width:62px;height:62px;border-radius:16px;background:linear-gradient(135deg,#3DDC84,#1FAF5A)}}
 .nt-b{{flex:1}} .nt-h{{display:flex;justify-content:space-between;font:600 24px Inter;color:#55607A}} .nt-h b{{color:#101A31}}
 .nt-n{{font:700 30px Inter;margin-top:4px}} .nt-t{{font:400 30px/1.3 Inter;color:#26314F}}
+.tw{{background:#FFFFFF;color:#0F1419;border-radius:36px;padding:40px 44px;box-shadow:0 24px 70px #0008;display:flex;flex-direction:column;gap:22px}}
+.tw-h{{display:flex;gap:20px;align-items:center;font:700 32px Inter}} .tw-h small{{display:block;font:400 26px Inter;color:#536471}}
+.tw-av{{width:76px;height:76px;border-radius:50%;background:#FFD43B;display:flex;align-items:center;justify-content:center;font-size:40px}}
+.tw-q{{font:400 34px/1.35 Inter;color:#536471;border-left:6px solid #CFD9DE;padding-left:20px}}
+.tw-t{{font:600 {54 if fmt in ('story','reel') else 50}px/1.25 Inter;letter-spacing:-.5px}}
+.tw-t .mk{{color:#fff}}
 .selo{{position:absolute;top:70px;right:60px;z-index:5;background:#FFD43B;color:#101A31;font:900 34px/1.05 Outfit;padding:20px 28px;border-radius:22px;transform:rotate(6deg);box-shadow:0 14px 40px #0006;text-align:center;max-width:380px}}
 </style></head><body>{inner}</body></html>"""
 

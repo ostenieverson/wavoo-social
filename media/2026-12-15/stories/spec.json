@@ -1,0 +1,13 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-15/stories",
+ "slides": [
+  {"layout": "frase", "kicker": "Bastidor de amanhã 🎬",
+   "titulo": "A resposta seca x ==a resposta que vende==",
+   "texto": "Mesma pergunta do cliente, duas respostas. Uma encerra a conversa, a outra puxa o próximo passo.\n**Segue o @wavoo.ai pra ver amanhã às 11h30.**"},
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Pergunta da noite",
+   "titulo": "Qual frase de cliente ==você mais respondeu em 2026==? 😂",
+   "texto": "Responde aqui embaixo. **Eu leio todas.**"}
+ ]
+}

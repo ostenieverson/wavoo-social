@@ -1,0 +1,11 @@
+{
+ "formato": "post",
+ "tema": "escuro",
+ "saida": "media/2026-12-15/post-retrospectiva",
+ "slides": [
+  {"layout": "tweet", "imagem": "img01.png", "selo": "Retrospectiva\n2026",
+   "emoji": "🛍️", "autor": "Dono de loja", "quando": "dezembro de 2026",
+   "respondendo": "2026 tá acabando. O que você fez esse ano?",
+   "titulo": "Respondi ==\"ainda tem disponível?\"== mais vezes do que \"bom dia\". 😂"}
+ ]
+}
