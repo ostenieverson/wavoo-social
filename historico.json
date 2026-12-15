@@ -913,6 +913,32 @@
    "postiz_id": "cmxn3xhj9006m1m7e1xkbpxjb, cmxn3xhju006n1m7eaobu9lbe, cmxn3xhkf006o1m7esubm2bav",
    "horario": "11:45, 13:00, 19:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-15",
+   "formato": "post",
+   "pilar": "COMUNIDADE",
+   "tema": "Meme de retrospectiva (formato 5 da pesquisa 09/12, versão tweet + foto IA): dono de loja responde '2026 tá acabando, o que você fez?' com 'Respondi \"ainda tem disponível?\" mais vezes do que \"bom dia\"'; legenda puxa respostas prontas para 2027. Novo layout 'tweet' em render.py",
+   "gancho": "Retrospectiva 2026 de quem vende pelo WhatsApp",
+   "cta": "enviar (mandar pra um lojista)",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-15/post-retrospectiva",
+   "postiz_id": "cmxojdf71006r1m7eg9t4zdaj",
+   "horario": "11:30",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-15",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Bastidor/teaser do carrossel de quarta 'resposta seca x resposta que vende' com CTA seguir (13h) + pergunta aberta 'qual frase de cliente você mais respondeu em 2026?' (20h)",
+   "gancho": "A resposta seca x a resposta que vende",
+   "cta": "seguir",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-15/stories",
+   "postiz_id": "cmxojdf7k006s1m7ewo9y08g1, cmxojdf80006t1m7eqxul2igy",
+   "horario": "13:00, 20:00",
+   "status": "rascunho"
   }
  ]
 }
