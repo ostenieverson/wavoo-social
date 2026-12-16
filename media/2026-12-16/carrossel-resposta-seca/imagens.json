@@ -1,6 +1,27 @@
 [
- {"arquivo":"img01.png","prompt":"Brazilian woman in her mid 30s, owner of a small women's clothing boutique, shoulder-length curly black hair, plain terracotta linen shirt, standing behind a light wooden counter looking at her smartphone with a skeptical half-smile, one eyebrow raised, colorful dresses on a rack softly blurred behind her, warm late morning light from a large window, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names.","formato":"retrato"},
- {"arquivo":"img02.png","prompt":"Close-up of the hands of the same Brazilian woman in her mid 30s with a terracotta linen shirt typing on a smartphone (screen glowing, no readable text) over a light wooden counter with neatly folded dresses and a paper shopping bag without logo, warm late morning light, cinematic, shallow depth of field. Vertical framing, lower third clean and darker, no readable text, no logos, no brand names.","formato":"retrato"},
- {"arquivo":"img03.png","prompt":"The same Brazilian woman in her mid 30s, shoulder-length curly black hair, plain terracotta linen shirt, sitting on a stool behind the wooden counter of her small clothing boutique after closing, lights dimmed, reading her smartphone thoughtfully, rack of dresses in the shadows, blue evening light through the window mixed with warm lamp light, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names.","formato":"retrato"},
- {"arquivo":"img04.png","prompt":"The same Brazilian woman in her mid 30s, shoulder-length curly black hair, plain terracotta linen shirt, smiling while handing a plain kraft paper bag with a folded dress to a customer seen from behind across the wooden counter of her small clothing boutique, warm festive string lights, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names.","formato":"retrato"}
+ {
+  "arquivo": "img01.png",
+  "prompt": "Brazilian woman in her mid 30s, owner of a small women's clothing boutique, shoulder-length curly black hair, plain terracotta linen shirt, standing behind a light wooden counter looking at her smartphone with a skeptical half-smile, one eyebrow raised, colorful dresses on a rack softly blurred behind her, warm late morning light from a large window, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names.",
+  "formato": "retrato"
+ },
+ {
+  "arquivo": "img02.png",
+  "prompt": "Close-up of the hands of the same Brazilian woman in her mid 30s with a terracotta linen shirt typing on a smartphone (screen glowing, no readable text) over a light wooden counter with neatly folded dresses and a paper shopping bag without logo, warm late morning light, cinematic, shallow depth of field. Vertical framing, lower third clean and darker, no readable text, no logos, no brand names.",
+  "formato": "retrato"
+ },
+ {
+  "arquivo": "img03.png",
+  "prompt": "The same Brazilian woman in her mid 30s, shoulder-length curly black hair, plain terracotta linen shirt, sitting on a stool behind the wooden counter of her small clothing boutique after closing, lights dimmed, reading her smartphone thoughtfully, rack of dresses in the shadows, blue evening light through the window mixed with warm lamp light, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names.",
+  "formato": "retrato"
+ },
+ {
+  "arquivo": "img04.png",
+  "prompt": "The same Brazilian woman in her mid 30s, shoulder-length curly black hair, plain terracotta linen shirt, smiling while handing a plain kraft paper bag with a folded dress to a customer seen from behind across the wooden counter of her small clothing boutique, warm festive string lights, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names.",
+  "formato": "retrato"
+ },
+ {
+  "arquivo": "img05.png",
+  "prompt": "The same Brazilian woman in her mid 30s, shoulder-length curly black hair, plain terracotta linen shirt, smiling while handing a closed plain kraft paper shopping bag with a folded floral dress fabric peeking out to a customer seen from behind across the wooden counter of her small clothing boutique, dress racks behind, warm festive string lights, cinematic documentary style, shallow depth of field. Vertical framing, person in the upper third, lower third clean and darker, no readable text, no logos, no brand names, no food.",
+  "formato": "retrato"
+ }
 ]
