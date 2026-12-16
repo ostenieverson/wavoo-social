@@ -939,6 +939,32 @@
    "postiz_id": "cmxojdf7k006s1m7ewo9y08g1, cmxojdf80006t1m7eqxul2igy",
    "horario": "13:00, 20:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-16",
+   "formato": "carrossel-ia",
+   "pilar": "SUPORTE",
+   "tema": "DOIS ATENDENTES, MESMA PERGUNTA (formato 1 da pesquisa 09/12): loja de roupas (personagem ilustrativa), 4 perguntas da cliente ('ainda tem no M?', 'tem em outra cor?', 'parcela?', 'vou ver com meu marido') com resposta seca x resposta que vende; regra: termine com pergunta ou combinado; comparação equipe: caixa única com dono e histórico, IA sugere e ajusta o tom (Scale/Elite). Novo layout 'duelo' em render.py. Sem base no blog: site wavoo.com.br inacessível nesta execução",
+   "gancho": "Mesma pergunta. Duas respostas.",
+   "cta": "salvar",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-16/carrossel-resposta-seca",
+   "postiz_id": "cmxpyws7l006z1m7erusv2pbr",
+   "horario": "11:30",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-16",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do carrossel com frase pessoal ('Vou ver com meu marido' não é um não, CTA salvar) (13h) + dica de 1 frase 'antes de enviar, olha o fim: tem pergunta?' (19h) + teaser do laboratório de quinta (corrida de placar, 'quem vendeu mais?') com CTA seguir (20h). Sem story de pergunta",
+   "gancho": "\"Vou ver com meu marido\" não é um não.",
+   "cta": "seguir",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-16/stories",
+   "postiz_id": "cmxpyws8000701m7eq94et70q, cmxpyws8t00711m7e3dkr98j8, cmxpyws9f00721m7ebovxv6fy",
+   "horario": "13:00, 19:00, 20:00",
+   "status": "rascunho"
   }
  ]
 }
