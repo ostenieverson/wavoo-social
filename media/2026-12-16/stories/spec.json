@@ -1,0 +1,28 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-16/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "kicker": "Saiu no feed hoje",
+   "titulo": "\"Vou ver com meu marido\" ==não é um não.==",
+   "texto": "É um pedido de prazo. Combina o prazo e chama de volta no horário.\n**As 4 respostas estão no post de hoje. Salva lá.**",
+   "imagem": "st2.png"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Teste de 5 segundos",
+   "titulo": "Antes de enviar, olha o fim: ==tem pergunta?==",
+   "texto": "Se não tem, a conversa costuma parar ali. **Troca o ponto final por um próximo passo.**"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Amanhã, 18h30",
+   "titulo": "Duas lojas. Mesmo sábado. Quem vendeu mais?",
+   "texto": "Amanhã sai um reel com placar e a resposta só no último segundo.\n**Segue o @wavoo.ai pra não perder.**"
+  }
+ ]
+}

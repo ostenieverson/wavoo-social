@@ -87,6 +87,16 @@ def body_for(slide, fmt, idx, total, theme):
         col = lambda d, cls: (f'<div class="col {cls}"><div class="colh">{rich(d.get("titulo",""))}</div>' +
                               "".join(f'<div class="ci">{rich(x)}</div>' for x in d.get("itens", [])) + "</div>")
         main = f'{kick}<h2 class="t-l">{titulo}</h2><div class="cols">{col(a,"bad")}{col(b,"good")}</div>{texto}'
+    elif lay == "duelo":  # mesma pergunta do cliente, duas respostas lado a lado
+        q = slide.get("pergunta", "")
+        qb = (f'<div class="dq"><div class="msg them"><div>{rich(q)}</div>'
+              f'<span class="time">{html.escape(slide.get("hora",""))}</span></div></div>')
+        def lado(d, cls, rot):
+            r = f'<div class="dr">{rich(d.get("resultado",""))}</div>' if d.get("resultado") else ""
+            return (f'<div class="dcol {cls}"><div class="colh">{rot}</div><div class="dph">'
+                    f'<div class="msg me"><div>{rich(d.get("texto",""))}</div><span class="time">{html.escape(d.get("hora",""))}</span></div></div>{r}</div>')
+        main = (f'{kick}<h2 class="t-m">{titulo}</h2>{qb}<div class="cols">'
+                f'{lado(slide.get("seca",{}),"bad","Resposta seca")}{lado(slide.get("vende",{}),"good","Resposta que vende")}</div>{texto}')
     elif lay == "chat":
         msgs = "".join(
             (f'<div class="sys">{rich(m.get("texto",""))}</div>' if m.get("de")=="sistema" else
@@ -196,6 +206,15 @@ h1 .mk,h2 .mk{{padding:.02em .14em}}
 .kw{{align-self:flex-start;border:4px dashed {c['accent']};border-radius:28px;padding:26px 36px;font:600 48px Outfit}}
 .kw b{{color:{c['accent']};font-weight:900}}
 .btn{{align-self:flex-start;background:{c['pill_bg']};color:{c['pill_fg']};font:800 42px Outfit;padding:28px 44px;border-radius:999px}}
+.dq{{background:#0B141A;border-radius:32px;padding:24px 26px;display:flex}}
+.dq .msg{{max-width:100%;font-size:38px}}
+.dcol{{border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:16px;background:{c['card']};border:2px solid {c['line']}}}
+.dcol.good{{border-color:{c['pill_bg']};box-shadow:0 0 0 4px {c['pill_bg']}33}}
+.dcol .colh{{font-size:36px}} .dcol.bad .colh::before{{content:"✕ ";color:#FF6B6B}} .dcol.good .colh::before{{content:"✓ ";color:{c['accent']}}}
+.dph{{background:#0B141A;border-radius:22px;padding:18px;display:flex;flex-direction:column}}
+.dph .msg{{max-width:100%;font-size:34px}}
+.dr{{font-size:31px;line-height:1.3;font-weight:600;color:{c['muted']}}}
+.dcol.bad .dr{{color:#FF8A8A}}
 .bgimg{{position:absolute;inset:0;background-size:cover;background-position:center}}
 .shade{{position:absolute;inset:0;background:linear-gradient(to top,rgba(16,26,49,.98) 0%,rgba(16,26,49,.9) 28%,rgba(16,26,49,.35) 55%,rgba(16,26,49,0) 72%),linear-gradient(to bottom,rgba(16,26,49,.55) 0%,rgba(16,26,49,0) 14%)}}
 .topcount{{position:absolute;top:44px;right:56px;font:600 28px Outfit;color:#fff;opacity:.85;z-index:2}}
