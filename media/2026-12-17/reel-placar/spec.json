@@ -1,0 +1,218 @@
+{
+ "formato": "filme",
+ "sem_voz": true,
+ "saida": "media/2026-12-17/reel-placar",
+ "tema": "Corrida de placar: loja com menos seguidores vende mais porque responde primeiro",
+ "cenas": [
+  {
+   "imagem": "img01.png",
+   "topo": "Quem vendeu mais no sábado?",
+   "duracao": 2.4,
+   "movimento": "zoom_in",
+   "foco": "50% 45%",
+   "fala": "A Loja B tem **6x mais seguidores**",
+   "placar": {
+    "colunas": [
+     "Loja A",
+     "Loja B"
+    ],
+    "linhas": [
+     [
+      "Seguidores",
+      "2 mil",
+      "12 mil"
+     ]
+    ],
+    "nota": "simulação"
+   }
+  },
+  {
+   "imagem": "img01.png",
+   "topo": "Quem vendeu mais no sábado?",
+   "duracao": 1.9,
+   "movimento": "zoom_in",
+   "foco": "50% 45%",
+   "fala": "As duas recebem **38 mensagens**",
+   "placar": {
+    "colunas": [
+     "Loja A",
+     "Loja B"
+    ],
+    "linhas": [
+     [
+      "Seguidores",
+      "2 mil",
+      "12 mil"
+     ],
+     [
+      "Mensagens no sábado",
+      "38",
+      "38"
+     ]
+    ],
+    "nota": "simulação"
+   }
+  },
+  {
+   "imagem": "img02.png",
+   "topo": "Quem vendeu mais no sábado?",
+   "duracao": 2.2,
+   "movimento": "zoom_in",
+   "foco": "50% 45%",
+   "fala": "Loja A responde em **2 minutos** e a B em 3 horas",
+   "placar": {
+    "colunas": [
+     "Loja A",
+     "Loja B"
+    ],
+    "linhas": [
+     [
+      "Seguidores",
+      "2 mil",
+      "12 mil"
+     ],
+     [
+      "Mensagens no sábado",
+      "38",
+      "38"
+     ],
+     [
+      "1ª resposta",
+      "2 min",
+      "3 h"
+     ]
+    ],
+    "nota": "simulação"
+   }
+  },
+  {
+   "imagem": "img02.png",
+   "topo": "Quem vendeu mais no sábado?",
+   "duracao": 2.0,
+   "movimento": "zoom_in",
+   "foco": "50% 45%",
+   "fala": "Só a Loja A **chama de volta** quem sumiu",
+   "placar": {
+    "colunas": [
+     "Loja A",
+     "Loja B"
+    ],
+    "linhas": [
+     [
+      "Seguidores",
+      "2 mil",
+      "12 mil"
+     ],
+     [
+      "Mensagens no sábado",
+      "38",
+      "38"
+     ],
+     [
+      "1ª resposta",
+      "2 min",
+      "3 h"
+     ],
+     [
+      "Cliente que sumiu",
+      "chamou de volta",
+      "ficou no “visto”"
+     ]
+    ],
+    "nota": "simulação"
+   }
+  },
+  {
+   "imagem": "img03.png",
+   "topo": "Quem vendeu mais no sábado?",
+   "duracao": 2.3,
+   "movimento": "zoom_in",
+   "foco": "50% 45%",
+   "fala": "Aposta aí: **quem vendeu mais?** 👀",
+   "placar": {
+    "colunas": [
+     "Loja A",
+     "Loja B"
+    ],
+    "linhas": [
+     [
+      "Seguidores",
+      "2 mil",
+      "12 mil"
+     ],
+     [
+      "Mensagens no sábado",
+      "38",
+      "38"
+     ],
+     [
+      "1ª resposta",
+      "2 min",
+      "3 h"
+     ],
+     [
+      "Cliente que sumiu",
+      "chamou de volta",
+      "ficou no “visto”"
+     ],
+     [
+      "Vendas",
+      "???",
+      "???"
+     ]
+    ],
+    "nota": "simulação"
+   }
+  },
+  {
+   "imagem": "img02.png",
+   "topo": "Loja A. Seguidor não responde cliente.",
+   "duracao": 2.6,
+   "movimento": "zoom_out",
+   "foco": "50% 45%",
+   "fala": "Venda vai pra quem **responde primeiro**.",
+   "placar": {
+    "colunas": [
+     "Loja A",
+     "Loja B"
+    ],
+    "linhas": [
+     [
+      "Seguidores",
+      "2 mil",
+      "12 mil"
+     ],
+     [
+      "Mensagens no sábado",
+      "38",
+      "38"
+     ],
+     [
+      "1ª resposta",
+      "2 min",
+      "3 h"
+     ],
+     [
+      "Cliente que sumiu",
+      "chamou de volta",
+      "ficou no “visto”"
+     ],
+     [
+      "Vendas",
+      "14",
+      "5"
+     ]
+    ],
+    "nota": "simulação",
+    "vencedor": 0
+   }
+  },
+  {
+   "tipo": "cartela",
+   "duracao": 2.8,
+   "fala": "",
+   "titulo": "Sua loja hoje é a A ou a B?",
+   "sub": "Comenta aqui 👇 Sem julgamento."
+  }
+ ]
+}

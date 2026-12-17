@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-17/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "imagem": "st1.png",
+   "kicker": "Bastidor de hoje",
+   "titulo": "Duas lojas, um placar e ==uma aposta.==",
+   "texto": "Hoje às 18h30 sai o reel: a loja com menos seguidores contra a loja com mais.\n**Segue o @wavoo.ai pra ver quem vendeu mais.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "st2.png",
+   "kicker": "Opinião impopular",
+   "titulo": "Seguidor não compra. ==Cliente respondido compra.==",
+   "texto": "Antes de pensar em crescer o perfil, olha quantas mensagens ficaram sem resposta hoje.\n**Começa por elas.**"
+  }
+ ]
+}

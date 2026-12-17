@@ -46,6 +46,19 @@ def page(c, D, caps, img_uri, idx, start, total):
     foco = c.get("foco", "50% 45%")
     hora = f'<div class="hora a" data-in="0.15"><i></i>{esc(c["hora"])}</div>' if c.get("hora") else ""
     topo = f'<div class="topo">{esc(c["topo"])}</div>' if c.get("topo") else ""
+    placar = ""
+    pl = c.get("placar")
+    if pl:
+        cols = pl.get("colunas", ["A", "B"]); win = pl.get("vencedor")
+        head = "".join(f'<b class="{"w" if win == k else ""}">{esc(x)}</b>' for k, x in enumerate(cols))
+        rows = []
+        for k, r in enumerate(pl.get("linhas", [])):
+            novo = k == len(pl["linhas"]) - 1 and pl.get("anima_ultima", True)
+            cls = ' a" data-in="0.2" data-sfx="pop' if novo else ''
+            vals = "".join(f'<b class="{"w" if win == j else ("l" if win is not None else "")}">{esc(v)}</b>' for j, v in enumerate(r[1:]))
+            rows.append(f'<div class="pr{cls}"><span>{esc(r[0])}</span>{vals}</div>')
+        nota = f'<div class="pn">{esc(pl["nota"])}</div>' if pl.get("nota") else ""
+        placar = f'<div class="pl"><div class="ph2"><span></span>{head}</div>{"".join(rows)}{nota}</div>'
     chat = ""
     msgs = c.get("chat") or []
     if msgs:
@@ -69,7 +82,7 @@ def page(c, D, caps, img_uri, idx, start, total):
                  f'<div class="cs a" data-in="0.55">{esc(c.get("sub",""))}</div>{kw}</div>')
         bg = '<div class="glow"></div>'
     else:
-        stage = f'{topo}{hora}{notif}{chat}'
+        stage = f'{topo}{placar}{hora}{notif}{chat}'
         bg = f'<div class="ph" style="background-image:url(\'{img_uri}\');background-position:{foco}" data-mov="{mov}"></div>'
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 {font_css()}
@@ -105,6 +118,15 @@ body{{font-family:Inter,sans-serif;color:#fff;position:relative}}
 .kw{{display:flex;flex-direction:column;gap:4px;border:5px dashed #FFD43B;border-radius:34px;padding:26px 54px;margin-top:20px}}
 .kw span{{font:600 36px Outfit;opacity:.85}} .kw b{{font:900 104px/1 Outfit;color:#FFD43B}}
 .cart~.cap{{top:1500px}}
+.pl{{position:absolute;left:50px;right:50px;top:360px;background:#0b1020d9;backdrop-filter:blur(16px);border-radius:34px;padding:26px 30px 20px;box-shadow:0 20px 60px #000a}}
+.ph2,.pr{{display:grid;grid-template-columns:1.35fr 1fr 1fr;align-items:center;gap:14px}}
+.ph2 b{{font:900 44px Outfit;text-align:center;padding:8px 0;border-radius:16px;background:#ffffff1a}}
+.ph2 b.w{{background:#22C55E;color:#06210f}}
+.pr{{padding:16px 0;border-top:2px solid #ffffff22}}
+.pr span{{font:600 32px/1.15 Inter;opacity:.85}}
+.pr b{{font:900 50px/1.05 Outfit;text-align:center}}
+.pr b.w{{color:#4ADE80}} .pr b.l{{opacity:.55}}
+.pn{{font:500 24px Inter;opacity:.6;text-align:right;margin-top:8px;letter-spacing:1px;text-transform:uppercase}}
 </style></head><body>
 {bg}<div class="tint"></div><div class="vig"></div><div class="grain"></div>
 {stage}
