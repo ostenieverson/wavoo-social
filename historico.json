@@ -965,6 +965,33 @@
    "postiz_id": "cmxpyws8000701m7eq94et70q, cmxpyws8t00711m7e3dkr98j8, cmxpyws9f00721m7ebovxv6fy",
    "horario": "13:00, 19:00, 20:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-17",
+   "formato": "reel",
+   "pilar": "ATRAIR",
+   "tema": "CORRIDA DE PLACAR (formato 2 da pesquisa 09/12): duas lojas de roupa vizinhas no mesmo sábado; placar sobe linha a linha (seguidores 2 mil x 12 mil, 38 mensagens cada, 1ª resposta 2 min x 3 h, quem sumiu: chamou de volta x ficou no visto, vendas ???) e revela Loja A 14 x 5; tese 'venda vai pra quem responde primeiro'. Sem voz, 16 s, simulação marcada na tela. Novo campo 'placar' em render_filme.py",
+   "gancho": "Quem vendeu mais no sábado?",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-17/reel-placar",
+   "postiz_id": "cmxreed2600771m7ei05kbcc0",
+   "formato_reel": "corrida-de-placar",
+   "tipo_gancho": "desafio/aposta",
+   "cta": "comentar (A ou B)",
+   "experimento": "uma pergunta com placar subindo ('quem vendeu mais?') segura até o último segundo e gera mais envios e comentários que cena narrada",
+   "som": "Bring The Beat Back (Instrumental) — half.cool",
+   "trial_reel": true
+  },
+  {
+   "data": "2026-12-17",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Bastidor do reel de placar com CTA seguir (13h) + opinião impopular 'Seguidor não compra. Cliente respondido compra.' (20h). Sem story de pergunta",
+   "gancho": "Duas lojas, um placar e uma aposta",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-17/stories",
+   "postiz_id": "cmxreed2k00781m7e5rlil15w, cmxreed3o00791m7e4qqwy6a5",
+   "cta": "seguir"
   }
  ]
 }
