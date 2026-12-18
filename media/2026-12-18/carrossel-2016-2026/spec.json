@@ -1,0 +1,49 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-18/carrossel-2016-2026",
+ "slides": [
+  {"layout": "capa", "imagem": "img01.png", "selo": "2026 é o\nnovo 2016?",
+   "titulo": "Seu WhatsApp ainda vende ==como em 2016?==",
+   "texto": "O celular mudou. **O jeito de atender, nem sempre.**"},
+  {"layout": "chat", "imagem": "img02.png",
+   "titulo": "2016: tudo ==no celular do dono==",
+   "contato": "Dona Célia · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Oi! Tem horário de banho pro Thor amanhã?", "hora": "21:47"},
+    {"de": "cliente", "texto": "??", "hora": "22:15"},
+    {"de": "sistema", "texto": "Lida às 08:10 do dia seguinte."}
+   ],
+   "texto": "Em 2016 o cliente esperava. **Hoje ele chama outro pet shop enquanto espera.**"},
+  {"layout": "comparacao", "kicker": "Promoção",
+   "titulo": "Avisar ==todo mundo igual==",
+   "antes": {"titulo": "2016", "itens": ["Lista de transmissão pra 200 pessoas", "Mesma mensagem pra quem tem gato e cachorro", "Metade nem abre"]},
+   "depois": {"titulo": "2026", "itens": ["Etiqueta por tipo de cliente", "Ração pra quem compra ração", "Banho pra quem faz banho"]},
+   "texto": "Mensagem certa pra pessoa certa. **Menos gente silenciando sua loja.**"},
+  {"layout": "comparacao", "kicker": "Retorno", "tema": "claro",
+   "titulo": "Lembrar ==de chamar de volta==",
+   "antes": {"titulo": "2016", "itens": ["Caderninho no balcão", "\"Depois eu chamo\"", "Ninguém chama"]},
+   "depois": {"titulo": "2026", "itens": ["Toda conversa termina num combinado", "Próximo passo anotado na conversa", "Retorno com dia e hora"]},
+   "texto": "Venda perdida quase nunca é um \"não\". **É um retorno que ninguém fez.**"},
+  {"layout": "texto", "imagem": "img03.png", "kicker": "O que não mudou",
+   "titulo": "O cliente ==ainda quer resposta==",
+   "texto": "Em 2016 ou em 2026, ganha a venda quem responde rápido e **sabe com quem já falou.**"},
+  {"layout": "comparacao", "kicker": "Equipe",
+   "titulo": "Quando a loja ==cresce==",
+   "antes": {"titulo": "2016", "itens": ["Um chip, o celular do dono", "Funcionário responde do celular dele", "Saiu da loja, levou os contatos"]},
+   "depois": {"titulo": "2026", "itens": ["Uma caixa de entrada pra equipe", "Cada conversa com dono visível", "Histórico fica na empresa"]},
+   "texto": "Organizar não é contratar mais gente. **É saber quem responde quem.**"},
+  {"layout": "kanban", "kicker": "No WavooAI", "tema": "claro",
+   "titulo": "Cada conversa ==vira card==",
+   "colunas": [
+    {"titulo": "Novo", "cards": ["Célia · Banho do Thor", "Rafa · Ração 15 kg"]},
+    {"titulo": "Combinado", "cards": ["Bruno · Tosa sábado"]},
+    {"titulo": "Fechado", "cards": ["Lúcia · Kit Natal"]}
+   ],
+   "texto": "Etapa, valor e responsável de cada venda no CRM Kanban. **Plano Grow em diante.**"},
+  {"layout": "cta", "imagem": "img04.png",
+   "titulo": "2027 começa ==organizado==",
+   "texto": "Comece no plano Free: caixa de entrada, histórico e relatórios. **Grátis para sempre, sem cartão.**\nWhatsApp, Kanban e equipe a partir do Grow.",
+   "acao": "👉 Link na bio"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-18/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Novo no feed",
+   "titulo": "Em 2016, o CRM era ==um caderninho.==",
+   "texto": "Saiu hoje o carrossel 2016 x 2026.\n**Desliza lá no feed e vê em que ano tá a sua loja.**"},
+  {"layout": "frase", "tema": "azul", "kicker": "Papo de sexta",
+   "titulo": "Qual hábito de 2016 ==ainda mora no seu WhatsApp?== 😅",
+   "texto": "O meu era responder cliente às 23h deitado no sofá.\n**Me conta o seu aqui na resposta.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Opinião impopular",
+   "titulo": "Lista de transmissão ==não é relacionamento.==",
+   "texto": "Mandar a mesma promoção pra 200 pessoas é 2016.\n**Segue o @wavoo.ai: amanhã às 18h30 tem o mini-filme da véspera de Natal.**"}
+ ]
+}
