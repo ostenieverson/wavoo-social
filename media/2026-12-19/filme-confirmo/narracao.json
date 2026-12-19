@@ -1,0 +1,35 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta-metragem brasileiro, voz masculina próxima e envolvente, falando com o dono de um pequeno negócio. Energia alta, ritmo rápido, entonação variada, pausas curtas só entre os horários, ênfase em 'consigo' na primeira frase e tom de decepção leve em 'já resolvi em outro lugar'. Na virada, tom confiante e caloroso. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/cena01.mp3",
+   "texto": "Ninguém te conta: dá pra perder uma venda dizendo consigo."
+  },
+  {
+   "arquivo": "voz/cena02.mp3",
+   "texto": "Antevéspera de Natal, onze e meia. Seu Joel monta arranjo atrás de arranjo. A conversa da Marta desce a lista."
+  },
+  {
+   "arquivo": "voz/cena03.mp3",
+   "texto": "Três e vinte. Fila no balcão, telefone tocando. Ninguém confirmou o valor."
+  },
+  {
+   "arquivo": "voz/cena04.mp3",
+   "texto": "Sete e dez. A Marta pergunta de novo. E fica no visto."
+  },
+  {
+   "arquivo": "voz/cena05.mp3",
+   "texto": "Onze da noite. Ele finalmente abre a conversa: já resolvi em outro lugar."
+  },
+  {
+   "arquivo": "voz/cena06.mp3",
+   "texto": "Não faltou flor. Faltou alguém cuidar do te confirmo depois. No WavooAI, cada conversa tem dono e histórico."
+  },
+  {
+   "arquivo": "voz/cena07.mp3",
+   "texto": "Promessa no WhatsApp também é pedido. Segue o wavoo ponto a i: segunda tem frases prontas pro fim de ano."
+  }
+ ]
+}
