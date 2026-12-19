@@ -1,0 +1,96 @@
+{
+ "formato": "filme",
+ "saida": "media/2026-12-19/filme-confirmo",
+ "acelerar": 1.15,
+ "cenas": [
+  {
+   "imagem": "img01.png",
+   "hora": "09:04",
+   "movimento": "zoom_in",
+   "foco": "50% 30%",
+   "fala": "Ninguém te conta: dá pra perder uma venda dizendo **consigo.**",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Bom dia! Consegue entregar um arranjo dia 24 de manhã? 🎄",
+     "hora": "09:02"
+    },
+    {
+     "de": "loja",
+     "texto": "Consigo! Te confirmo o valor mais tarde 😊",
+     "hora": "09:04"
+    }
+   ]
+  },
+  {
+   "imagem": "img02.png",
+   "hora": "11:30",
+   "movimento": "pan_dir",
+   "foco": "55% 40%",
+   "fala": "Antevéspera de Natal, onze e meia. Seu Joel monta arranjo atrás de arranjo. A conversa da Marta **desce a lista.**",
+   "notificacao": {
+    "app": "WhatsApp",
+    "nome": "18 conversas novas",
+    "texto": "Marta: Oi! Consegue entregar um arranjo...",
+    "hora": "agora"
+   }
+  },
+  {
+   "imagem": "img03.png",
+   "hora": "15:20",
+   "movimento": "zoom_out",
+   "foco": "50% 30%",
+   "fala": "Três e vinte. Fila no balcão, telefone tocando. **Ninguém confirmou** o valor."
+  },
+  {
+   "imagem": "img04.png",
+   "hora": "19:10",
+   "movimento": "subir",
+   "foco": "60% 25%",
+   "fala": "Sete e dez. A Marta pergunta de novo. E fica **no visto.**",
+   "chat": [
+    {
+     "de": "loja",
+     "texto": "Consigo! Te confirmo o valor mais tarde 😊",
+     "hora": "09:04"
+    },
+    {
+     "de": "cliente",
+     "texto": "E aí, consegue mesmo? Preciso fechar hoje 🙏",
+     "hora": "19:10"
+    }
+   ]
+  },
+  {
+   "imagem": "img05.png",
+   "hora": "23:00",
+   "movimento": "zoom_in",
+   "foco": "55% 40%",
+   "fala": "Onze da noite. Ele finalmente abre a conversa: **já resolvi em outro lugar.**",
+   "chat": [
+    {
+     "de": "loja",
+     "texto": "Oi, Marta! Desculpa a demora, posso confirmar seu arranjo?",
+     "hora": "23:00"
+    },
+    {
+     "de": "cliente",
+     "texto": "Ah, já resolvi em outro lugar. Feliz Natal!",
+     "hora": "23:01"
+    }
+   ]
+  },
+  {
+   "imagem": "img06.png",
+   "movimento": "pan_esq",
+   "foco": "50% 20%",
+   "fala": "Não faltou flor. Faltou alguém cuidar do **te confirmo depois.** No WavooAI, cada conversa tem dono e histórico."
+  },
+  {
+   "tipo": "cartela",
+   "fala": "Promessa no WhatsApp também é pedido. Segue o **@wavoo.ai**: segunda tem frases prontas pro fim de ano.",
+   "titulo": "\"Te confirmo depois\" também é pedido.",
+   "sub": "Segue o @wavoo.ai: segunda tem frases prontas pro fim de ano"
+  }
+ ]
+}

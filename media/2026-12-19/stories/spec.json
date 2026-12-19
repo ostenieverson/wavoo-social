@@ -1,0 +1,13 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-19/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Hoje às 18h30",
+   "titulo": "Ele disse ==\"consigo\"== e perdeu a venda.",
+   "texto": "O mini-filme da antevéspera de Natal sai hoje no feed.\n**Spoiler: não faltou flor.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Dica de 1 frase",
+   "titulo": "Troca \"te confirmo depois\" por ==\"te confirmo até as 15h\".==",
+   "texto": "Promessa com hora vira compromisso. Sem hora, vira esquecimento.\n**O mini-filme do Seu Joel tá no feed.**"}
+ ]
+}
