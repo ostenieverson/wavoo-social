@@ -1,0 +1,32 @@
+{
+ "img01.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 29
+ },
+ "img02.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 20
+ },
+ "img03.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 20
+ },
+ "img04.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 11
+ },
+ "img05.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 27
+ },
+ "img06.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 14
+ }
+}
