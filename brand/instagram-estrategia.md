@@ -154,3 +154,6 @@ O que NÃO repetir deles: legenda genérica, mesma legenda em posts diferentes, 
 - GUIA é recompensa de um post útil, nunca o tema do post. A DM do guia termina com uma pergunta que vira conversa.
 - Proibido sugerir follow-back, troca de follows ou compra de seguidores.
 - Fim de semana: medir por peça visitas ao perfil, novos seguidores, salvamentos e compartilhamentos (não só views). Formato sem salvamento, compartilhamento ou seguidor em 2 posts seguidos: trocar o gancho, não o tema.
+
+## Aviso 2026-12-19: trial reel não suportado
+O reel de laboratório de 17/12 (CORRIDA DE PLACAR) deu ERRO no Postiz: "This account doesn't support Trial Reels". Até a conta liberar o recurso, publicar o laboratório como reel normal (sem `is_trial_reel`/`graduation_strategy`) ou o Osteni posta como teste pelo app.

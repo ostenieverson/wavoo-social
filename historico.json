@@ -1019,6 +1019,35 @@
    "postiz_id": "cmxstrleg007e1m7ex9vhlmmh, cmxstrlf5007f1m7ep8ct38r9, cmxstrlfu007g1m7eaon8cf4o",
    "horario": "12:00, 13:00, 19:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-19",
+   "formato": "reel",
+   "pilar": "ATRAIR",
+   "tema": "MINI-FILME da antevéspera de Natal: Seu Joel (personagem, floricultura) responde 'Consigo! Te confirmo o valor mais tarde' às 09h04; o dia lota (11h30, 15h20), a cliente Marta (personagem) cobra às 19h10 e fica no visto; às 23h ela já resolveu em outro lugar. Tese: 'te confirmo depois' também é pedido; WavooAI: cada conversa tem dono e histórico. Voz Charon, 37,5 s",
+   "gancho": "Ninguém te conta: dá pra perder uma venda dizendo 'consigo'.",
+   "palavra_chave": null,
+   "cta": "seguir (segunda tem frases prontas pro fim de ano)",
+   "formato_reel": "mini-filme",
+   "tipo_gancho": "ninguém te conta que",
+   "pasta": "media/2026-12-19/filme-confirmo",
+   "postiz_id": "cmxua175d007l1m7e7p8pp1pb",
+   "horario": "18:30",
+   "status": "rascunho",
+   "som": "Back And Ready (Instrumental) — Chela Rivas"
+  },
+  {
+   "data": "2026-12-19",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Teaser do mini-filme 'ele disse consigo e perdeu a venda' (13h) + dica de 1 frase 'troca te confirmo depois por te confirmo até as 15h' (19h). Sem story de pergunta",
+   "gancho": "Ele disse \"consigo\" e perdeu a venda.",
+   "palavra_chave": null,
+   "cta": null,
+   "pasta": "media/2026-12-19/stories",
+   "postiz_id": "cmxua175x007m1m7etuxf2e96, cmxua176z007n1m7eh0xxkfbm",
+   "horario": "13:00, 19:00",
+   "status": "rascunho"
   }
  ]
 }
