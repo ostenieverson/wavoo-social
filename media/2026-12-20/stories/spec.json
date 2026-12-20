@@ -1,0 +1,13 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-20/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Amanhã no feed 📒",
+   "titulo": "Tem frase de fim de ano que ==afasta cliente.==",
+   "texto": "\"Só depois do Natal\" é uma delas.\n**Segue o perfil pra ver amanhã as que atraem.**"},
+  {"layout": "frase", "imagem": "st2.png", "kicker": "Opinião de domingo",
+   "titulo": "Cliente perguntando prazo às 23h ==não tá incomodando.==",
+   "texto": "Tá comprando. Responde com uma data, não com \"vou ver\".\n**Manda pra quem cuida do WhatsApp da loja essa semana.**"}
+ ]
+}
