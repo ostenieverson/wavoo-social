@@ -1048,6 +1048,22 @@
    "postiz_id": "cmxua175x007m1m7etuxf2e96, cmxua176z007n1m7eh0xxkfbm",
    "horario": "13:00, 19:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-20",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Domingo só stories: teaser do carrossel de segunda AFASTA x ATRAI ('Só depois do Natal' afasta) com CTA seguir (13h) + opinião de domingo 'cliente perguntando prazo às 23h não tá incomodando, tá comprando; responde com data' com CTA enviar (19h) + story de sticker real (caixa de perguntas) 'Qual pergunta de cliente você mais vai responder até o dia 24?' enviado ao Osteni para postar pelo app (3ª pergunta e sticker da semana)",
+   "gancho": "Tem frase de fim de ano que afasta cliente.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-20/stories",
+   "postiz_id": [
+    "cmxvoi0wi007r1m7e5g9zlvsi",
+    "cmxvoi0wy007s1m7e2qfwmm9r"
+   ],
+   "formato_reel": null,
+   "tipo_gancho": null
   }
  ]
 }
