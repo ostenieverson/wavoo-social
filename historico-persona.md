@@ -41,3 +41,11 @@ Registro dos temas já roteirizados para o perfil pessoal, para não repetir pau
 - Sex 18/12 · CONSTRUÇÃO · Tarefa grande não vai inteira pro agente: como cortar em pedaços · CTA: PEDAÇOS (parte 2: tarefa real cortada)
 - Dom 20/12 · FÉ E PROPÓSITO + FAMÍLIA · Semana do Natal: o notebook fecha · CTA: mandar pra alguém
 - Reserva · CONSTRUÇÃO · 2026 em retrospectiva: o que construí com um time de agentes · CTA: 2027
+
+## Semana de 21/12/2026
+
+- Seg 21/12 · REAÇÃO IA · A IA agora clica no seu computador: que tarefa eu daria pra ela (OpenAI Skydive 14/12, Meta Muse Windows 16/12, Google Gemini Agent 14/12) · CTA: TAREFA
+- Qua 23/12 · BASTIDOR ZEVIAPHARMA · O que eu procuro num afiliado antes de abrir o programa · CTA: AFILIADO
+- Sex 25/12 · FÉ E PROPÓSITO · Natal: o que eu agradeço em 2026 que não aparece em nenhum painel · CTA: mandar pra alguém
+- Dom 27/12 · FAMÍLIA E ROTINA · A primeira hora do dia é da casa, não do notebook · CTA: salvar
+- Reserva · CONSTRUÇÃO · Pedi pro agente montar meu backlog de 2027 · CTA: BACKLOG
