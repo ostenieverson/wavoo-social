@@ -1,0 +1,18 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-21/stories",
+ "slides": [
+  {"layout": "frase", "imagem": "st1.png", "kicker": "Novo no feed",
+   "titulo": "\"Só depois do Natal\" ==fecha a porta.==",
+   "texto": "Saiu o carrossel com 4 trocas de frase pra essa semana.\n**Tá no feed. Salva antes do dia 24.**"},
+  {"layout": "chat", "tema": "claro", "kicker": "Dica de 1 frase",
+   "titulo": "Põe a ==data de retirada== na resposta",
+   "contato": "Cliente · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Ainda dá tempo de comprar pro Natal?", "hora": "19:02"},
+    {"de": "empresa", "texto": "Dá sim! Retirando aqui até dia 24, 14h. Separo o seu?", "hora": "19:03"}
+   ],
+   "texto": "Quem pergunta \"dá tempo?\" já quer comprar.\n**Segue o @wavoo.ai: amanhã tem a frase que todo lojista vai reconhecer.**"}
+ ]
+}

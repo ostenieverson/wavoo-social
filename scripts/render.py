@@ -25,7 +25,7 @@ SIZES = {"carrossel": (1080, 1350), "post": (1080, 1350), "story": (1080, 1920),
 
 def font_css():
     faces = []
-    for fam, pkg, weights in (("Outfit", "outfit", (400, 600, 800, 900)), ("Inter", "inter", (400, 500, 700))):
+    for fam, pkg, weights in (("Outfit", "outfit", (400, 600, 800, 900)), ("Inter", "inter", (400, 500, 700)), ("Caveat", "caveat", (600, 700))):
         for w in weights:
             p = FONTS / pkg / "files" / f"{pkg}-latin-{w}-normal.woff2"
             faces.append(f"@font-face{{font-family:'{fam}';font-weight:{w};src:url('file://{p}') format('woff2');}}")
@@ -97,6 +97,13 @@ def body_for(slide, fmt, idx, total, theme):
                     f'<div class="msg me"><div>{rich(d.get("texto",""))}</div><span class="time">{html.escape(d.get("hora",""))}</span></div></div>{r}</div>')
         main = (f'{kick}<h2 class="t-m">{titulo}</h2>{qb}<div class="cols">'
                 f'{lado(slide.get("seca",{}),"bad","Resposta seca")}{lado(slide.get("vende",{}),"good","Resposta que vende")}</div>{texto}')
+    elif lay == "caderno":  # página de caderno: pergunta do cliente, frase que afasta (riscada) x frase que atrai
+        q = slide.get("pergunta", "")
+        qb = f'<div class="cq"><span>Cliente:</span> {rich(q)}</div>' if q else ""
+        main = (f'{kick}<h2 class="t-m">{titulo}</h2><div class="paper">{qb}'
+                f'<div class="pl bad"><b>✗ {html.escape(slide.get("rotulo_mal", "Afasta"))}</b><div class="hw strike">{rich(slide.get("afasta", ""))}</div></div>'
+                f'<div class="pl good"><b>✓ {html.escape(slide.get("rotulo_bem", "Atrai"))}</b><div class="hw"><span>{rich(slide.get("atrai", ""))}</span></div></div>'
+                f'</div>{texto}')
     elif lay == "chat":
         msgs = "".join(
             (f'<div class="sys">{rich(m.get("texto",""))}</div>' if m.get("de")=="sistema" else
@@ -249,6 +256,13 @@ body:has(.bgimg)::before{{display:none}}
 .tw-q{{font:400 34px/1.35 Inter;color:#536471;border-left:6px solid #CFD9DE;padding-left:20px}}
 .tw-t{{font:600 {54 if fmt in ('story','reel') else 50}px/1.25 Inter;letter-spacing:-.5px}}
 .tw-t .mk{{color:#fff}}
+.paper{{background:#FBF7EC repeating-linear-gradient(to bottom,transparent 0 63px,#C9D6F2 63px 65px);background-position:0 20px;border-radius:10px;padding:46px 52px 54px 96px;position:relative;transform:rotate(-1.2deg);box-shadow:0 26px 70px #0008;color:#1B2440;display:flex;flex-direction:column;gap:30px}}
+.paper::before{{content:"";position:absolute;top:0;bottom:0;left:64px;width:3px;background:#F08A8A}}
+.cq{{font:500 36px/1.3 Inter;color:#55607A}} .cq span{{font-weight:700;color:#1B2440}}
+.pl{{display:flex;flex-direction:column;align-items:flex-start;gap:6px}} .pl b{{display:block;font:800 30px Outfit;letter-spacing:1px;text-transform:uppercase}} .pl.bad b{{color:#D64545}} .pl.good b{{color:#1E8E5A}}
+.hw{{font:700 76px/1.1 Caveat;color:#1B2440;margin-top:4px}}
+.hw.strike{{color:#8A8FA0;text-decoration:line-through;text-decoration-color:#D64545;text-decoration-thickness:5px}}
+.pl.good .hw span{{background:linear-gradient(transparent 58%,#FFE36E 58%);box-decoration-break:clone;-webkit-box-decoration-break:clone}}
 .selo{{position:absolute;top:70px;right:60px;z-index:5;background:#FFD43B;color:#101A31;font:900 34px/1.05 Outfit;padding:20px 28px;border-radius:22px;transform:rotate(6deg);box-shadow:0 14px 40px #0006;text-align:center;max-width:380px}}
 </style></head><body>{inner}</body></html>"""
 
