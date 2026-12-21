@@ -1064,6 +1064,32 @@
    ],
    "formato_reel": null,
    "tipo_gancho": null
+  },
+  {
+   "data": "2026-12-21",
+   "formato": "carrossel-ia",
+   "pilar": "ATRAIR",
+   "tema": "AFASTA x ATRAI EM CADERNO (formato 3 da pesquisa 17/12): boutique de roupas e presentes (personagem ilustrativa, cliente Camila); chat 'chega antes do Natal?' x 'Só depois do Natal' visualizado sem resposta; 4 trocas em página de caderno com fonte manuscrita (não dá tempo: entrega dia 28/retirada amanhã; acabou: parecido no M + foto; 'Ok 👍' x 'te mando o Pix agora?'; frete 'R$ 25' x 'chega até quarta, já fecho?'); regra 'responde e já oferece o próximo passo'; WavooAI: caixa única, dono visível, histórico, IA sugere (Scale/Elite). Novo layout 'caderno' em render.py (fonte Caveat). Home wavoo.com.br inacessível nesta execução: produto.md mantido",
+   "gancho": "Frases de fim de ano que afastam cliente",
+   "cta": "salvar (copiar até o dia 24)",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-21/carrossel-afasta-atrai",
+   "postiz_id": "cmxx3zwe8007v1m7eimeqmglw",
+   "horario": "11:30",
+   "status": "rascunho"
+  },
+  {
+   "data": "2026-12-21",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do carrossel '\"Só depois do Natal\" fecha a porta' com CTA salvar (13h) + dica de 1 frase com chat 'põe a data de retirada na resposta' com CTA seguir (amanhã tem a frase de identificação) (19h). Sem story de pergunta",
+   "gancho": "\"Só depois do Natal\" fecha a porta.",
+   "cta": "seguir",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-21/stories",
+   "postiz_id": "cmxx3zweq007w1m7e0xpky8m3, cmxx3zwfj007x1m7e5w9w3nl9",
+   "horario": "13:00, 19:00",
+   "status": "rascunho"
   }
  ]
 }
