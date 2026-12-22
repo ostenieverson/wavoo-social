@@ -1,0 +1,18 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-22/stories",
+ "slides": [
+  {"layout": "frase", "kicker": "Novo no feed",
+   "titulo": "Contando os dias pro Natal ou ==as mensagens sem resposta?== 😅",
+   "texto": "Saiu no feed a frase de dezembro de quem vende pelo WhatsApp.\n**Manda pro amigo lojista que tá respondendo cliente até meia-noite.**"},
+  {"layout": "chat", "tema": "claro", "kicker": "Dica de 1 frase",
+   "titulo": "Respondeu tarde? ==Desculpa e solução na mesma mensagem==",
+   "contato": "Paula · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Ainda tem a cesta de café da manhã?", "hora": "16:05"},
+    {"de": "empresa", "texto": "Desculpa a demora, Paula! Tem sim. Separo uma pra você retirar amanhã até 14h?", "hora": "20:41"}
+   ],
+   "texto": "Só \"desculpa a demora\" esfria a conversa. **Com o próximo passo junto, ela volta a andar.**\nSegue o @wavoo.ai: quinta tem as 5 fases do WhatsApp de uma loja."}
+ ]
+}

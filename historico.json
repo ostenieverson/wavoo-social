@@ -1090,6 +1090,28 @@
    "postiz_id": "cmxx3zweq007w1m7e0xpky8m3, cmxx3zwfj007x1m7e5w9w3nl9",
    "horario": "13:00, 19:00",
    "status": "rascunho"
+  },
+  {
+   "data": "2026-12-22",
+   "formato": "post",
+   "pilar": "COMUNIDADE",
+   "tema": "FRASE DE IDENTIFICAÇÃO SÓ TEXTO (formato 2 da pesquisa 17/12): 'Todo mundo contando os dias pro Natal. O lojista contando as mensagens sem resposta.' Fundo escuro, sem foto (plano da pesquisa); legenda com 3 cenas de dezembro e dica 'responde quem ficou pra trás com próximo passo'. Home wavoo.com.br não acessível nesta execução: produto.md mantido",
+   "gancho": "Todo mundo contando os dias pro Natal.",
+   "palavra_chave": null,
+   "cta": "enviar (mandar pro lojista)",
+   "pasta": "media/2026-12-22/post-frase-natal",
+   "postiz_id": null
+  },
+  {
+   "data": "2026-12-22",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do post 'contando os dias ou as mensagens sem resposta?' com CTA enviar (13h) + dica de 1 frase com chat 'respondeu tarde? desculpa e solução na mesma mensagem' (cliente Paula, personagem) com CTA seguir pela escada de fases de quinta (19h). Sem story de pergunta",
+   "gancho": "Respondeu tarde? Desculpa e solução na mesma mensagem",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-22/stories",
+   "postiz_id": null
   }
  ]
 }
