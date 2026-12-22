@@ -1100,7 +1100,7 @@
    "palavra_chave": null,
    "cta": "enviar (mandar pro lojista)",
    "pasta": "media/2026-12-22/post-frase-natal",
-   "postiz_id": null
+   "postiz_id": "cmxyjbvlq00811m7ei33i4mmv"
   },
   {
    "data": "2026-12-22",
@@ -1111,7 +1111,10 @@
    "palavra_chave": null,
    "cta": "seguir",
    "pasta": "media/2026-12-22/stories",
-   "postiz_id": null
+   "postiz_id": [
+    "cmxyjbvm400821m7ev9ap4nsa",
+    "cmxyjbvmv00831m7eaqrkswjl"
+   ]
   }
  ]
 }
