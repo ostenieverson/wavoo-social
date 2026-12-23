@@ -1,0 +1,16 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-23/stories",
+ "slides": [
+  {"layout": "frase", "kicker": "Novo no feed",
+   "titulo": "\"Retornaremos em breve\" ==é quando?==",
+   "texto": "Saiu no feed o modelo de mensagem de ausência pro Natal, em 4 partes.\n**Manda pro amigo lojista que fecha a loja amanhã.**"},
+  {"layout": "frase", "tema": "claro", "kicker": "Me conta",
+   "titulo": "Quem vai responder o WhatsApp da sua loja ==no dia 25?==",
+   "texto": "Você, a mensagem automática ou ninguém? 😅\n**Responde aqui que eu leio todas.**"},
+  {"layout": "frase", "tema": "azul", "kicker": "Amanhã no feed",
+   "titulo": "As 5 fases do ==WhatsApp== de uma loja",
+   "texto": "Do celular do dono até a caixa com cada conversa no lugar.\n**Segue o @wavoo.ai pra ver amanhã ao meio-dia em qual fase você tá.**"}
+ ]
+}

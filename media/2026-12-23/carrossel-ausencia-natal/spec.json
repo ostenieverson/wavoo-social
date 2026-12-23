@@ -1,0 +1,47 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-23/carrossel-ausencia-natal",
+ "slides": [
+  {"layout": "capa", "imagem": "img01.png", "selo": "Arruma antes\nde fechar",
+   "titulo": "Sua mensagem de ausência ==espanta cliente==",
+   "texto": "No Natal e no Ano-Novo ela atende sozinha. **Monta a sua em 4 partes.**"},
+  {"layout": "chat", "imagem": "img02.png",
+   "titulo": "Rápida, ==mas não ajuda==",
+   "contato": "Bruna · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Oi! Vocês abrem amanhã? Queria o tênis branco no 37 pra dar de presente", "hora": "21:12"},
+    {"de": "empresa", "texto": "Olá! No momento estamos ausentes. Retornaremos em breve.", "hora": "21:12"},
+    {"de": "sistema", "texto": "Bruna foi procurar outra loja."}
+   ],
+   "texto": "\"Em breve\" é quando? **Sem data, o cliente vai atrás de quem responde.**"},
+  {"layout": "texto", "numero_etapa": 1, "kicker": "Parte 1",
+   "titulo": "Diga ==o dia e a hora== que volta",
+   "texto": "Nada de \"em breve\".\n**\"Voltamos sábado, 26/12, às 9h.\"**\nCliente que sabe quando, espera."},
+  {"layout": "texto", "numero_etapa": 2, "kicker": "Parte 2", "tema": "claro",
+   "titulo": "Peça o ==pedido completo==",
+   "texto": "\"Me conta o produto, o tamanho e a cor.\"\n**Assim você volta com a resposta pronta, não com \"oi, tudo bem?\".**"},
+  {"layout": "texto", "numero_etapa": 3, "kicker": "Parte 3", "imagem": "img03.png",
+   "titulo": "Prometa ==a ordem de chegada==",
+   "texto": "\"Quem mandar até o dia 25 é respondido primeiro.\"\n**E cumpra: na volta, comece pelas mais antigas.**"},
+  {"layout": "texto", "numero_etapa": 4, "kicker": "Parte 4",
+   "titulo": "Deixe ==um caminho agora==",
+   "texto": "Tem catálogo ou loja online? **Manda o link.**\nTroca urgente com plantão? **Diz como chamar.**\nSe não tiver, pula essa parte."},
+  {"layout": "chat", "tema": "claro", "kicker": "O modelo",
+   "titulo": "Copia, ==troca o dia== e cola",
+   "contato": "Bruna · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Oi! Vocês abrem amanhã?", "hora": "21:12"},
+    {"de": "empresa", "texto": "Oi! A loja fecha no Natal 🎄 Voltamos sábado, 26/12, às 9h. Me conta o produto, tamanho e cor que eu já volto com a resposta. Quem mandar até o dia 25 é respondido primeiro.", "hora": "21:12"},
+    {"de": "cliente", "texto": "Tênis branco no 37 😊", "hora": "21:13"}
+   ]},
+  {"layout": "lista", "kicker": "Na volta", "tema": "claro", "numerada": false,
+   "titulo": "No WavooAI, ==ninguém fica pra trás==",
+   "itens": ["Todas as conversas numa caixa só", "Histórico do que cada cliente pediu", "Cada conversa com dono visível", "Assistente IA 24/7 no recesso*"],
+   "texto": "*Nexus IA nos planos Scale e Elite."},
+  {"layout": "cta", "imagem": "img04.png",
+   "titulo": "Salva pra ==configurar hoje à noite==",
+   "texto": "Antes de baixar a porta amanhã, **abre esse post e copia o modelo.**",
+   "acao": "🔖 Salva esse post"}
+ ]
+}
