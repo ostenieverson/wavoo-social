@@ -1115,6 +1115,32 @@
     "cmxyjbvm400821m7ev9ap4nsa",
     "cmxyjbvmv00831m7eaqrkswjl"
    ]
+  },
+  {
+   "data": "2026-12-23",
+   "formato": "carrossel-ia",
+   "pilar": "SUPORTE",
+   "tema": "Mensagem de ausência de Natal/Ano-Novo que não perde venda: 4 partes (dia e hora que volta, pedir o pedido completo, prometer e cumprir a ordem de chegada, caminho agora se tiver catálogo/plantão) + modelo pronto em chat (loja de calçados, personagem ilustrativo; cliente Bruna) + WavooAI na volta (caixa única, histórico, dono visível, Nexus IA 24/7 Scale/Elite). Layouts capa/chat/texto/lista/cta, sem duelo nem comparacao. Blog wavoo.com.br e home inacessíveis nesta execução (bloqueio de rede): carrossel SUPORTE sem post do blog, produto.md mantido",
+   "gancho": "Sua mensagem de ausência espanta cliente",
+   "palavra_chave": null,
+   "cta": "salvar",
+   "pasta": "media/2026-12-23/carrossel-ausencia-natal",
+   "postiz_id": "cmxzyxjy000871m7eugnde7y1"
+  },
+  {
+   "data": "2026-12-23",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do carrossel '\"Retornaremos em breve\" é quando?' com CTA enviar (13h) + pergunta aberta 'Quem vai responder o WhatsApp da sua loja no dia 25?' (19h, 1ª pergunta da semana) + teaser do laboratório de quinta (5 fases do WhatsApp de uma loja) com CTA seguir (20h)",
+   "gancho": "\"Retornaremos em breve\" é quando?",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-23/stories",
+   "postiz_id": [
+    "cmxzyxjyf00881m7ez887b6mc",
+    "cmxzyxjyv00891m7ewyfmoai5",
+    "cmxzyxjz9008a1m7ecv6zu33q"
+   ]
   }
  ]
 }
