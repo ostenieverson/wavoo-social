@@ -1,0 +1,19 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-24/stories",
+ "slides": [
+  {"layout": "chat", "kicker": "Antes de fechar hoje",
+   "titulo": "Procura ==\"te confirmo\"== no seu WhatsApp",
+   "contato": "Marta · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Consegue um arranjo pra hoje à noite?", "hora": "09:02"},
+    {"de": "empresa", "texto": "Consigo! Te confirmo o valor mais tarde", "hora": "09:04"},
+    {"de": "sistema", "texto": "Nenhuma mensagem depois disso"}
+   ],
+   "texto": "Pode ter uma venda parada ali. **Manda pro amigo lojista antes da ceia.**"},
+  {"layout": "frase", "tema": "azul", "kicker": "Opinião de véspera",
+   "titulo": "Cliente que manda mensagem ==na ceia== não é chato.",
+   "texto": "É cliente que lembrou de você numa noite de festa.\n**Feliz Natal, de quem também vai responder o WhatsApp hoje 🎄**"}
+ ]
+}

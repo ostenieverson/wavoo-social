@@ -1,0 +1,110 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-24/carrossel-escada-fases",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01.png",
+   "selo": "Em qual\nvocê tá?",
+   "titulo": "As 5 fases do ==WhatsApp== de uma loja",
+   "texto": "Da fase 1 à 5, sem enrolação. **No fim, conta a sua.**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 1,
+   "kicker": "Fase 1",
+   "titulo": "O celular ==do dono==",
+   "texto": "Você vende, responde e cobra no mesmo aparelho, entre uma foto da família e outra.\n**Funciona. Até a loja crescer.**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 2,
+   "kicker": "Fase 2",
+   "tema": "claro",
+   "titulo": "O chip ==da loja==",
+   "texto": "Um número só, e todo mundo pega o celular.\n**Ninguém sabe quem prometeu o quê pra quem.**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 3,
+   "kicker": "Fase 3",
+   "imagem": "img02.png",
+   "titulo": "Três celulares, ==nenhum dono==",
+   "notificacoes": [
+    {
+     "app": "WhatsApp",
+     "nome": "Juliana",
+     "texto": "Ainda tem o vestido verde no M?",
+     "hora": "agora"
+    },
+    {
+     "app": "WhatsApp",
+     "nome": "Juliana",
+     "texto": "Oi? Alguém aí?",
+     "hora": "agora"
+    },
+    {
+     "app": "WhatsApp",
+     "nome": "Juliana",
+     "texto": "Vou procurar em outra loja então",
+     "hora": "agora"
+    }
+   ],
+   "texto": "A cliente pergunta três vezes. **Responde quem viu primeiro. Ou ninguém.**"
+  },
+  {
+   "layout": "chat",
+   "kicker": "Fase 4",
+   "tema": "claro",
+   "titulo": "Resposta pronta, ==cliente esquecido==",
+   "contato": "Juliana · WhatsApp",
+   "mensagens": [
+    {
+     "de": "empresa",
+     "texto": "Temos sim! P, M e G. Parcelamos em 3x 😊",
+     "hora": "15:02"
+    },
+    {
+     "de": "cliente",
+     "texto": "Vou pensar e te falo",
+     "hora": "15:04"
+    },
+    {
+     "de": "sistema",
+     "texto": "Sem retorno há 6 dias"
+    }
+   ],
+   "texto": "Tem atalho pra tudo. **Mas ninguém volta no \"vou pensar\".**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 5,
+   "kicker": "Fase 5",
+   "imagem": "img03.png",
+   "titulo": "Uma caixa só, ==cada conversa com dono==",
+   "texto": "Todo canal no mesmo lugar, com histórico.\n**Cada cliente sabe quem responde e quando volta.**"
+  },
+  {
+   "layout": "lista",
+   "kicker": "Fase 5 no WavooAI",
+   "tema": "claro",
+   "numerada": false,
+   "titulo": "O que muda ==na prática==",
+   "itens": [
+    "Caixa de entrada única com histórico",
+    "Dono visível em cada conversa",
+    "Funil Kanban ligado à conversa*",
+    "IA que sugere a resposta**"
+   ],
+   "texto": "*A partir do Grow. **Nexus IA nos planos Scale e Elite."
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04.png",
+   "titulo": "Em qual fase ==você tá?==",
+   "texto": "Comenta o número da sua fase. **Vê quantos lojistas estão na mesma que você.**",
+   "acao": "💬 Comenta de 1 a 5"
+  }
+ ]
+}
