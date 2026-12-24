@@ -55,6 +55,7 @@ Post "só texto em fundo azul" não para o dedo. Em TODO carrossel/post:
 
 ## Áudio (regras)
 - Voz de narração padrão: Gemini TTS, voz Charon (grátis), acelerada 1,12x, sem pausas, com trilha baixa por baixo e volume final -15 LUFS. Instruções de estilo: criador de conteúdo jovem, energia alta, entonação variada, nada de locutor.
+- Pronúncia da marca (regra do Osteni, 23/12/2026): o "ai" de "@wavoo.ai" é falado SEMPRE igual ao de "WavooAI". No `narracao.json`, nunca escreva "ponto a i" nem "wavoo.ai": escreva "WavooAI" (ex.: "Segue o WavooAI"). Na tela e na legenda continua "@wavoo.ai".
 - Som em alta via API (Postiz, configuração "audio"): só funciona em REEL. Carrossel e story não aceitam música pela API da Meta.
 - Carrossel com música: publicar a versão "carrossel em vídeo" (slides animados como reel, com som em alta) OU deixar o carrossel como rascunho para o Osteni postar pelo app e escolher a música.
 - Story com som: story em vídeo com áudio próprio (voz Charon e/ou trilha) embutido no arquivo.
