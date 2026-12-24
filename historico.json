@@ -1156,6 +1156,41 @@
    "postiz_id": "cmy0vbp27008f1m7er0vi1r9r",
    "horario": "11:30",
    "status": "agendado"
+  },
+  {
+   "data": "2026-12-24",
+   "formato": "carrossel-ia",
+   "pilar": "ATRAIR",
+   "tema": "LABORATÓRIO ESCADA DE FASES (formato 1 da pesquisa 17/12) em carrossel, não em reel, porque o dia já tem o reel 3D do Seu Joel às 11h30: 5 fases do WhatsApp de uma loja de roupas (personagem ilustrativa, cliente Juliana) — celular do dono, chip da loja, três celulares sem dono (notificações), resposta pronta e 'vou pensar' sem retorno (chat), uma caixa só com dono; slide WavooAI (caixa única, dono visível, Kanban Grow, IA Scale/Elite); CTA comentar o número da fase. Home wavoo.com.br inacessível nesta execução: produto.md mantido",
+   "gancho": "As 5 fases do WhatsApp de uma loja",
+   "palavra_chave": null,
+   "formato_reel": null,
+   "tipo_gancho": "pergunta de identidade",
+   "cta": "comentar (número da fase)",
+   "pasta": "media/2026-12-24/carrossel-escada-fases",
+   "postiz_id": "cmy1ecco2008g1m7ezsoao0rr",
+   "status": "rascunho",
+   "horario": "13:00",
+   "experimento": "uma pergunta de identidade ('em qual fase está a sua loja? comenta o número') gera mais comentários e envios que a pergunta de comparação do placar (17/12); obs.: saiu em carrossel, não em reel"
+  },
+  {
+   "data": "2026-12-24",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Dica com chat 'procura \"te confirmo\" no seu WhatsApp' (Marta, personagem do reel 3D) com CTA enviar (12h) + opinião de véspera 'cliente que manda mensagem na ceia não é chato' (19h). Sem story de pergunta",
+   "gancho": "Procura \"te confirmo\" no seu WhatsApp",
+   "palavra_chave": null,
+   "formato_reel": null,
+   "tipo_gancho": null,
+   "cta": "enviar",
+   "pasta": "media/2026-12-24/stories",
+   "postiz_id": [
+    "cmy1eccof008h1m7e9hm43zo6",
+    "cmy1eccou008i1m7ed6nfko55"
+   ],
+   "status": "rascunho",
+   "horario": "12:00, 19:00",
+   "experimento": null
   }
  ]
 }
