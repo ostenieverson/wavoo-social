@@ -1236,6 +1236,21 @@
    "pasta": "media/2026-12-26/reel-3d-salao-direct",
    "horario": "18:30",
    "status": "aguardando render 3D"
+  },
+  {
+   "data": "2026-12-25",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "boutique",
+   "tipo_gancho": "contraste (feriado parado x caixa cheia)",
+   "pilar": "SUPORTE",
+   "tema": "Rose, dona de boutique, manda as 3 mensagens do carrossel de hoje no dia 26 às 7h30 (sem resposta no Natal, troca de presente, preço e sumiu); virada: follow-up com responsável e lembrete no WavooAI. Primeiro reel da cadência diária, pedido pelo Osteni",
+   "gancho": "Natal. Loja fechada. E vinte e três mensagens sem resposta.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-25/reel-3d-boutique-dia-26",
+   "horario": "21:30",
+   "status": "aguardando render 3D"
   }
  ]
 }

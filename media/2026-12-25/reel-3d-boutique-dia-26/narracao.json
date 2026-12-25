@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e calorosa, falando com o dono de uma pequena loja. Começo calmo de noite de Natal, depois ritmo firme e animado na manhã do dia 26, leia as mensagens entre aspas num tom gentil e simpático, e feche confiante. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Natal. Loja fechada. E vinte e três mensagens sem resposta. Dia vinte e seis, sete e meia. A Rose abre o WhatsApp da boutique antes de abrir a porta. Primeira: a Camila, que ficou no vácuo. \"Desculpa a demora! Separei seu vestido. Te passo o valor?\" Segunda: quem quer trocar presente. \"Pode vir hoje, já separei seu número.\" Terceira: o Rafael, que perguntou o preço e sumiu. \"Ainda quer o perfume? Chegou mais um.\" Oito e meia. Porta aberta. E a Camila já está no balcão. No WavooAI, conversa parada vira follow-up com dono e hora marcada. Cliente esquecido não volta sozinho. Volta quando você chama. Segue o WavooAI."
+  }
+ ]
+}
