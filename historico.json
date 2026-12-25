@@ -1235,7 +1235,8 @@
    "cta": "seguir",
    "pasta": "media/2026-12-26/reel-3d-salao-direct",
    "horario": "18:30",
-   "status": "aguardando render 3D"
+   "status": "renderizando no PC",
+   "slug_pc": "lu-salao"
   },
   {
    "data": "2026-12-25",

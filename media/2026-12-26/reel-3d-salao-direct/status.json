@@ -1,8 +1,10 @@
 {
- "status": "preparando",
+ "status": "renderizando no PC",
  "publicar": "2026-12-26T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "salão de beleza",
  "slug": "salao-direct",
- "slug_pc": "lu-salao"
+ "slug_pc": "lu-salao",
+ "render3d": "na fila do PC desde 25/12 21:00",
+ "obs": "História 3D montada (8 cenas, 39,4 s, voz Charon apertada). Câmeras adaptadas das cenas da Rose e do Joel."
 }
