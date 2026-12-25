@@ -1,7 +1,7 @@
-# Reel padrão @wavoo.ai: HISTÓRIA ANIMADA 3D (nuvem, sem PC)
+# Reel padrão @wavoo.ai: HISTÓRIA ANIMADA 3D (história na nuvem, render no PC)
 
 Referência aprovada: reel do Seu Joel, 24/12/2026 (media/2026-12-24/reel-joel-3d/reel.mp4).
-Motor: skill historias-em-codigo (LABS, github.com/paullabs, uso livre com crédito; ver motor3d/LICENSE), copiado em `motor3d/motor`. Desde 25/12/2026 o render roda no GitHub Actions, em ~20 máquinas em paralelo. O PC do Osteni NÃO é usado.
+Motor: skill historias-em-codigo (LABS, github.com/paullabs, uso livre com crédito; ver motor3d/LICENSE), copiado em `motor3d/motor`. O RENDER 3D RODA SÓ NO PC DO OSTENI (RTX 4050). NUNCA renderize o 3D no GitHub Actions nem na nuvem: lá não há placa de vídeo (decisão do Osteni, 25/12/2026). O GitHub continua valendo para voz, fotos IA, alinhamento da voz e guardar os arquivos; provas de poucos quadros em baixa resolução podem ser feitas na nuvem.
 
 ## A linguagem do padrão (copiar sempre)
 - 30–43 s, vertical 1080x1920, 7–8 cenas com câmera em movimento e emendas entre cenários.
@@ -15,7 +15,7 @@ Motor: skill historias-em-codigo (LABS, github.com/paullabs, uso livre com créd
 ## Pasta do pacote: media/AAAA-MM-DD/reel-3d-<slug>/ (data da publicação)
 briefing.md · roteiro.tsv · narracao.json · legenda.txt · status.json · **historia/** (abaixo) · no fim: reel.mp4 e capa.jpg
 
-historia/: roteiro.tsv (igual ao do pacote) · voz.mp3 (opcional; se faltar, usa ../voz/narracao.mp3) · plano.py · mundo.py · cena2d.py · som/cena.py · render.json
+historia/: roteiro.tsv (igual ao do pacote) · voz.mp3 (opcional; se faltar, usa ../voz/narracao.mp3) · plano.py · mundo.py · cena2d.py · som/cena.py
 Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia-26/historia` (Rose, boutique: o melhor ponto de partida, usa as bibliotecas) e `motor3d/exemplos/joel`.
 
 ## Bibliotecas prontas (use antes de inventar)
@@ -29,7 +29,13 @@ Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia
 3. Push de historia/roteiro.tsv (e voz.mp3) → Action "Preparar voz do reel 3D" grava som/tempo.txt (quadro exato de cada palavra, 30 qps), tempo.json, legendas.tsv e voz.wav. ~2 min.
 4. Escreva plano.py (cenas com ~18 quadros de sobreposição e EMENDAS no meio dela; NQ do tempo.txt), mundo.py (uma função por cena), cena2d.py (uma função por cena) e som/cena.py, com todos os tempos tirados do tempo.txt: balão enviado na hora em que a frase é dita.
 5. PROVAS: `scripts/prova3d.sh media/…/historia "A:70 B:290 C:380" /tmp/p.jpg` (pelo menos 2 quadros por cena) e abra com Read. Compare com a referência. Corrija: texto cortado ou sobreposto, personagem tapado, objeto fora do quadro, parede da cor da roupa, cena vazia. Teste o som: `python3 motor3d/motor/som/som.py media/…/historia` (depois apague som/mix.wav).
-6. RENDER: grave historia/render.json {"esc":70,"amostras":8,"capa":<quadro forte dos primeiros 5 s>}, commit e push → Action "Render reel 3D". Acompanhe com `gh run list` / `gh run view`. Ela devolve reel.mp4 e capa.jpg no pacote e status.json com "render3d":"pronto". Uma máquina falhou: `gh run rerun <id> --failed` (refaz só ela). Erro de código: corrija e dê novo push em render.json.
+6. RENDER NO PC (pasta D:\Source\reels-3d; não precisa de shell):
+   a) `scripts/empacota_pc.sh media/…/historia /mnt/user-data/outputs/<slug>.zip` (~4 MB; acima de ~10 MB o envio ao PC expira).
+   b) Confira com get_device_info se D:\Source\reels-3d está conectada; se não, peça com device_request_folder_access. Envie com device_commit_files para D:\Source\reels-3d\fila\<slug>.zip.
+   c) O Agendador do Windows (tarefa "Reels 3D Wavoo", vigia.ps1) olha a fila a cada 5 min, renderiza 1080x1920 na placa e grava saida\<slug>.mp4. Leva perto de 1 h e continua de onde parou. Um zip novo com o mesmo nome refaz só os quadros que faltam; para refazer tudo depois de mudar cenas, use outro nome (<slug>-v2).
+   d) Acompanhe lendo saida\<slug>.txt (PRONTO ou ERRO) e saida\vigia.txt (hora em que o vigia passou; ele fica parado nessa hora durante um render).
+   e) Pronto: traga saida\<slug>.mp4 com device_stage_files, salve como reel.mp4 no pacote (acima de 95 MB, recomprima com ffmpeg -crf 20) e gere capa.jpg de um quadro forte dos primeiros 5 s. status.json "render3d":"pronto".
+   Scripts do PC: cópia em motor3d/pc. Não apague nada no PC.
 7. CONFIRA o vídeo: duração, som e uma grade de quadros (`ffmpeg -i reel.mp4 -vf "fps=1,scale=216:-1,tile=8x6" -frames:v 1 g.jpg`).
 8. POSTIZ: uploadFromUrlTool com a URL raw do reel.mp4 e da capa.jpg; agende em "publicar", post_type "post", legenda de legenda.txt, audio = instrumental alegre sem letra (audio_volume 10, video_volume 100). draft ou schedule conforme config.json → modo. status.json "agendado" (ou "rascunho no Postiz") + postiz_id; historico.json; commit e push.
 
