@@ -4,5 +4,5 @@
  "cta": "seguir",
  "segmento": "salão de beleza",
  "slug": "salao-direct",
- "motivo": "25/12 14h: render no PC não rodou — esta execução não tinha o shell do computador (device_bash) nem a pasta D:\\Source\\reels-3d conectada. A próxima execução tenta de novo."
+ "motivo": "25/12 14h e 25/12 14h56 (BRT): render no PC não rodou — o computador (mcr007) respondeu, mas a execução não tinha o shell do computador (device_bash) e a pasta D:\\Source\\reels-3d não estava conectada. A próxima execução tenta de novo; se ainda faltar em 26/12, plano B na nuvem."
 }
