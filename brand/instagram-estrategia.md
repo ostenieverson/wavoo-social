@@ -16,9 +16,9 @@
 | Seg | Carrossel ATRAIR (11h30) | 2 |
 | Ter | Post único (PROVA, quadro "não fale / fale", número com fonte ou chat de situação) (11h30) | 2 |
 | Qua | Carrossel SUPORTE: post mais recente do blog vira carrossel (11h30) | 3 |
-| Qui | **Reel LABORATÓRIO** (formato novo, trial reel) (18h30) | 2 |
+| Qui | **Reel HISTÓRIA 3D** (padrão do Seu Joel, ver brand/reel-3d.md) (18h30) | 2 |
 | Sex | Carrossel CONVERTER (11h30) | 3 |
-| Sáb | Reel de HISTÓRIA (alterna mini-filme e história animada) (18h30) | 2 |
+| Sáb | **Reel HISTÓRIA 3D** (padrão do Seu Joel) (18h30) | 2 |
 | Dom | — (só stories) | 1–2 |
 Semana 08/12 a 14/12: vale brand/plano-7-dias.md (tem prioridade sobre esta tabela). Regra (v2, 07/12/2026): no máximo 1 publicação de feed por dia; carrossel 3x por semana (é o formato com mais views do perfil), reel 2x por semana. Horários só nas janelas 11h30–13h ou 18h–20h.
 
@@ -60,7 +60,10 @@ Post "só texto em fundo azul" não para o dedo. Em TODO carrossel/post:
 - Carrossel com música: publicar a versão "carrossel em vídeo" (slides animados como reel, com som em alta) OU deixar o carrossel como rascunho para o Osteni postar pelo app e escolher a música.
 - Story com som: story em vídeo com áudio próprio (voz Charon e/ou trilha) embutido no arquivo.
 
-## Formatos de reel (rodízio obrigatório, desde 04/12/2026)
+## Reel padrão desde 25/12/2026: HISTÓRIA ANIMADA 3D
+Todos os reels seguem o padrão do reel de teste do Seu Joel (24/12/2026), feito com a skill historias-em-codigo e renderizado no PC: regras, pacote e fluxo em brand/reel-3d.md. O rodízio agora é de HISTÓRIA, SEGMENTO, PERSONAGEM e GANCHO (nunca o mesmo segmento ou dor em reels seguidos), não de formato. Os formatos abaixo ficam para carrossel/post e para o plano B do reel (mini-filme na nuvem). O laboratório de quinta vira teste de gancho/história dentro do padrão 3D.
+
+## Formatos (rodízio para carrossel/post; reel só como plano B)
 Diagnóstico: de 15/11 a 03/12 todos os reels saíram no mesmo molde ("Você não perde X por Y / Perde porque…" + telas do WavooAI), só trocando o público. Resultado: alcance perto de zero. Regra agora:
 - NUNCA o mesmo formato em dois reels seguidos. Cada formato no máximo 1x por semana (o reel narrado com telas no máximo 1x a cada 2 semanas).
 - Gancho também roda. Tipos: cena com horário ("18h. Você tranca a loja…"), POV ("POV: você vende pelo WhatsApp e…"), pergunta direta, número com fonte, frase polêmica/opinião, "ninguém te conta que…", desafio/teste ("Responde em 5 s:"), manchete do dia. Proibido repetir o mesmo tipo de gancho em reels seguidos e proibido as aberturas já gastas: "Você não perde venda por…", "Sua empresa não perde…", "O problema não é falta de…".
