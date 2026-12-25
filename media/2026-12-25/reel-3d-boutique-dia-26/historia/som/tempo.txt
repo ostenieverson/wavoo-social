@@ -1,18 +1,18 @@
-duracao 42.9 s -> no plano.py use NQ=1310
-  q0-64 Natal. Loja fechada.
-  q79-149 E vinte e três mensagens sem resposta.
-  q175-229 Dia vinte e seis, sete e meia.
-  q243-340 A Rose abre o WhatsApp antes da porta.
-  q357-423 Primeira: a Camila, que ficou no vácuo.
-  q443-533 "Desculpa! Separei seu vestido."
-  q555-608 Segunda: quem quer trocar presente.
-  q633-684 "Pode vir hoje, já separei seu número."
-  q702-792 Terceira: o Rafael, que perguntou o preço e sumiu.
-  q792-864 "Ainda quer o perfume?"
-  q879-929 Oito e meia. Porta aberta.
-  q940-985 E a Camila já está no balcão.
-  q1002-1124 No WavooAI, conversa parada vira follow-up com dono.
-  q1139-1191 Cliente esquecido não volta sozinho.
-  q1203-1238 Volta quando você chama.
-  q1249-1276 Segue o @wavoo.ai
-  Natal.@0 Loja@34 fechada.@49 E@79 vinte@84 e@97 três@102 mensagens@109 sem@130 resposta.@138 Dia@175 vinte@183 e@190 seis,@195 sete@211 e@220 meia.@223 A@243 Rose@249 abre@258 o@270 WhatsApp@274 antes@303 da@328 porta.@332 Primeira:@357 a@382 Camila,@384 que@399 ficou@400 no@406 vácuo.@411 "Desculpa!@443 Separei@483 seu@494 vestido."@496 Segunda:@555 quem@583 quer@584 trocar@589 presente.@598 "Pode@633 vir@640 hoje,@645 já@659 separei@663 seu@675 número."@677 Terceira:@702 o@727 Rafael,@729 que@749 perguntou@751 o@766 preço@771 e@775 sumiu.@783 "Ainda@792 quer@819 o@823 perfume?"@827 Oito@879 e@891 meia.@894 Porta@909 aberta.@919 E@940 a@944 Camila@947 já@958 está@963 no@970 balcão.@974 No@1002 WavooAI,@1007 conversa@1035 parada@1047 vira@1059 follow-up@1068 com@1084 dono.@1089 Cliente@1139 esquecido@1149 não@1165 volta@1169 sozinho.@1177 Volta@1203 quando@1212 você@1217 chama.@1227 Segue@1249 o@1259 @wavoo.ai@1261
+duracao 39.7 s -> no plano.py use NQ=1215
+  q0-60 Natal. Loja fechada.
+  q73-138 E vinte e três mensagens sem resposta.
+  q162-213 Dia vinte e seis, sete e meia.
+  q224-314 A Rose abre o WhatsApp antes da porta.
+  q331-392 Primeira: a Camila, que ficou no vácuo.
+  q410-494 "Desculpa! Separei seu vestido."
+  q514-563 Segunda: quem quer trocar presente.
+  q586-633 "Pode vir hoje, já separei seu número."
+  q651-733 Terceira: o Rafael, que perguntou o preço e sumiu.
+  q733-799 "Ainda quer o perfume?"
+  q816-860 Oito e meia. Porta aberta.
+  q871-912 E a Camila já está no balcão.
+  q927-1041 No WavooAI, conversa parada vira follow-up com dono.
+  q1054-1102 Cliente esquecido não volta sozinho.
+  q1114-1147 Volta quando você chama.
+  q1157-1181 Segue o @wavoo.ai
+  Natal.@0 Loja@31 fechada.@45 E@73 vinte@78 e@90 três@94 mensagens@105 sem@121 resposta.@128 Dia@162 vinte@170 e@177 seis,@181 sete@195 e@204 meia.@207 A@224 Rose@231 abre@239 o@250 WhatsApp@253 antes@281 da@304 porta.@308 Primeira:@331 a@354 Camila,@355 que@369 ficou@370 no@376 vácuo.@381 "Desculpa!@410 Separei@447 seu@458 vestido."@460 Segunda:@514 quem@539 quer@541 trocar@546 presente.@554 "Pode@586 vir@593 hoje,@597 já@610 separei@613 seu@625 número."@627 Terceira:@651 o@673 Rafael,@675 que@695 perguntou@696 o@709 preço@712 e@718 sumiu.@726 "Ainda@733 quer@757 o@762 perfume?"@765 Oito@816 e@825 meia.@827 Porta@842 aberta.@850 E@871 a@874 Camila@877 já@887 está@892 no@898 balcão.@902 No@927 WavooAI,@933 conversa@958 parada@970 vira@981 follow-up@989 com@1003 dono.@1009 Cliente@1054 esquecido@1064 não@1078 volta@1083 sozinho.@1090 Volta@1114 quando@1122 você@1127 chama.@1137 Segue@1157 o@1165 @wavoo.ai@1168
