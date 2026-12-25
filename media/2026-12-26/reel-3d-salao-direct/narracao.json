@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Ritmo firme e animado, pausas curtas entre os horários, tensão crescendo até 'já marquei em outro salão' (com leve decepção), e virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Ela perdeu a cliente mais fiel do ano por causa de um Direct. Trinta de dezembro, oito e quarenta. A Dona Lu abre o salão de olho no WhatsApp. A Bia, cliente de anos, manda no Instagram: \"tem horário dia trinta e um?\" Meio-dia. Secador ligado, agenda lotada, celular só no WhatsApp. Quatro e meia. A Bia pergunta de novo. Ninguém viu. Nove da noite. A Dona Lu abre o Instagram: \"já marquei em outro salão\". Não faltou horário. Faltou ver a mensagem. No WavooAI, WhatsApp e Instagram caem na mesma caixa. Cliente não escolhe o canal que você olha. Escolhe quem responde. Segue o WavooAI."
+  }
+ ]
+}
