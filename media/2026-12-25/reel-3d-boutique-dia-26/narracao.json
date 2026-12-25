@@ -1,6 +1,6 @@
 {
- "provedor": "gemini",
- "voz": "Charon",
+ "provedor": "kokoro",
+ "voz": "pm_alex",
  "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e calorosa, ritmo RÁPIDO e animado, pausas bem curtas entre as frases. Começo calmo só na primeira frase, depois energia. Leia as mensagens entre aspas num tom gentil. Feche confiante. Nada de locutor de propaganda.",
  "falas": [
   {
@@ -35,5 +35,7 @@
    "arquivo": "voz/cena08.mp3",
    "texto": "Cliente esquecido não volta sozinho. Volta quando você chama. Segue o WavooAI."
   }
- ]
+ ],
+ "velocidade": 1.1,
+ "obs": "Plano B 25/12: Gemini (Charon) sem cota hoje (429) -> Kokoro pm_alex"
 }
