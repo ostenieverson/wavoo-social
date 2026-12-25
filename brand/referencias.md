@@ -161,7 +161,7 @@ Formatos novos (detalhe na tabela acima):
 
 Plano de quinta 24/12 a quarta 30/12 (substitui o fim do plano de 17/12):
 - Qui 24/12 11h30–13h (véspera de Natal) — LABORATÓRIO, reel normal (a conta não aceita trial reel): ESCADA DE FASES (formato 1 da pesquisa 17/12, mantido; a referência subiu para 4.289 curtidas). Hipótese: "uma pergunta de identidade ('em qual fase está a sua loja? comenta o número') gera mais comentários e envios que a pergunta de comparação do placar".
-- Sex 25/12 11h30 — CARROSSEL: TAREFA COM DATA (formato 1), "dia 26, antes de abrir, manda essas 3 mensagens". CTA salvar; produto só na legenda.
+- Sex 25/12 11h30 — CARROSSEL: TAREFA COM DATA (formato 1), "dia 26, antes de abrir, manda essas 3 mensagens". CTA salvar; produto só na legenda. [rascunho: carrossel-dia-26]
 - Sáb 26/12 18h30 — REEL DE HISTÓRIA: MINI-FILME com voz (render_filme.py) "o dia das trocas" (cliente chega com o presente às 9h, o atendimento já sabe o pedido). Exceção à alternância: a escada de quinta já usa o visual de render_caso.py.
 - Dom 27/12 — stories (1 pergunta: "o que fica em 2026 no seu WhatsApp?", respostas alimentam segunda).
 - Seg 28/12 11h30 — CARROSSEL ATRAIR: O QUE FICA EM 2026 (formato 4). CTA enviar.

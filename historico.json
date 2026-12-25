@@ -1191,6 +1191,36 @@
    "status": "rascunho",
    "horario": "12:00, 19:00",
    "experimento": null
+  },
+  {
+   "data": "2026-12-25",
+   "formato": "carrossel-ia",
+   "pilar": "SUPORTE",
+   "tema": "TAREFA COM DATA (formato 1 da pesquisa 23/12, plano de 25/12): 'Dia 26, antes de abrir, manda essas 3 mensagens' — boutique de roupas e presentes (personagem ilustrativa); mensagem 1 para quem ficou sem resposta no Natal (Camila, desculpa + solução + próximo passo), mensagem 2 para quem quer trocar presente (Lu, troca sem drama, peça separada), mensagem 3 para quem perguntou preço e sumiu (Rafael, chama de volta com pergunta); 3 cuidados (mais antigas primeiro, nome e produto, pergunta no fim). Layout chat (layout 'roteiro' ainda não existe). Produto só na legenda. Home wavoo.com.br não acessível nesta execução: produto.md mantido. Pilar CONVERTER de sexta trocado pelo plano da pesquisa",
+   "gancho": "Dia 26, antes de abrir: 3 mensagens",
+   "cta": "salvar (usar amanhã cedo)",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-25/carrossel-dia-26",
+   "formato_reel": null,
+   "tipo_gancho": "tarefa com data",
+   "postiz_id": "cmy2tskhd008m1m7e8od0n5u9"
+  },
+  {
+   "data": "2026-12-25",
+   "formato": "stories",
+   "pilar": "COMUNIDADE",
+   "tema": "Aviso do carrossel '3 mensagens antes de abrir' com CTA salvar (12h) + pergunta aberta 'Qual foi a troca mais estranha que você já fez? 😂' (13h, 2ª pergunta da semana) + opinião 'troca não é prejuízo, é cliente novo' com CTA seguir pelo mini-filme do dia das trocas de sábado (20h)",
+   "gancho": "Amanhã, antes de abrir a porta, 3 mensagens.",
+   "cta": "seguir",
+   "palavra_chave": null,
+   "pasta": "media/2026-12-25/stories",
+   "formato_reel": null,
+   "tipo_gancho": null,
+   "postiz_id": [
+    "cmy2tskhr008n1m7e4tq6k7tk",
+    "cmy2tskig008o1m7ewbcaxluj",
+    "cmy2tskix008p1m7ebkgh2x9f"
+   ]
   }
  ]
 }
