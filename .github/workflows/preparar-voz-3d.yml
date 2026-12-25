@@ -36,5 +36,5 @@ jobs:
           git add media
           git diff --cached --quiet && exit 0
           git commit -m "3d: voz alinhada"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1
