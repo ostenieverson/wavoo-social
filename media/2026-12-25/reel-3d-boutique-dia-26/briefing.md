@@ -16,11 +16,11 @@ Recurso real do WavooAI: follow-up automático por etapa e responsável pela con
 ## Cenas (relógio no topo, menos na virada)
 - A (25/12 · 21:00): fachada fechada; balões de notificação empilhando até "23 mensagens não lidas". Narração: "Natal. Loja fechada. E vinte e três mensagens sem resposta."
 - B (26/12 · 07:30): Rose entra, luz apagada, senta no balcão com café e abre o WhatsApp (lista de conversas).
-- C (07:34): balão verde da Rose para Camila: "Desculpa a demora! Separei seu vestido. Te passo o valor?" ✓✓
+- C (07:34): balão verde da Rose para Camila: "Desculpa a demora! Separei seu vestido. 😊" ✓✓
 - D (07:38): balão para cliente da troca: "Pode vir hoje, já separei seu número." ✓✓ (sacola de presente no balcão)
 - E (07:41): balão para Rafael: "Ainda quer o perfume? Chegou mais um." ✓✓ (frasco na prateleira)
 - F (08:30): Rose vira a placa para "ABERTO"; Camila entra sorrindo e vai ao balcão.
-- G (virada, sem relógio): celular grande com tela do WavooAI: Kanban "Follow-up" com as 3 conversas, cada uma com "Responsável: Rose" e lembrete com horário. Narração: "No WavooAI, conversa parada vira follow-up com dono e hora marcada."
+- G (virada, sem relógio): celular grande com tela do WavooAI: Kanban "Follow-up" com as 3 conversas, cada uma com "Responsável: Rose" e lembrete com horário. Narração: "No WavooAI, conversa parada vira follow-up com dono."
 - H (final externa): fachada de dia, Rose acenando na porta, frase-tese em caixa alta: "CLIENTE ESQUECIDO NÃO VOLTA SOZINHO. VOLTA QUANDO VOCÊ CHAMA." + cartão branco com logo oficial e "Segue o @wavoo.ai".
 
 ## Som
