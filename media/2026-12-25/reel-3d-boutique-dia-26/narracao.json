@@ -4,8 +4,36 @@
  "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e calorosa, ritmo RÁPIDO e animado, pausas bem curtas entre as frases. Começo calmo só na primeira frase, depois energia. Leia as mensagens entre aspas num tom gentil. Feche confiante. Nada de locutor de propaganda.",
  "falas": [
   {
-   "arquivo": "voz/narracao.mp3",
-   "texto": "Natal. Loja fechada. E vinte e três mensagens sem resposta. Dia vinte e seis, sete e meia. A Rose abre o WhatsApp antes da porta. Primeira: a Camila, que ficou no vácuo. \"Desculpa! Separei seu vestido.\" Segunda: quem quer trocar presente. \"Pode vir hoje, já separei seu número.\" Terceira: o Rafael, que perguntou o preço e sumiu. \"Ainda quer o perfume?\" Oito e meia. Porta aberta. E a Camila já está no balcão. No WavooAI, conversa parada vira follow-up com dono. Cliente esquecido não volta sozinho. Volta quando você chama. Segue o WavooAI."
+   "arquivo": "voz/cena01.mp3",
+   "texto": "Natal. Loja fechada. E vinte e três mensagens sem resposta."
+  },
+  {
+   "arquivo": "voz/cena02.mp3",
+   "texto": "Dia vinte e seis, sete e meia. A Rose abre o WhatsApp antes da porta."
+  },
+  {
+   "arquivo": "voz/cena03.mp3",
+   "texto": "Primeira: a Camila, que ficou no vácuo. \"Desculpa! Separei seu vestido.\""
+  },
+  {
+   "arquivo": "voz/cena04.mp3",
+   "texto": "Segunda: quem quer trocar presente. \"Pode vir hoje, já separei seu número.\""
+  },
+  {
+   "arquivo": "voz/cena05.mp3",
+   "texto": "Terceira: o Rafael, que perguntou o preço e sumiu. \"Ainda quer o perfume?\""
+  },
+  {
+   "arquivo": "voz/cena06.mp3",
+   "texto": "Oito e meia. Porta aberta. E a Camila já está no balcão."
+  },
+  {
+   "arquivo": "voz/cena07.mp3",
+   "texto": "No WavooAI, conversa parada vira follow-up com dono."
+  },
+  {
+   "arquivo": "voz/cena08.mp3",
+   "texto": "Cliente esquecido não volta sozinho. Volta quando você chama. Segue o WavooAI."
   }
  ]
 }

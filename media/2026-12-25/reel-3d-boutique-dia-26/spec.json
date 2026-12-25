@@ -1,0 +1,110 @@
+{
+ "formato": "filme",
+ "plano_b": true,
+ "saida": "media/2026-12-25/reel-3d-boutique-dia-26",
+ "acelerar": 1.12,
+ "cenas": [
+  {
+   "imagem": "img01.png",
+   "hora": "25/12 · 21:00",
+   "movimento": "zoom_in",
+   "foco": "50% 45%",
+   "fala": "Natal. Loja fechada. E **vinte e três mensagens** sem resposta.",
+   "notificacao": {
+    "app": "WhatsApp",
+    "nome": "23 mensagens não lidas",
+    "texto": "Camila: Oi! Ainda tem aquele vestido?",
+    "hora": "21:00"
+   }
+  },
+  {
+   "imagem": "img02.png",
+   "hora": "26/12 · 07:30",
+   "movimento": "pan_dir",
+   "foco": "50% 35%",
+   "fala": "Dia vinte e seis, sete e meia. A Rose abre o **WhatsApp** antes da porta."
+  },
+  {
+   "imagem": "img03.png",
+   "hora": "07:34",
+   "movimento": "zoom_out",
+   "foco": "50% 30%",
+   "fala": "Primeira: a Camila, que ficou **no vácuo.** \"Desculpa! Separei seu vestido.\"",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Ainda tem aquele vestido?",
+     "hora": "25/12"
+    },
+    {
+     "de": "loja",
+     "texto": "Desculpa a demora! Separei seu vestido. 😊",
+     "hora": "07:34"
+    }
+   ]
+  },
+  {
+   "imagem": "img04.png",
+   "hora": "07:38",
+   "movimento": "subir",
+   "foco": "50% 40%",
+   "fala": "Segunda: quem quer **trocar presente.** \"Pode vir hoje, já separei seu número.\"",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Ganhei de presente, mas ficou pequeno 😅",
+     "hora": "25/12"
+    },
+    {
+     "de": "loja",
+     "texto": "Pode vir hoje, já separei seu número.",
+     "hora": "07:38"
+    }
+   ]
+  },
+  {
+   "imagem": "img05.png",
+   "hora": "07:41",
+   "movimento": "pan_esq",
+   "foco": "55% 35%",
+   "fala": "Terceira: o Rafael, que perguntou o preço e **sumiu.** \"Ainda quer o perfume?\"",
+   "chat": [
+    {
+     "de": "cliente",
+     "texto": "Quanto tá o perfume?",
+     "hora": "23/12"
+    },
+    {
+     "de": "loja",
+     "texto": "Ainda quer o perfume? Chegou mais um.",
+     "hora": "07:41"
+    }
+   ]
+  },
+  {
+   "imagem": "img06.png",
+   "hora": "08:30",
+   "movimento": "zoom_in",
+   "foco": "50% 40%",
+   "fala": "Oito e meia. Porta aberta. E a Camila **já está no balcão.**"
+  },
+  {
+   "imagem": "img07.png",
+   "movimento": "zoom_out",
+   "foco": "50% 30%",
+   "fala": "No WavooAI, conversa parada vira **follow-up com dono.**",
+   "notificacao": {
+    "app": "WavooAI",
+    "nome": "Follow-up · Responsável: Rose",
+    "texto": "3 conversas com lembrete para hoje",
+    "hora": "agora"
+   }
+  },
+  {
+   "tipo": "cartela",
+   "fala": "Cliente esquecido não volta sozinho. **Volta quando você chama.** Segue o **@wavoo.ai**",
+   "titulo": "Cliente esquecido não volta sozinho. Volta quando você chama.",
+   "sub": "Segue o @wavoo.ai"
+  }
+ ]
+}
