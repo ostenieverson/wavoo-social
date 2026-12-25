@@ -1,7 +1,8 @@
 {
- "status": "aguardando render",
+ "status": "plano B",
  "publicar": "2026-12-25T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "boutique",
- "slug": "boutique-dia-26"
+ "slug": "boutique-dia-26",
+ "obs": "PC sem shell nesta execução e voz Charon sem cota (Gemini 429): mini-filme na nuvem (render_filme.py, fotos IA, voz Kokoro pm_alex), 29,7 s."
 }
