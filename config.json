@@ -5,7 +5,7 @@
  "modo": "aprovacao",
  "modo_opcoes": "aprovacao = cria rascunho no Postiz (ou envia os arquivos no chat) | automatico = agenda direto no Postiz",
  "horarios": {
-  "feed": "11:30",
+  "feed": "12:00",
   "reel": "18:30",
   "stories": [
    "09:00",

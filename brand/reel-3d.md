@@ -14,12 +14,12 @@ Ferramenta: skill historias-em-codigo (github.com/paullabs/historias-em-codigo):
 - Narração: sempre "WavooAI" (nunca "ponto a i"); na tela e na legenda, "@wavoo.ai".
 
 ## Fluxo (nuvem prepara, PC renderiza)
-1. Véspera do reel (quarta para o reel de quinta; sexta para o de sábado), o agente diário na nuvem cria o PACOTE em media/AAAA-MM-DD/reel-3d-<slug>/ (AAAA-MM-DD = dia da publicação):
+1. TODO DIA o agente diário na nuvem cria o PACOTE do reel de AMANHÃ (1 reel por dia, desde 25/12/2026) em media/AAAA-MM-DD/reel-3d-<slug>/ (AAAA-MM-DD = dia da publicação):
    - briefing.md: protagonista (nome, negócio, visual), outros personagens, cenários, e por cena: horário no relógio, ação, câmera, balões (quem, texto, hora), elementos de celular, efeitos; cartela final; CTA único; hipótese.
    - roteiro.tsv: a narração, uma frase curta por linha (25–30 linhas, 90–110 palavras ≈ 35–40 s).
    - narracao.json com UMA fala (o roteiro inteiro, arquivo voz/narracao.mp3), voz Charon, tom de narrador de curta, energia, ritmo firme; commit e push só dele → GitHub Actions gera a voz.
    - legenda.txt (1ª linha = gancho, CTA único, "Personagens ilustrativos.", 3–5 hashtags).
    - status.json {"status":"aguardando render","publicar":"AAAA-MM-DDT18:30:00-03:00","cta":"…"}.
    - Registro em historico.json com status "aguardando render 3D".
-2. Tarefa agendada no PC ("Render reel 3D @wavoo.ai"): pega o pacote, monta a história com a skill historias-em-codigo numa pasta nova D:\Source\reels-3d\<slug>\ (mesma estrutura do exemplo joel/), mostra-se provas a si mesma, renderiza na placa, copia reel.mp4 e capa.jpg para a pasta do pacote, faz commit/push, agenda no Postiz (som em alta baixo por baixo, audio_volume 10–15, video_volume 100) e atualiza status.json e historico.json.
+2. Tarefa agendada no PC ("Render reel 3D @wavoo.ai (PC)", todo dia às 8h13 e 20h13; pega o pacote pendente mais próximo): pega o pacote, monta a história com a skill historias-em-codigo numa pasta nova D:\Source\reels-3d\<slug>\ (mesma estrutura do exemplo joel/), mostra-se provas a si mesma, renderiza na placa, copia reel.mp4 e capa.jpg para a pasta do pacote, faz commit/push, agenda no Postiz (som em alta baixo por baixo, audio_volume 10–15, video_volume 100) e atualiza status.json e historico.json.
 3. No dia do reel, o agente diário confere: se às 16h o reel ainda não estiver agendado, usa o PLANO B na nuvem: mini-filme com render_filme.py usando o mesmo roteiro e voz (fotos IA), e avisa no relatório.

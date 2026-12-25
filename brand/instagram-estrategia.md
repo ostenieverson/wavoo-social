@@ -11,16 +11,16 @@
 - Conteúdo original. Nada de repost ou marca d'água de outra rede.
 
 ## Cadência diária (2 a 5 publicações/dia contando Stories)
-| Dia | Feed (1 por dia) | Stories |
+| Dia | Feed | Stories |
 |---|---|---|
-| Seg | Carrossel ATRAIR (11h30) | 2 |
-| Ter | Post único (PROVA, quadro "não fale / fale", número com fonte ou chat de situação) (11h30) | 2 |
-| Qua | Carrossel SUPORTE: post mais recente do blog vira carrossel (11h30) | 3 |
-| Qui | **Reel HISTÓRIA 3D** (padrão do Seu Joel, ver brand/reel-3d.md) (18h30) | 2 |
-| Sex | Carrossel CONVERTER (11h30) | 3 |
-| Sáb | **Reel HISTÓRIA 3D** (padrão do Seu Joel) (18h30) | 2 |
-| Dom | — (só stories) | 1–2 |
-Semana 08/12 a 14/12: vale brand/plano-7-dias.md (tem prioridade sobre esta tabela). Regra (v2, 07/12/2026): no máximo 1 publicação de feed por dia; carrossel 3x por semana (é o formato com mais views do perfil), reel 2x por semana. Horários só nas janelas 11h30–13h ou 18h–20h.
+| Seg | Carrossel ATRAIR (12h) + **Reel 3D** (18h30) | 2 |
+| Ter | **Reel 3D** (18h30) | 2 |
+| Qua | Carrossel SUPORTE do blog (12h) + **Reel 3D** (18h30) | 2–3 |
+| Qui | **Reel 3D LABORATÓRIO** (gancho/história nova) (18h30) | 2 |
+| Sex | Carrossel CONVERTER (12h) + **Reel 3D** (18h30) | 2–3 |
+| Sáb | **Reel 3D** (18h30) | 2 |
+| Dom | **Reel 3D** (18h30) | 1–2 |
+Regra desde 25/12/2026 (Osteni): 1 reel 3D por dia (padrão Seu Joel, brand/reel-3d.md) + 3 carrosséis por semana. Nos dias de carrossel são 2 feeds (12h e 18h30), exceção aprovada à regra v2 de 1 feed por dia. Post único de terça sai da programação.
 
 ## Pilares
 - ATRAIR (40%): dores de quem vende pelo WhatsApp. Lead esquecido, demora na primeira resposta, vendedor que sai e leva o histórico, follow-up que ninguém faz, atendimento fora do horário, mensagens espalhadas em vários celulares.
