@@ -34,7 +34,7 @@ Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia
    b) Confira com get_device_info se D:\Source\reels-3d está conectada; se não, peça com device_request_folder_access. Envie com device_commit_files para D:\Source\reels-3d\fila\<slug>.zip.
    c) O Agendador do Windows (tarefa "Reels 3D Wavoo", vigia.ps1) olha a fila a cada 5 min, renderiza 1080x1920 na placa e grava saida\<slug>.mp4. Leva perto de 1 h e continua de onde parou. Um zip novo com o mesmo nome refaz só os quadros que faltam; para refazer tudo depois de mudar cenas, use outro nome (<slug>-v2).
    d) Acompanhe lendo saida\<slug>.txt (PRONTO ou ERRO) e saida\vigia.txt (hora em que o vigia passou; ele fica parado nessa hora durante um render).
-   e) Pronto: traga saida\<slug>.mp4 com device_stage_files, salve como reel.mp4 no pacote (acima de 95 MB, recomprima com ffmpeg -crf 20) e gere capa.jpg de um quadro forte dos primeiros 5 s. status.json "render3d":"pronto".
+   e) Pronto: traga saida\<slug>-envio.mp4 (cópia leve) com device_stage_files, salve como reel.mp4 no pacote (acima de 95 MB, recomprima com ffmpeg -crf 20) e gere capa.jpg de um quadro forte dos primeiros 5 s. status.json "render3d":"pronto".
    Scripts do PC: cópia em motor3d/pc. Não apague nada no PC.
 7. CONFIRA o vídeo: duração, som e uma grade de quadros (`ffmpeg -i reel.mp4 -vf "fps=1,scale=216:-1,tile=8x6" -frames:v 1 g.jpg`).
 8. POSTIZ: uploadFromUrlTool com a URL raw do reel.mp4 e da capa.jpg; agende em "publicar", post_type "post", legenda de legenda.txt, audio = instrumental alegre sem letra (audio_volume 10, video_volume 100). draft ou schedule conforme config.json → modo. status.json "agendado" (ou "rascunho no Postiz") + postiz_id; historico.json; commit e push.

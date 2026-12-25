@@ -10,8 +10,8 @@ foreach($z in Get-ChildItem "$R\fila\*.zip" | Sort-Object Name){
     $h=(Get-FileHash $z.FullName).Hash
     $t=@(if(Test-Path $v){ Get-Content $v }); $tent=if($t.Count -ge 2 -and $t[0] -eq $h){ [int]$t[1] }else{ 0 }
     if($tent -ge 4){ continue }                       # ja terminou (9) ou falhou 4 vezes
-    Set-Content $v @($h,($tent+1)); Expand-Archive $z.FullName $d -Force
+    Set-Content $v @($h,$tent); Expand-Archive $z.FullName $d -Force
     & $py "$R\renderiza_historia.py" $d $n
-    if($LASTEXITCODE -eq 0){ Set-Content $v @($h,9) }
+    if($LASTEXITCODE -eq 0){ Set-Content $v @($h,9) }else{ Set-Content $v @($h,($tent+1)) }
   }catch{ Add-Content "$R\saida\$n.txt" ("ERRO no vigia: " + $_) }
 }
