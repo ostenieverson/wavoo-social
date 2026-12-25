@@ -1240,7 +1240,7 @@
   {
    "data": "2026-12-25",
    "formato": "reel",
-   "formato_reel": "MINI-FILME (plano B)",
+   "formato_reel": "HISTÓRIA 3D",
    "segmento": "boutique",
    "tipo_gancho": "contraste (feriado parado x caixa cheia)",
    "pilar": "SUPORTE",
@@ -1250,8 +1250,8 @@
    "cta": "seguir",
    "pasta": "media/2026-12-25/reel-3d-boutique-dia-26",
    "horario": "18:30",
-   "status": "plano B (mini-filme) — rascunho no Postiz",
-   "postiz_id": "cmy3af4ya008t1m7eed183vhu"
+   "status": "rascunho no Postiz",
+   "postiz_id": "cmy3gam39008u1m7ewqv4eqt0"
   }
  ]
 }

@@ -1,10 +1,12 @@
 {
- "status": "renderizando no PC",
+ "status": "rascunho no Postiz",
  "publicar": "2026-12-25T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "boutique",
  "slug": "boutique-dia-26",
- "obs": "3D da Rose na fila do PC desde 25/12 15:42. O rascunho cmy3af4ya008t1m7eed183vhu é o plano B antigo: não aprovar.",
- "postiz_id": "cmy3af4ya008t1m7eed183vhu",
- "slug_pc": "rose-boutique"
+ "obs": "Reel 3D renderizado no PC em 63 min, 40,6 s, voz Kokoro pm_alex (Charon sem cota em 25/12). O rascunho do plano B não deve ser aprovado.",
+ "postiz_id": "cmy3gam39008u1m7ewqv4eqt0",
+ "slug_pc": "rose-boutique",
+ "render3d": "pronto",
+ "postiz_id_plano_b": "cmy3af4ya008t1m7eed183vhu"
 }
