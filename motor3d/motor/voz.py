@@ -8,7 +8,7 @@ w=os.path.join(tempfile.mkdtemp(),'v.wav'); subprocess.run(['ffmpeg','-y','-logl
 def ouve(f):
     try:
         from faster_whisper import WhisperModel
-        s,_=WhisperModel(os.environ.get('WHISPER','small'),compute_type='int8').transcribe(f,language='pt',word_timestamps=True,initial_prompt=' '.join(L)[:600]); return [[a.start,a.end,a.word.strip()] for z in s for a in (z.words or [])]
+        s,_=WhisperModel(os.environ.get('WHISPER','small'),compute_type='int8').transcribe(__import__('scipy.signal',fromlist=['x']).resample_poly(sf.read(f)[0],16000//1000,SR//1000).astype(np.float32),language='pt',word_timestamps=True,initial_prompt=' '.join(L)[:600]); return [[a.start,a.end,a.word.strip()] for z in s for a in (z.words or [])]
     except ImportError: pass
     d=os.path.dirname(f); subprocess.run(['mlx_whisper',f,'--model','mlx-community/whisper-large-v3-turbo','--language','pt','--word-timestamps','True','--output-format','json','--output-dir',d,'--output-name','o','--verbose','False'],check=True,capture_output=True)
     return [[a['start'],a['end'],a['word'].strip()] for z in json.load(open(d+'/o.json'))['segments'] for a in z['words']]

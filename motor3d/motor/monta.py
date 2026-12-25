@@ -2,7 +2,7 @@
 import argparse,os,sys,subprocess,math,numpy as np,cv2
 from concurrent.futures import ProcessPoolExecutor
 D=os.path.dirname(os.path.abspath(__file__)); p=argparse.ArgumentParser(); p.add_argument('hist'); p.add_argument('K'); p.add_argument('saida'); p.add_argument('--esc',type=float,default=1.); p.add_argument('--sem-som',action='store_true'); p.add_argument('--crf',type=int,default=16); p.add_argument('--mapa',action='store_true'); p.add_argument('--limpo',action='store_true'); p.add_argument('--grao',type=float,default=1.5); A=p.parse_args()
-H=os.path.abspath(A.hist); sys.path[:0]=[D,H]; import legendas,plano
+H=os.path.abspath(A.hist); sys.path[:0]=[D,H]; sys.path.append(D+'/../comum'); import legendas,plano
 W_,H_=int(round(1080*A.esc)),int(round(1920*A.esc)); N=plano.NQ; LEG=[(int(a),int(b),t,int(y[0]) if y else 1376) for a,b,t,*y in (l.rstrip('\n').split('\t') for l in open(H+'/som/legendas.tsv',encoding='utf-8') if l.strip())]; _L={}
 def le(c,q): a=cv2.imread(f'{A.K}/{c}/{"d" if A.mapa else "q"}{q:04d}.jpg'); assert a is not None,(c,q); return (a if a.shape[1]==W_ else cv2.resize(a,(W_,H_))).astype(np.float32)
 PAS=D+'/passa'; EM=getattr(plano,'EMENDAS',[])

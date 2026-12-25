@@ -1,6 +1,6 @@
 # compoe.py HISTORIA CLIPES|todos QUADROS|tudo ESC PLACAS SAIDA [N] : placa 3D + textura + ar + personagens + efeitos
 import sys,os,json,time,math,numpy as np,cv2
-D=os.path.dirname(os.path.abspath(__file__)); H=os.path.abspath(sys.argv[1]); sys.path[:0]=[D,H]
+D=os.path.dirname(os.path.abspath(__file__)); H=os.path.abspath(sys.argv[1]); sys.path[:0]=[D,H]; sys.path.append(D+'/../comum')
 from fx import *; import camera as CM, ator, plano, cena2d, lente
 def textura(a,esc,f=1.):
     y=a@np.array([.3,.59,.11],np.float32); d=.42*(y-cv2.GaussianBlur(y,(0,0),2.2*esc+.3))+.20*(y-cv2.GaussianBlur(y,(0,0),16*esc)); ce=np.clip((a[...,2]-a[...,0]+.02)*5,0,1)*np.clip((y-.35)*4,0,1); return np.clip(a+f*np.tanh(d*4)[...,None]/4*(1-.85*cv2.GaussianBlur(ce,(0,0),6*esc+.3))[...,None],0,1)

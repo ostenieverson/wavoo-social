@@ -1,0 +1,131 @@
+name: Render reel 3D
+
+# renderiza a história 3D em ~20 máquinas em paralelo (sem placa de vídeo e sem o PC).
+# Pedido: commit de media/<data>/reel-3d-<slug>/historia/render.json
+on:
+  push:
+    paths:
+      - "media/**/historia/render.json"
+  workflow_dispatch:
+    inputs:
+      historia:
+        description: "pasta, ex.: media/2026-12-25/reel-3d-x/historia"
+        required: true
+
+permissions:
+  contents: write
+
+env:
+  PYTHONUTF8: "1"
+  CPU: "1"
+
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      historia: ${{ steps.p.outputs.historia }}
+      matriz: ${{ steps.p.outputs.matriz }}
+      esc: ${{ steps.p.outputs.esc }}
+      amostras: ${{ steps.p.outputs.amostras }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q numpy
+      - id: p
+        env:
+          ENTRADA: ${{ inputs.historia }}
+        run: |
+          H="$ENTRADA"
+          if [ -z "$H" ]; then R=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'media/**/historia/render.json' | tail -1); H=$(dirname "$R"); fi
+          test -f "$H/plano.py" && test -f "$H/som/tempo.json"
+          echo "historia=$H" >> "$GITHUB_OUTPUT"
+          echo "matriz=$(python3 scripts/plano3d.py "$H" 19)" >> "$GITHUB_OUTPUT"
+          python3 - "$H" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, os, sys
+          f = sys.argv[1] + "/render.json"; r = json.load(open(f)) if os.path.exists(f) else {}
+          print("esc=%d" % int(r.get("esc", 70))); print("amostras=%d" % int(r.get("amostras", 8)))
+          PY
+
+  cena:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plano.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            motor3d
+            ${{ needs.plano.outputs.historia }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Ferramentas
+        run: |
+          for i in 1 2 3; do sudo apt-get -qq update && sudo apt-get -qq install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libgomp1 fontconfig >/dev/null && break; sleep 10; done
+          for i in 1 2 3; do pip install -q bpy==5.3.1 skia-python==144.1 opencv-python-headless scipy pillow soundfile && break; sleep 10; done
+      - name: Cenário e personagens
+        env:
+          H: ${{ needs.plano.outputs.historia }}
+          C: ${{ matrix.cena }}
+          Q: ${{ matrix.quadros }}
+          ESC: ${{ needs.plano.outputs.esc }}
+          AM: ${{ needs.plano.outputs.amostras }}
+        run: |
+          HA="$PWD/$H"; cd motor3d/motor
+          for i in 1 2 3; do
+            python3 bl.py -b --factory-startup -P cena3.py -- "$HA" "$C" "/tmp/placas/$C" "$ESC" "$AM" "$Q" 2>&1 | tee /tmp/log.txt | grep -E "RENDER|Error|Traceback" || true
+            grep -q Traceback /tmp/log.txt && { tail -30 /tmp/log.txt; exit 1; }
+            python3 compoe.py "$HA" "$C" "$Q" 1 /tmp/placas /tmp/k 4 && exit 0
+          done
+          tail -30 /tmp/log.txt; exit 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: k-${{ matrix.cena }}-${{ matrix.quadros }}
+          path: /tmp/k
+          retention-days: 3
+          compression-level: 0
+
+  montar:
+    needs: [plano, cena]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fontconfig libegl1 libgl1 >/dev/null
+          pip install -q numpy scipy soundfile pillow opencv-python-headless skia-python==144.1
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/k
+          pattern: k-*
+          merge-multiple: true
+      - name: Som, legenda e montagem
+        env:
+          H: ${{ needs.plano.outputs.historia }}
+        run: |
+          python3 motor3d/motor/som/som.py "$H"
+          python3 motor3d/motor/monta.py "$H" /tmp/k /tmp/reel.mp4 --crf 19
+          P=$(dirname "$H"); mv /tmp/reel.mp4 "$P/reel.mp4"
+          CQ=$(python3 -c "import json,os;f='$H/render.json';print(json.load(open(f)).get('capa',45) if os.path.exists(f) else 45)")
+          ffmpeg -y -v error -i "$P/reel.mp4" -vf "select=eq(n\,$CQ)" -frames:v 1 -q:v 2 "$P/capa.jpg"
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 "$P/reel.mp4"
+          python3 - "$P" <<'PY'
+          import json, sys, os
+          f = sys.argv[1] + "/status.json"; s = json.load(open(f)) if os.path.exists(f) else {}
+          s["render3d"] = "pronto"; s["render3d_run"] = os.environ.get("GITHUB_RUN_ID")
+          json.dump(s, open(f, "w"), ensure_ascii=False, indent=1)
+          PY
+          rm -f "$H/som/mix.wav"
+          git config user.name "wavoo-social-bot"; git config user.email "actions@users.noreply.github.com"
+          git add "$P" && git commit -qm "3d: reel renderizado na nuvem"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

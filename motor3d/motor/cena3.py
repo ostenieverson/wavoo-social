@@ -1,5 +1,5 @@
 # blender -b -P cena3.py -- HISTORIA CLIPE SAIDA ESC AMOSTRAS QUADROS : cenario com objetos vivos (personagem e 2D, entra na composicao). Placa de cor (q) e de distancia (z, 16 bits)
-import sys,os,time; D=os.path.dirname(os.path.abspath(__file__)); a=sys.argv[sys.argv.index('--')+1:]; H=os.path.abspath(a[0]); sys.path[:0]=[D,H]
+import sys,os,time; D=os.path.dirname(os.path.abspath(__file__)); a=sys.argv[sys.argv.index('--')+1:]; H=os.path.abspath(a[0]); sys.path[:0]=[D,H]; sys.path.append(D+'/../comum')
 from kit import *; import camera as CM, plano, mundo as MU, malha3 as B3, pecas3 as PC
 CL,SAI,ESC,AM=a[1],a[2],int(a[3]),int(a[4]); qs=[]
 for p in a[5].split(','):

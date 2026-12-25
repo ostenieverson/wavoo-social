@@ -2,7 +2,7 @@
 from ajuda import *; from ator25 import Ator2, parede, turma; import bonecos, elenco, plano, os
 from bonecos import EL, D, terno, simples, vestido, HAT, YH
 import plano, bonecos; FF=bonecos.F
-H_=os.path.dirname(os.path.abspath(__file__))
+H_=os.path.dirname(os.path.abspath(__file__))+'/../../comum'
 # ------------------------------------------------------------ elenco
 AZ=('#5C9CFF','#2563EB','#1B4CC0','#102E80')
 def avental_azul(c,w,h,t,k):
