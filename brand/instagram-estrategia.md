@@ -61,7 +61,7 @@ Post "só texto em fundo azul" não para o dedo. Em TODO carrossel/post:
 - Story com som: story em vídeo com áudio próprio (voz Charon e/ou trilha) embutido no arquivo.
 
 ## Reel padrão desde 25/12/2026: HISTÓRIA ANIMADA 3D
-Todos os reels seguem o padrão do reel de teste do Seu Joel (24/12/2026), feito com a skill historias-em-codigo e renderizado no PC: regras, pacote e fluxo em brand/reel-3d.md. O rodízio agora é de HISTÓRIA, SEGMENTO, PERSONAGEM e GANCHO (nunca o mesmo segmento ou dor em reels seguidos), não de formato. Os formatos abaixo ficam para carrossel/post e para o plano B do reel (mini-filme na nuvem). O laboratório de quinta vira teste de gancho/história dentro do padrão 3D.
+Todos os reels seguem o padrão do reel de teste do Seu Joel (24/12/2026), feito com a skill historias-em-codigo e renderizado na nuvem (GitHub Actions): regras, pacote e fluxo em brand/reel-3d.md. O rodízio agora é de HISTÓRIA, SEGMENTO, PERSONAGEM e GANCHO (nunca o mesmo segmento ou dor em reels seguidos), não de formato. Os formatos abaixo ficam para carrossel/post e para o plano B do reel (mini-filme na nuvem). O laboratório de quinta vira teste de gancho/história dentro do padrão 3D.
 
 ## Formatos (rodízio para carrossel/post; reel só como plano B)
 Diagnóstico: de 15/11 a 03/12 todos os reels saíram no mesmo molde ("Você não perde X por Y / Perde porque…" + telas do WavooAI), só trocando o público. Resultado: alcance perto de zero. Regra agora:

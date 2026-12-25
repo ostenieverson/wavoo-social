@@ -1,8 +1,7 @@
 {
- "status": "erro",
+ "status": "preparando",
  "publicar": "2026-12-26T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "salão de beleza",
- "slug": "salao-direct",
- "motivo": "25/12 14h e 25/12 14h56 (BRT): render no PC não rodou — o computador (mcr007) respondeu, mas a execução não tinha o shell do computador (device_bash) e a pasta D:\\Source\\reels-3d não estava conectada. A próxima execução tenta de novo; se ainda faltar em 26/12, plano B na nuvem."
+ "slug": "salao-direct"
 }

@@ -1,25 +1,36 @@
-# Reel padrão @wavoo.ai: HISTÓRIA ANIMADA 3D (desde 25/12/2026)
+# Reel padrão @wavoo.ai: HISTÓRIA ANIMADA 3D (nuvem, sem PC)
 
-Referência aprovada pelo Osteni: reel do Seu Joel, 24/12/2026 (instagram.com/p/DhVa8TjKy16, arquivo media/2026-12-24/reel-joel-3d/reel.mp4).
-Ferramenta: skill historias-em-codigo (github.com/paullabs/historias-em-codigo): personagem 2D em mundo 3D, cenário no Blender por código, narração, legenda palavra a palavra, trilha e efeitos. Render só no PC do Osteni (placa RTX 4050; cerca de 40–60 min por reel de 35–40 s). Projeto de exemplo no PC: D:\Source\reels-3d (pasta joel/ = a história do Seu Joel; skill/motor = motor da skill; rodar.ps1 e renderiza.py = render).
+Referência aprovada: reel do Seu Joel, 24/12/2026 (media/2026-12-24/reel-joel-3d/reel.mp4).
+Motor: skill historias-em-codigo (LABS, github.com/paullabs, uso livre com crédito; ver motor3d/LICENSE), copiado em `motor3d/motor`. Desde 25/12/2026 o render roda no GitHub Actions, em ~20 máquinas em paralelo. O PC do Osteni NÃO é usado.
 
 ## A linguagem do padrão (copiar sempre)
-- 30–40 s, vertical 1080x1920, 6–8 cenas com câmera em movimento e emendas suaves entre cenários.
-- Um protagonista dono de pequeno negócio com nome (Seu Joel, Dona Lu…), visual de boneco 2D com expressões, num cenário 3D caprichado do segmento (floricultura, padaria, oficina, salão, pet shop, loja de roupas, clínica…). Trocar o segmento a cada reel. Personagens ilustrativos (dizer na legenda).
-- O tempo como fio: relógio no topo (09:04 → 11:30 → 15:20 → 19:10 → 23:00).
-- Elementos de WhatsApp na tela: balões de conversa com hora e ✓✓, lista "Conversas" num celular com o contato descendo, "+1", "Visualizada".
-- Narração em 2ª pessoa, frases curtas (roteiro.tsv, uma por linha); legenda grande palavra a palavra no centro; trilha alegre que vira tensa e volta; efeitos (ping, telefone, baque).
-- Virada no fim com o WavooAI (só recurso real: caixa única, conversa com responsável/dono, histórico, follow-up), cena final externa da loja com frase-tese em caixa alta e "Segue o @wavoo.ai" com a logo oficial.
-- Gancho nos 3 primeiros segundos contraditório ou curioso ("Ninguém te conta: dá pra perder uma venda dizendo 'consigo'").
-- Narração: sempre "WavooAI" (nunca "ponto a i"); na tela e na legenda, "@wavoo.ai".
+- 30–43 s, vertical 1080x1920, 7–8 cenas com câmera em movimento e emendas entre cenários.
+- Protagonista dono de pequeno negócio, com nome, num cenário 3D caprichado do segmento. Segmento, personagem, cor da parede, dor e gancho mudam a cada reel. Personagens ilustrativos (dizer na legenda).
+- Relógio no topo que avança; balões de WhatsApp com hora e ✓✓; celular com lista de conversas; selos e placas que saltam.
+- Narração Charon, frases curtas; legenda palavra a palavra (y=1376: deixe essa faixa livre de texto); trilha e efeitos.
+- Virada com o WavooAI (só recurso real: caixa única, responsável, histórico, follow-up) com `painel(...)`; cena final na fachada, de dia, com `fecho(...)`: frase-tese + logo + "Segue o @wavoo.ai".
+- Gancho visual e falado nos 3 primeiros segundos. Fala: "WavooAI"; tela: "@wavoo.ai".
+- Nada de texto sobre texto: topo (y 100–900) é da conversa/selo/painel, meio é do rosto, y 1376 é da legenda.
 
-## Fluxo (nuvem prepara, PC renderiza)
-1. TODO DIA o agente diário na nuvem cria o PACOTE do reel de AMANHÃ (1 reel por dia, desde 25/12/2026) em media/AAAA-MM-DD/reel-3d-<slug>/ (AAAA-MM-DD = dia da publicação):
-   - briefing.md: protagonista (nome, negócio, visual), outros personagens, cenários, e por cena: horário no relógio, ação, câmera, balões (quem, texto, hora), elementos de celular, efeitos; cartela final; CTA único; hipótese.
-   - roteiro.tsv: a narração, uma frase curta por linha (25–30 linhas, 90–110 palavras ≈ 35–40 s).
-   - narracao.json com UMA fala (o roteiro inteiro, arquivo voz/narracao.mp3), voz Charon, tom de narrador de curta, energia, ritmo firme; commit e push só dele → GitHub Actions gera a voz.
-   - legenda.txt (1ª linha = gancho, CTA único, "Personagens ilustrativos.", 3–5 hashtags).
-   - status.json {"status":"aguardando render","publicar":"AAAA-MM-DDT18:30:00-03:00","cta":"…"}.
-   - Registro em historico.json com status "aguardando render 3D".
-2. Tarefa agendada no PC ("Render reel 3D @wavoo.ai (PC)", todo dia às 8h13 e 20h13; pega o pacote pendente mais próximo): pega o pacote, monta a história com a skill historias-em-codigo numa pasta nova D:\Source\reels-3d\<slug>\ (mesma estrutura do exemplo joel/), mostra-se provas a si mesma, renderiza na placa, copia reel.mp4 e capa.jpg para a pasta do pacote, faz commit/push, agenda no Postiz (som em alta baixo por baixo, audio_volume 10–15, video_volume 100) e atualiza status.json e historico.json.
-3. Se o PC não responder ou o render falhar, a própria tarefa do PC (ou o agente diário, se encontrar status "erro") usa o PLANO B na nuvem: mini-filme com render_filme.py usando o mesmo roteiro e voz (fotos IA), e avisa no relatório.
+## Pasta do pacote: media/AAAA-MM-DD/reel-3d-<slug>/ (data da publicação)
+briefing.md · roteiro.tsv · narracao.json · legenda.txt · status.json · **historia/** (abaixo) · no fim: reel.mp4 e capa.jpg
+
+historia/: roteiro.tsv (igual ao do pacote) · voz.mp3 (opcional; se faltar, usa ../voz/narracao.mp3) · plano.py · mundo.py · cena2d.py · som/cena.py · render.json
+Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia-26/historia` (Rose, boutique: o melhor ponto de partida, usa as bibliotecas) e `motor3d/exemplos/joel`.
+
+## Bibliotecas prontas (use antes de inventar)
+- `motor3d/comum/wavoo3d.py`: sala3 (loja por dentro), balcao, placa, pendente, lampadas, guirlanda, pinheiro, presente, balde, vaso, Buque/flores, caixa, cil, torno, tubo, malha, MAD (madeira), mtex (texturas), luz. Na história da Rose: roupa, manequim, bolsa, perfume, sacola, estante, fachada(noite, aberto).
+- `motor3d/comum/wavoo2d.py`: pessoa(...) e avental(cor) para personagens novos, balao/conversa, hora, lista (celular com conversas), fone, painel (cartão WavooAI), fecho (cena final), petalas, titulo, confete, exclama.
+
+## Passo a passo
+0. Ferramentas: `pip install --break-system-packages bpy==5.3.1 skia-python==144.1 opencv-python-headless scipy pillow soundfile` (Python 3.13) e ffmpeg.
+1. Pacote: briefing, roteiro.tsv (15–18 linhas, 85–95 palavras), narracao.json com UMA fala (roteiro inteiro, voz/narracao.mp3, gemini, Charon), legenda, status.json {"status":"preparando","publicar":"AAAA-MM-DDT18:30:00-03:00"}. Push de narracao.json → Action "Gerar narração IA". Se a cota do Gemini acabar (429), espere e refaça o push mais tarde; Kokoro só no último caso.
+2. Aperte a voz se passar de 41 s: `ffmpeg -i voz/narracao.mp3 -af "silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-40dB:stop_silence=0.34,atempo=1.08" historia/voz.mp3`.
+3. Push de historia/roteiro.tsv (e voz.mp3) → Action "Preparar voz do reel 3D" grava som/tempo.txt (quadro exato de cada palavra, 30 qps), tempo.json, legendas.tsv e voz.wav. ~2 min.
+4. Escreva plano.py (cenas com ~18 quadros de sobreposição e EMENDAS no meio dela; NQ do tempo.txt), mundo.py (uma função por cena), cena2d.py (uma função por cena) e som/cena.py, com todos os tempos tirados do tempo.txt: balão enviado na hora em que a frase é dita.
+5. PROVAS: `scripts/prova3d.sh media/…/historia "A:70 B:290 C:380" /tmp/p.jpg` (pelo menos 2 quadros por cena) e abra com Read. Compare com a referência. Corrija: texto cortado ou sobreposto, personagem tapado, objeto fora do quadro, parede da cor da roupa, cena vazia. Teste o som: `python3 motor3d/motor/som/som.py media/…/historia` (depois apague som/mix.wav).
+6. RENDER: grave historia/render.json {"esc":70,"amostras":8,"capa":<quadro forte dos primeiros 5 s>}, commit e push → Action "Render reel 3D". Acompanhe com `gh run list` / `gh run view`. Ela devolve reel.mp4 e capa.jpg no pacote e status.json com "render3d":"pronto". Uma máquina falhou: `gh run rerun <id> --failed` (refaz só ela). Erro de código: corrija e dê novo push em render.json.
+7. CONFIRA o vídeo: duração, som e uma grade de quadros (`ffmpeg -i reel.mp4 -vf "fps=1,scale=216:-1,tile=8x6" -frames:v 1 g.jpg`).
+8. POSTIZ: uploadFromUrlTool com a URL raw do reel.mp4 e da capa.jpg; agende em "publicar", post_type "post", legenda de legenda.txt, audio = instrumental alegre sem letra (audio_volume 10, video_volume 100). draft ou schedule conforme config.json → modo. status.json "agendado" (ou "rascunho no Postiz") + postiz_id; historico.json; commit e push.
+
+PLANO B (só se o 3D não ficar pronto até 17:30 do dia da publicação): mini-filme com scripts/render_filme.py, mesmo roteiro e voz. Se o 3D ficar pronto antes da hora, troque.
