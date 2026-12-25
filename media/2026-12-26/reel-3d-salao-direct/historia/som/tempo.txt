@@ -1,0 +1,19 @@
+duracao 39.4 s -> no plano.py use NQ=1205
+  q0-72 Ela perdeu a cliente mais fiel do ano
+  q72-100 por causa de um Direct.
+  q124-184 Trinta de dezembro, oito e quarenta.
+  q198-250 A Dona Lu abre o salão de olho no WhatsApp.
+  q270-335 A Bia, cliente de anos, manda no Instagram:
+  q354-388 "Tem horário dia trinta e um?"
+  q406-490 Meio-dia. Secador ligado, agenda lotada,
+  q498-531 celular só no WhatsApp.
+  q554-613 Quatro e meia. A Bia pergunta de novo.
+  q630-652 Ninguém viu.
+  q676-743 Nove da noite. A Dona Lu abre o Instagram:
+  q757-799 "Já marquei em outro salão."
+  q812-892 Não faltou horário. Faltou ver a mensagem.
+  q909-1018 No WavooAI, WhatsApp e Instagram caem na mesma caixa.
+  q1029-1084 Cliente não escolhe o canal que você olha.
+  q1095-1129 Escolhe quem responde.
+  q1142-1171 Segue o @wavoo.ai
+  Ela@0 perdeu@12 a@24 cliente@26 mais@38 fiel@46 do@57 ano@64 por@72 causa@79 de@87 um@91 Direct.@93 Trinta@124 de@134 dezembro,@138 oito@163 e@168 quarenta.@172 A@198 Dona@200 Lu@207 abre@211 o@217 salão@220 de@228 olho@232 no@238 WhatsApp.@242 A@270 Bia,@275 cliente@287 de@297 anos,@300 manda@319 no@325 Instagram:@328 "Tem@354 horário@357 dia@367 trinta@374 e@380 um?"@385 Meio-dia.@406 Secador@439 ligado,@453 agenda@471 lotada,@475 celular@498 só@508 no@518 WhatsApp.@521 Quatro@554 e@562 meia.@566 A@582 Bia@588 pergunta@592 de@602 novo.@607 Ninguém@630 viu.@641 Nove@676 da@682 noite.@689 A@710 Dona@714 Lu@720 abre@725 o@732 Instagram:@734 "Já@757 marquei@764 em@777 outro@780 salão."@786 Não@812 faltou@823 horário.@836 Faltou@859 ver@868 a@876 mensagem.@880 No@909 WavooAI,@918 WhatsApp@946 e@959 Instagram@965 caem@976 na@994 mesma@997 caixa.@1005 Cliente@1029 não@1041 escolhe@1046 o@1059 canal@1060 que@1065 você@1071 olha.@1077 Escolhe@1095 quem@1108 responde.@1111 Segue@1142 o@1152 @wavoo.ai@1156
