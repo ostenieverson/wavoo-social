@@ -1,0 +1,40 @@
+name: Preparar voz do reel 3D
+
+# acha o segundo de cada palavra da narração (legenda e boca do personagem)
+on:
+  push:
+    paths:
+      - "media/**/historia/roteiro.tsv"
+      - "media/**/historia/voz.mp3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preparar-voz-3d
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q faster-whisper numpy scipy soundfile pillow
+      - name: Alinhar vozes pendentes
+        run: python3 scripts/prepara_voz3d.py
+      - name: Commit
+        run: |
+          git config user.name "wavoo-social-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add media
+          git diff --cached --quiet && exit 0
+          git commit -m "3d: voz alinhada"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
