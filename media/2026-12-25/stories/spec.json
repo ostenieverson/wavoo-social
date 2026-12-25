@@ -1,0 +1,16 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-25/stories",
+ "slides": [
+  {"layout": "frase", "tema": "azul", "kicker": "Saiu no feed",
+   "titulo": "Amanhã, ==antes de abrir a porta==, 3 mensagens.",
+   "texto": "Uma pra quem ficou sem resposta, uma pra quem quer trocar, uma pra quem perguntou preço e sumiu.\n**Tá no post de hoje. Salva lá pra usar cedo.**"},
+  {"layout": "frase", "tema": "claro", "kicker": "Papo de Natal 🎄",
+   "titulo": "Qual foi a ==troca mais estranha== que você já fez? 😂",
+   "texto": "A minha aposta: alguém trocando presente que nem era da sua loja.\n**Me conta aqui embaixo.**"},
+  {"layout": "frase", "tema": "escuro", "kicker": "Opinião de 25/12",
+   "titulo": "Troca não é prejuízo. ==É cliente novo== entrando pela porta.",
+   "texto": "Quem trocou bem volta pra comprar.\n**Amanhã, 18h30, sai o mini-filme do dia das trocas. Segue pra ver.**"}
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-25/carrossel-dia-26",
+ "slides": [
+  {"layout": "capa", "imagem": "img01.png", "selo": "Salva pro\ndia 26",
+   "titulo": "Dia 26, antes de abrir: ==3 mensagens==",
+   "texto": "Cada uma vai pra um tipo de cliente. **Copia, cola e só depois levanta a porta.**"},
+  {"layout": "frase", "imagem": "img02.png",
+   "notificacoes": [
+    {"app": "WhatsApp", "hora": "24/12", "nome": "Camila", "texto": "Ainda dá pra encomendar o kit da foto?"},
+    {"app": "WhatsApp", "hora": "25/12", "nome": "Lu", "texto": "Ganhei uma blusa de vocês, ficou pequena 😕"},
+    {"app": "WhatsApp", "hora": "agora", "nome": "WhatsApp", "texto": "+ 14 mensagens não lidas"}
+   ],
+   "titulo": "A loja fechou. ==O WhatsApp, não.==",
+   "texto": "Dia 26 tem três clientes te esperando. **Uma mensagem pra cada.**"},
+  {"layout": "chat", "kicker": "Mensagem 1",
+   "titulo": "Pra quem ficou ==sem resposta==",
+   "contato": "Camila · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Ainda dá pra encomendar o kit da foto?", "hora": "24/12"},
+    {"de": "empresa", "texto": "Oi, Camila! Desculpa a demora, a loja fechou no Natal 🎄 O kit ainda tem. Separo o seu pra retirar hoje ou mando por entrega?", "hora": "08:30"}
+   ],
+   "texto": "**Desculpa + solução + próximo passo.** Tudo na mesma mensagem."},
+  {"layout": "chat", "kicker": "Mensagem 2", "tema": "claro",
+   "titulo": "Pra quem ganhou presente e ==quer trocar==",
+   "contato": "Lu · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Ganhei uma blusa de vocês, ficou pequena 😕", "hora": "25/12"},
+    {"de": "empresa", "texto": "Oi, Lu! Troca é com a gente mesmo 😊 Me fala o tamanho que eu já separo antes de você chegar. Só trazer a peça com a etiqueta.", "hora": "08:35"}
+   ],
+   "texto": "Quem vem trocar muitas vezes nunca comprou com você. **Trate como cliente novo.**"},
+  {"layout": "chat", "kicker": "Mensagem 3", "imagem": "img03.png",
+   "titulo": "Pra quem ==perguntou preço e sumiu==",
+   "contato": "Rafael · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Quanto tá o perfume de 100 ml?", "hora": "23/12"},
+    {"de": "empresa", "texto": "R$ 189", "hora": "23/12"},
+    {"de": "empresa", "texto": "Oi, Rafael! O perfume de 100 ml ainda tem. Quer pra virada do ano? Separo o seu hoje.", "hora": "08:40"}
+   ],
+   "texto": "Ele não disse não. **Só faltou alguém chamar de volta.**"},
+  {"layout": "lista", "kicker": "Antes de enviar", "tema": "claro",
+   "titulo": "3 cuidados ==que fazem a diferença==",
+   "itens": ["Comece pelas conversas **mais antigas**", "Troque o **nome e o produto**: nada de texto igual pra todo mundo", "Termine com **uma pergunta**: separo? retira hoje?"]},
+  {"layout": "cta", "imagem": "img04.png",
+   "titulo": "Salva pra ==usar amanhã cedo==",
+   "texto": "Café na mão, **abre esse post e manda as 3** antes do primeiro cliente entrar.",
+   "acao": "🔖 Salva esse post"}
+ ]
+}
