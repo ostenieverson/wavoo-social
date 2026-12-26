@@ -1256,6 +1256,19 @@
    "horario": "18:30",
    "status": "rascunho no Postiz",
    "postiz_id": "cmy3gam39008u1m7ewqv4eqt0"
+  },
+  {
+   "data": "2026-12-27",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "confeitaria",
+   "tipo_gancho": "paradoxo (dois viram, nenhum respondeu)",
+   "pilar": "ATRAIR",
+   "tema": "Dona Cida e o sobrinho Léo dividem o WhatsApp da confeitaria; a Marta pede bolo pro dia 31, cada um acha que o outro respondeu e ela encomenda em outro lugar; virada: cada conversa com responsável no WavooAI",
+   "gancho": "Dois viram a mensagem. Nenhum respondeu.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-27/reel-3d-confeitaria-dono"
   }
  ]
 }

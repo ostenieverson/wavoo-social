@@ -1,8 +1,10 @@
 {
- "status": "preparando",
+ "status": "renderizando no PC",
  "publicar": "2026-12-27T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "confeitaria",
  "slug": "confeitaria-dono",
- "slug_pc": "cida-confeitaria"
+ "slug_pc": "cida-confeitaria",
+ "render3d": "na fila do PC desde 26/12 08:31",
+ "obs": "Voz Charon 40,1 s. Câmeras e poses do reel do salão (26/12) nos tempos novos."
 }
