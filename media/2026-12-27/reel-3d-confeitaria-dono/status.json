@@ -1,10 +1,11 @@
 {
- "status": "renderizando no PC",
+ "status": "rascunho no Postiz",
  "publicar": "2026-12-27T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "confeitaria",
  "slug": "confeitaria-dono",
  "slug_pc": "cida-confeitaria",
- "render3d": "na fila do PC desde 26/12 08:31",
- "obs": "Voz Charon 40,1 s. Câmeras e poses do reel do salão (26/12) nos tempos novos."
+ "render3d": "pronto",
+ "obs": "Reel 3D renderizado no PC em 77 min, 40,9 s, voz Charon. Selos do gancho (quadros 62-103) corrigidos na nuvem por sobreposição: no render o selo vermelho tapava o 2 de VISTO POR 2.",
+ "postiz_id": "cmy4far0f00921m7essk1yxf9"
 }
