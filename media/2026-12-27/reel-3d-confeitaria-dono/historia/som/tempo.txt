@@ -1,0 +1,20 @@
+duracao 40.1 s -> no plano.py use NQ=1227
+  q0-45 Dois viram a mensagem.
+  q60-87 Nenhum respondeu.
+  q108-177 Vinte e nove de dezembro, sete e meia.
+  q189-252 A Dona Cida abre a confeitaria com o Léo.
+  q270-325 A Marta manda no WhatsApp da loja:
+  q342-395 "Vocês fazem bolo pro dia trinta e um?"
+  q412-495 Meio-dia. Forno cheio, fila no balcão.
+  q507-561 A Cida pensa: "o Léo responde".
+  q570-624 O Léo pensa: "a tia responde".
+  q639-700 Cinco da tarde. A Marta insiste.
+  q711-742 Ninguém responde.
+  q755-814 Oito da noite. A Cida responde:
+  q824-865 "Já encomendei em outro lugar."
+  q865-970 Não faltou bolo. Faltou dono pra conversa.
+  q985-1069 No WavooAI, cada conversa tem um responsável.
+  q1080-1114 Conversa sem dono
+  q1114-1150 é cliente sem resposta.
+  q1167-1192 Segue o @wavoo.ai
+  Dois@0 viram@18 a@27 mensagem.@30 Nenhum@60 respondeu.@70 Vinte@108 e@118 nove@122 de@129 dezembro,@134 sete@156 e@167 meia.@170 A@189 Dona@193 Cida@199 abre@210 a@218 confeitaria@220 com@240 o@245 Léo.@249 A@270 Marta@274 manda@286 no@296 WhatsApp@300 da@309 loja:@316 "Vocês@342 fazem@351 bolo@361 pro@370 dia@375 trinta@381 e@387 um?"@391 Meio-dia.@412 Forno@442 cheio,@454 fila@472 no@480 balcão.@483 A@507 Cida@512 pensa:@517 "o@538 Léo@541 responde".@545 O@570 Léo@574 pensa:@578 "a@597 tia@601 responde".@606 Cinco@639 da@647 tarde.@651 A@671 Marta@676 insiste.@686 Ninguém@711 responde.@720 Oito@755 da@763 noite.@768 A@787 Cida@792 responde:@798 "Já@824 encomendei@830 em@847 outro@850 lugar."@856 Não@865 faltou@892 bolo.@906 Faltou@927 dono@937 pra@949 conversa.@953 No@985 WavooAI,@991 cada@1021 conversa@1026 tem@1044 um@1048 responsável.@1051 Conversa@1080 sem@1098 dono@1102 é@1114 cliente@1122 sem@1137 resposta.@1140 Segue@1167 o@1176 @wavoo.ai@1179
