@@ -1235,8 +1235,11 @@
    "cta": "seguir",
    "pasta": "media/2026-12-26/reel-3d-salao-direct",
    "horario": "18:30",
-   "status": "renderizando no PC",
-   "slug_pc": "lu-salao"
+   "status": "rascunho no Postiz",
+   "slug_pc": "lu-salao",
+   "postiz_id": "cmy3pf7cg008x1m7e9ok2nlb2",
+   "duracao": "40,2 s",
+   "render": "PC, 76 min"
   },
   {
    "data": "2026-12-25",
