@@ -1,0 +1,16 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-26/stories",
+ "slides": [
+  {"layout": "frase", "tema": "azul", "kicker": "Faz isso agora",
+   "titulo": "Abre o Direct e olha a aba ==Solicitações==.",
+   "texto": "Quem não te segue e manda mensagem costuma cair ali, sem fazer barulho.\n**Pode ter cliente esperando desde antes do Natal.**"},
+  {"layout": "frase", "tema": "claro", "kicker": "Opinião impopular",
+   "titulo": "\"Me chama no WhatsApp\" é ==mandar o cliente embora==.",
+   "texto": "Ele já estava falando com você no Direct. Cada troca de aplicativo é uma chance de ele desistir.\n**Responde onde ele chamou.**"},
+  {"layout": "frase", "tema": "escuro", "kicker": "Saiu no feed",
+   "titulo": "A Dona Lu perdeu a cliente mais fiel ==por causa de um Direct==.",
+   "texto": "E o salão tinha horário. 💇‍♀️\n**O reel tá no perfil. Assiste antes de fechar a agenda de segunda.**"}
+ ]
+}
