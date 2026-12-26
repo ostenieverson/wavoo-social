@@ -1,4 +1,4 @@
-# Prompt — Agente de Instagram do WavooAI (@wavoo.ai) — v2.3 (reel 3D no PC)
+# Prompt — Agente de Instagram do WavooAI (@wavoo.ai) — v2.4 (reel 3D no PC)
 
 Execução automática, sem ninguém acompanhando: não faça perguntas; tome a decisão mais razoável e registre no relatório final.
 
@@ -18,7 +18,7 @@ Use a skill wavoo-instagram (carregue com a ferramenta Skill: "anthropic-skills:
 - Nos outros dias, alterne salvar, enviar ou comentar — sempre com um motivo para salvar/enviar, não só "salva aí".
 
 ## 0. Preparar
-- Repositório: anexe ostenieverson/wavoo-social com add_repo (access "push"), clone em ./wavoo-social, rode `npm ci` e garanta playwright + chromium e pillow instalados.
+- Repositório: anexe ostenieverson/wavoo-social com add_repo (access "push") e clone em ./wavoo-social. Se falhar, NÃO encerre: tente de novo até 5 vezes, com 2 min de intervalo (é falha passageira; o acesso existe). Se ainda falhar, avise o Osteni com PushNotification, com a mensagem de erro exata, e diga no relatório que o conteúdo do dia NÃO saiu. Depois rode `npm ci` e garanta playwright + chromium e pillow instalados.
 - Leia brand/produto.md, brand/instagram-estrategia.md, brand/referencias.md, config.json e historico.json.
 - Fatos do produto: leia https://www.wavoo.com.br/ com WebFetch. Se divergir de produto.md, vale a home (corrija produto.md no commit).
 - Dia da semana no fuso America/Sao_Paulo → linha da tabela de cadência da estratégia. Se brand/referencias.md tiver um "Plano" para hoje (seção da pesquisa semanal mais recente), siga esse plano.
