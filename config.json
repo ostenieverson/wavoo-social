@@ -1,6 +1,11 @@
 {
  "conta_instagram": "@wavoo.ai",
  "perfil_pessoal": "@ostenisilva",
+ "postiz_canal": {
+  "nome": "Wavoo",
+  "id": "cmwf7p0ds00011m7e4ur6hvyg",
+  "obs": "Único canal deste agente. O Postiz também tem o canal \"Osteni Silva\" (@ostenisilva), do perfil pessoal: nunca publique nele daqui."
+ },
  "fuso": "America/Sao_Paulo",
  "modo": "aprovacao",
  "modo_opcoes": "aprovacao = cria rascunho no Postiz (ou envia os arquivos no chat) | automatico = agenda direto no Postiz",

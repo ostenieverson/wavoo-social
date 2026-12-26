@@ -56,7 +56,7 @@ Use a skill wavoo-instagram (carregue com a ferramenta Skill: "anthropic-skills:
 
 ## 4. Publicar e gerenciar
 - `git add media historico.json brand && git commit -m "ig: AAAA-MM-DD" && git push`. URL pública = config.json → repo_media_raw + caminho.
-- Postiz (carregue com ToolSearch "postiz"): integrationList → Instagram; integrationSchema; integrationSchedulePostTool por peça, com os anexos na ordem, post_type "post" ou "story" e os horários do config.json (America/Sao_Paulo, em ISO).
+- Postiz (carregue com ToolSearch "postiz"): integrationList → canal "Wavoo" (id em config.json → postiz_canal; o Postiz também tem o canal "Osteni Silva", do perfil pessoal: nunca publique nele); integrationSchema; integrationSchedulePostTool por peça, com os anexos na ordem, post_type "post" ou "story" e os horários do config.json (America/Sao_Paulo, em ISO).
 - type "draft" se config.json → modo = "aprovacao"; "schedule" se "automatico". Nunca "now".
 - Sem Postiz: envie as artes com SendUserFile (carrossel na ordem; reel em MP4) e as legendas com SendUserMessage, prontas para postar.
 - Registre em historico.json: data, formato, pilar, tema, gancho, palavra-chave, pasta, id do Postiz e, nos reels, formato_reel, tipo_gancho e (quinta) experimento. No laboratório, marque "Testado" em brand/referencias.md. Commit e push.

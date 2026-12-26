@@ -37,6 +37,6 @@ Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia
    e) Pronto: traga saida\<slug>-envio.mp4 (cópia leve) com device_stage_files, salve como reel.mp4 no pacote (acima de 95 MB, recomprima com ffmpeg -crf 20) e gere capa.jpg de um quadro forte dos primeiros 5 s. status.json "render3d":"pronto".
    Scripts do PC: cópia em motor3d/pc. Não apague nada no PC.
 7. CONFIRA o vídeo: duração, som e uma grade de quadros (`ffmpeg -i reel.mp4 -vf "fps=1,scale=216:-1,tile=8x6" -frames:v 1 g.jpg`).
-8. POSTIZ: uploadFromUrlTool com a URL raw do reel.mp4 e da capa.jpg; agende em "publicar", post_type "post", legenda de legenda.txt, audio = instrumental alegre sem letra (audio_volume 10, video_volume 100). draft ou schedule conforme config.json → modo. status.json "agendado" (ou "rascunho no Postiz") + postiz_id; historico.json; commit e push.
+8. POSTIZ: canal "Wavoo" (id em config.json → postiz_canal; nunca o canal "Osteni Silva"); uploadFromUrlTool com a URL raw do reel.mp4 e da capa.jpg; agende em "publicar", post_type "post", legenda de legenda.txt, audio = instrumental alegre sem letra (audio_volume 10, video_volume 100). draft ou schedule conforme config.json → modo. status.json "agendado" (ou "rascunho no Postiz") + postiz_id; historico.json; commit e push.
 
 PLANO B (só se o 3D não ficar pronto até 17:30 do dia da publicação): mini-filme com scripts/render_filme.py, mesmo roteiro e voz. Se o 3D ficar pronto antes da hora, troque.
