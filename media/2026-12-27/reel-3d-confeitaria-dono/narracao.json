@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Ritmo firme e animado, pausas curtas entre os horários, um tom divertido nas duas frases 'o Léo responde' e 'a tia responde', tensão crescendo até 'já encomendei em outro lugar' (com leve decepção), e virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Dois viram a mensagem. Nenhum respondeu. Vinte e nove de dezembro, sete e meia. A Dona Cida abre a confeitaria com o Léo. A Marta manda no WhatsApp da loja: \"Vocês fazem bolo pro dia trinta e um?\" Meio-dia. Forno cheio, fila no balcão. A Cida pensa: \"o Léo responde.\" O Léo pensa: \"a tia responde.\" Cinco da tarde. A Marta insiste. Ninguém responde. Oito da noite. A Cida responde: \"Já encomendei em outro lugar.\" Não faltou bolo. Faltou dono pra conversa. No WavooAI, cada conversa tem um responsável. Conversa sem dono é cliente sem resposta. Segue o WavooAI."
+  }
+ ]
+}
