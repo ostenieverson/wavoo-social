@@ -1,10 +1,10 @@
 {
- "status": "renderizando no PC",
+ "status": "renderizado",
  "publicar": "2026-12-28T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "pet shop",
  "slug": "petshop-historico",
  "slug_pc": "toninho-petshop",
- "render3d": "na fila do PC desde 2026-12-27 08:30",
- "obs": "História completa enviada para D:\\Source\\reels-3d\\fila\\toninho-petshop.zip. Voz Charon 39,1 s (sem aperto). Câmeras da confeitaria (27/12) nos tempos desta voz."
+ "render3d": "pronto",
+ "obs": "Reel 3D renderizado no PC em 74 min, 39,9 s, voz Charon. Câmeras da confeitaria (27/12) nos tempos desta voz."
 }
