@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Abra com a pergunta em tom curioso e direto. Ritmo firme e animado, pausas curtas entre os horários, tom leve na mensagem da Carla, um toque de 'ih, deu ruim' em 'A Bia tá de férias', tensão até 'levo em outro lugar' (com leve decepção) e virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Quantas vezes seu cliente conta a mesma história? Oito da manhã. O Seu Toninho abre o pet shop. A Carla manda no WhatsApp da loja: \"Banho na Pipoca hoje? Do jeito de sempre.\" Quem sabia o jeito de sempre era a Bia. A Bia tá de férias. E a conversa ficou no celular dela. Meio-dia. O Toninho pergunta tudo de novo. A Carla responde: \"Deixa, levo em outro lugar.\" Não faltou banho. Faltou histórico. No WavooAI, a conversa fica na empresa. Qualquer um vê o que o cliente já disse. Cliente não quer contar duas vezes. Segue o WavooAI."
+  }
+ ]
+}
