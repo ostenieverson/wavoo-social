@@ -1,0 +1,19 @@
+duracao 39.1 s -> no plano.py use NQ=1197
+  q0-75 Quantas vezes seu cliente conta a mesma história?
+  q108-136 Oito da manhã.
+  q151-198 O Seu Toninho abre o pet shop.
+  q222-278 A Carla manda no WhatsApp da loja:
+  q298-355 "Banho na Pipoca hoje? Do jeito de sempre."
+  q382-441 Quem sabia o jeito de sempre era a Bia.
+  q456-495 A Bia tá de férias.
+  q505-559 E a conversa ficou no celular dela.
+  q587-670 Meio-dia. O Toninho pergunta tudo de novo.
+  q694-725 A Carla responde:
+  q725-786 "Deixa, levo em outro lugar."
+  q812-883 Não faltou banho. Faltou histórico.
+  q901-978 No WavooAI, a conversa fica na empresa.
+  q996-1051 Qualquer um vê o que o cliente já disse.
+  q1064-1090 Cliente não quer
+  q1090-1116 contar duas vezes.
+  q1132-1159 Segue o @wavoo.ai
+  Quantas@0 vezes@15 seu@24 cliente@31 conta@44 a@51 mesma@56 história?@61 Oito@108 da@122 manhã.@128 O@151 Seu@156 Toninho@160 abre@172 o@181 pet@185 shop.@189 A@222 Carla@227 manda@236 no@248 WhatsApp@252 da@262 loja:@269 "Banho@298 na@300 Pipoca@303 hoje?@313 Do@334 jeito@336 de@340 sempre."@346 Quem@382 sabia@389 o@400 jeito@405 de@409 sempre@415 era@425 a@431 Bia.@436 A@456 Bia@465 tá@472 de@475 férias.@478 E@505 a@511 conversa@513 ficou@528 no@534 celular@539 dela.@550 Meio-dia.@587 O@622 Toninho@626 pergunta@636 tudo@645 de@659 novo.@664 A@694 Carla@699 responde:@709 "Deixa,@725 levo@761 em@768 outro@772 lugar."@777 Não@812 faltou@819 banho.@829 Faltou@853 histórico.@866 No@901 WavooAI,@906 a@937 conversa@939 fica@955 na@961 empresa.@967 Qualquer@996 um@1008 vê@1012 o@1020 que@1023 o@1026 cliente@1028 já@1039 disse.@1043 Cliente@1064 não@1078 quer@1084 contar@1090 duas@1099 vezes.@1106 Segue@1132 o@1140 @wavoo.ai@1143
