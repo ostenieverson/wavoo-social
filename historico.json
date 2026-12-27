@@ -1307,6 +1307,21 @@
    "horario": "19:30",
    "status": "rascunho no Postiz",
    "postiz_id": "cmy4ena0100911m7et2xqum57"
+  },
+  {
+   "data": "2026-12-28",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "pet shop",
+   "tipo_gancho": "pergunta direta",
+   "pilar": "ATRAIR",
+   "tema": "Seu Toninho (pet shop) não sabe o 'jeito de sempre' da Carla porque o histórico ficou no celular da Bia, de férias; pergunta tudo de novo e a cliente leva a Pipoca em outro lugar; virada: histórico da conversa na caixa de entrada da empresa no WavooAI",
+   "gancho": "Quantas vezes seu cliente conta a mesma história?",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-28/reel-3d-petshop-historico",
+   "horario": "18:30",
+   "status": "renderizando no PC"
   }
  ]
 }
