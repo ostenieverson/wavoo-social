@@ -1323,6 +1323,59 @@
    "horario": "18:30",
    "status": "rascunho no Postiz",
    "postiz_id": "cmy5uldpi00991m7eycim4oy5"
+  },
+  {
+   "data": "2026-12-28",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "carrossel-ia",
+   "pilar": "ATRAIR",
+   "segmento": "papelaria",
+   "tema": "O QUE FICA EM 2026 (formato 4 da pesquisa 23/12): 5 hábitos de WhatsApp que a loja larga em 2026 ('te chamei no privado', 3 celulares sem responsável, áudio de 3 minutos, 'amanhã eu vejo' das 23h, cliente que sumiu); dois sócios de papelaria (personagens ilustrativos)",
+   "gancho": "5 hábitos de WhatsApp que ficam em 2026",
+   "cta": "enviar (pro sócio)",
+   "pasta": "media/2026-12-28/carrossel-fica-em-2026",
+   "horario": "12:00",
+   "postiz_id": "cmy745cwy009b1m7eiv89fetq"
+  },
+  {
+   "data": "2026-12-28",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "tema": "Dica: passagem de conversas antes das férias (ponte com o reel do Seu Toninho)",
+   "gancho": "Alguém sai de férias? Pede isso antes.",
+   "cta": null,
+   "pasta": "media/2026-12-28/stories",
+   "horario": "09:00",
+   "postiz_id": "cmy745ddj009c1m7eb86zafxe"
+  },
+  {
+   "data": "2026-12-28",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do carrossel do dia",
+   "gancho": "O áudio de 3 minutos fica em 2026.",
+   "cta": "enviar",
+   "pasta": "media/2026-12-28/stories",
+   "horario": "13:00",
+   "postiz_id": "cmy745ddv009d1m7enl70nxij"
+  },
+  {
+   "data": "2026-12-28",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "tema": "Pergunta aberta do dia (1ª da semana)",
+   "gancho": "O que você não quer mais ver no seu WhatsApp em 2027?",
+   "cta": "responder",
+   "pasta": "media/2026-12-28/stories",
+   "horario": "20:00",
+   "postiz_id": "cmy745de8009e1m7ebs2x6dty"
   }
  ]
 }

@@ -164,7 +164,7 @@ Plano de quinta 24/12 a quarta 30/12 (substitui o fim do plano de 17/12):
 - Sex 25/12 11h30 — CARROSSEL: TAREFA COM DATA (formato 1), "dia 26, antes de abrir, manda essas 3 mensagens". CTA salvar; produto só na legenda. [rascunho: carrossel-dia-26]
 - Sáb 26/12 18h30 — REEL DE HISTÓRIA: MINI-FILME com voz (render_filme.py) "o dia das trocas" (cliente chega com o presente às 9h, o atendimento já sabe o pedido). Exceção à alternância: a escada de quinta já usa o visual de render_caso.py.
 - Dom 27/12 — stories (1 pergunta: "o que fica em 2026 no seu WhatsApp?", respostas alimentam segunda).
-- Seg 28/12 11h30 — CARROSSEL ATRAIR: O QUE FICA EM 2026 (formato 4). CTA enviar.
+- Seg 28/12 11h30 — CARROSSEL ATRAIR: O QUE FICA EM 2026 (formato 4). CTA enviar. [rascunho: carrossel-fica-em-2026]
 - Ter 29/12 11h30 — POST ÚNICO: RECIBO DO ANO (reserva da pesquisa 09/12, ainda não testado, só vale até 31/12), cupom "Seu 2026 no WhatsApp" com itens de brincadeira e "total: cansaço". render.py `tweet`/`frase` até existir `recibo`. CTA enviar.
 - Qua 30/12 11h30 — CARROSSEL SUPORTE (post do blog), layout livre, sem repetir `lista` de segunda.
 - Próximo laboratório (qui 31/12): ORDEM URGENTE + PRINT DA TELA (formato 2), se a cena `config` estiver pronta; senão CONSELHO AO CONTRÁRIO (formato 3). Hipótese: "uma ordem com prazo ('apaga hoje') e a tela mostrada geram mais salvamentos que um reel de história".
