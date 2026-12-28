@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Abra com a frase-tese em tom firme e um pouco provocador. Ritmo animado, pausas curtas entre os horários, tom leve na pergunta da Renata, um 'vou ver e te falo' bem arrastado de quem vai sumir, tom compreensivo em 'não quer ser chata', leve decepção em 'compra na ótica do shopping' e virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Cliente que some não desistiu. Ele esqueceu. Dez da manhã. A Dona Marlene abre a ótica. A Renata pergunta no WhatsApp: \"Quanto fica o óculos com a lente nova?\" A Marlene manda o orçamento na hora. A Renata responde: \"Vou ver e te falo.\" A Marlene não quer ser chata. E não chama mais. Três dias depois, a Renata compra na ótica do shopping. A de lá chamou de novo. Não faltou preço. Faltou chamar de volta. No WavooAI, o follow-up automático chama de novo sozinho. Cliente que some, quase sempre só esqueceu. Segue o WavooAI."
+  }
+ ]
+}
