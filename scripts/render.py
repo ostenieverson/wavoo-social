@@ -111,7 +111,7 @@ def body_for(slide, fmt, idx, total, theme):
              f'<span class="time">{html.escape(m.get("hora",""))}</span></div>') for m in slide.get("mensagens", []))
         nome = html.escape(slide.get("contato", "Cliente"))
         main = (f'{kick}<h2 class="t-m">{titulo}</h2><div class="phone"><div class="ph-head"><div class="av"></div>'
-                f'<div><b>{nome}</b><small>online</small></div></div><div class="ph-body">{msgs}</div></div>{texto}')
+                f'<div><b>{nome}</b><small>{html.escape(slide.get("status_contato", "online"))}</small></div></div><div class="ph-body">{msgs}</div></div>{texto}')
     elif lay == "kanban":
         cols = "".join(
             f'<div class="kc"><div class="kh">{rich(col.get("titulo",""))}<span>{len(col.get("cards",[]))}</span></div>' +
@@ -157,7 +157,7 @@ def body_for(slide, fmt, idx, total, theme):
     top = f'<div class="topcount">{str(idx+1).zfill(2)}/{str(total).zfill(2)}</div>' if foto and fmt == "carrossel" and total > 1 else ""
     if slide.get("notificacoes"):
         main = notifs(slide["notificacoes"]) + main
-    selo = f'<div class="selo">{rich(slide["selo"])}</div>' if slide.get("selo") else ""
+    selo = f'<div class="selo" style="{"top:%dpx" % int(slide["selo_topo"]) if slide.get("selo_topo") else ""}">{rich(slide["selo"])}</div>' if slide.get("selo") else ""
     return c, f'{bg}{top}{selo}<div class="wrap {lay} {"tall" if tall else ""} {"temfoto" if foto else ""}"><div class="main">{main}</div>{foot}</div>'
 
 

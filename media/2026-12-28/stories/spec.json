@@ -1,0 +1,21 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-28/stories",
+ "slides": [
+  {"layout": "chat", "tema": "escuro", "kicker": "Dica de segunda",
+   "titulo": "Alguém sai de férias? ==Pede isso antes.==",
+   "contato": "Bia · atendente", "status_contato": "sai de férias amanhã",
+   "mensagens": [
+    {"de": "empresa", "texto": "Antes de sair, me manda: quem tá esperando resposta, o que você prometeu e pra quando 🙏", "hora": "08:15"},
+    {"de": "cliente", "texto": "Carla: banho sábado, shampoo neutro. Prometi confirmar até quinta.", "hora": "08:22"}
+   ],
+   "texto": "Uma mensagem hoje evita **o cliente contando tudo de novo** em janeiro."},
+  {"layout": "frase", "imagem": "../carrossel-fica-em-2026/img02.png", "kicker": "Saiu no feed",
+   "titulo": "O áudio de 3 minutos ==fica em 2026.==",
+   "texto": "E mais 4 hábitos de WhatsApp que toda loja tem.\n**Tá no post de hoje. Manda pro seu sócio.**"},
+  {"layout": "frase", "tema": "claro", "kicker": "Papo de fim de ano",
+   "titulo": "O que você ==não quer mais ver== no seu WhatsApp em 2027?",
+   "texto": "O meu: “oi” sozinho, sem dizer o que quer. 😂\n**Me conta o seu.**"}
+ ]
+}

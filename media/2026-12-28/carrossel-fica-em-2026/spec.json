@@ -1,0 +1,52 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-28/carrossel-fica-em-2026",
+ "slides": [
+  {"layout": "capa", "imagem": "img01.png", "selo": "Manda pro\nseu sócio", "selo_topo": 400,
+   "titulo": "5 hábitos de WhatsApp que ==ficam em 2026==",
+   "texto": "Toda loja tem pelo menos um. **O número 4 acontece às 23h.**"},
+  {"layout": "chat", "kicker": "Fica em 2026 · nº 1",
+   "titulo": "O ==“te chamei no privado”==",
+   "contato": "Comentários", "status_contato": "no seu post",
+   "mensagens": [
+    {"de": "cliente", "texto": "Quanto custa essa mochila?", "hora": "14:10"},
+    {"de": "empresa", "texto": "Te chamei no privado 😉", "hora": "14:32"},
+    {"de": "cliente", "texto": "Era só o preço…", "hora": "14:33"}
+   ],
+   "texto": "Perguntou em público? **Responde o preço ali mesmo.** Quem só olhava também fica sabendo."},
+  {"layout": "frase", "imagem": "img02.png", "kicker": "Fica em 2026 · nº 2",
+   "titulo": "Três celulares e ==nenhum responsável==",
+   "texto": "“Você respondeu a moça da mochila?” “Achei que era você.” **Combina hoje: toda conversa tem um dono.**"},
+  {"layout": "chat", "kicker": "Fica em 2026 · nº 3", "tema": "claro",
+   "titulo": "O áudio de ==3 minutos==",
+   "contato": "Paula · WhatsApp",
+   "mensagens": [
+    {"de": "cliente", "texto": "Quanto fica o kit escolar?", "hora": "10:05"},
+    {"de": "empresa", "texto": "🎤 Mensagem de voz · 3:12", "hora": "10:20"},
+    {"de": "cliente", "texto": "Tô no ônibus, não consigo ouvir 😅 Quanto fica?", "hora": "10:21"}
+   ],
+   "texto": "Preço, prazo e tamanho **vão por escrito.** O cliente lê em qualquer lugar."},
+  {"layout": "frase", "imagem": "img03.png",
+   "notificacoes": [
+    {"app": "WhatsApp", "hora": "23:04", "nome": "Marcos", "texto": "Vocês têm caderno de 10 matérias?"},
+    {"app": "WhatsApp", "hora": "23:05", "nome": "Marcos", "texto": "Preciso de 3 pra amanhã"},
+    {"app": "WhatsApp", "hora": "08:50", "nome": "Marcos", "texto": "Já resolvi em outro lugar, obrigado"}
+   ],
+   "titulo": "Nº 4: o ==“amanhã eu vejo”== das 23h",
+   "texto": "Deixa uma mensagem de ausência com **a hora em que você volta a responder.**"},
+  {"layout": "lista", "kicker": "Fica em 2026 · nº 5", "tema": "claro",
+   "titulo": "O cliente que sumiu e ==ninguém chamou==",
+   "itens": ["Escolhe **3 conversas paradas** desta semana", "Relembra **o que a pessoa queria**", "Fecha com uma pergunta: **“ainda quer que eu separe?”**"],
+   "texto": "Leva 5 minutos. Dá pra fazer hoje."},
+  {"layout": "comparacao",
+   "titulo": "E o que ==entra em 2027==",
+   "antes": {"titulo": "Fica em 2026", "itens": ["Conversa em 3 celulares", "“Quem respondeu?”", "Pedido guardado na memória"]},
+   "depois": {"titulo": "Com o WavooAI", "itens": ["Uma caixa só pra equipe", "Cada conversa com dono", "Histórico completo ao lado"]},
+   "texto": "Equipe na mesma caixa: a partir do plano Grow."},
+  {"layout": "cta", "imagem": "img04.png",
+   "titulo": "Qual desses é ==a cara do seu sócio?==",
+   "texto": "Manda pra ele com o número. **Combinem hoje qual vocês largam primeiro.**",
+   "acao": "Envia pro seu sócio"}
+ ]
+}
