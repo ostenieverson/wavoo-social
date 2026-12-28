@@ -49,3 +49,11 @@ Registro dos temas já roteirizados para o perfil pessoal, para não repetir pau
 - Sex 25/12 · FÉ E PROPÓSITO · Natal: o que eu agradeço em 2026 que não aparece em nenhum painel · CTA: mandar pra alguém
 - Dom 27/12 · FAMÍLIA E ROTINA · A primeira hora do dia é da casa, não do notebook · CTA: salvar
 - Reserva · CONSTRUÇÃO · Pedi pro agente montar meu backlog de 2027 · CTA: BACKLOG
+
+## Semana de 28/12/2026
+
+- Seg 28/12 · REAÇÃO IA · 17 agentes da OpenAI fizeram um casamento no meio do trabalho: hora de parar, alguém olhando e uma linha de regra (relatório OpenAI EIM-1, 23/12) · CTA: LIMITE
+- Qua 30/12 · BASTIDOR ZEVIAPHARMA · O que eu não vou lançar em 2027: 3 perguntas antes de um produto novo · CTA: responder nos comentários
+- Sex 01/01 · FAMÍLIA E ROTINA · A família entra na agenda de 2027 antes do trabalho · CTA: salvar
+- Dom 03/01 · FÉ E PROPÓSITO · O serviço que ninguém aplaude · CTA: mandar pra alguém
+- Reserva · CONSTRUÇÃO · Antes do código, o agente diz como vai provar que funcionou · CTA: PRONTO
