@@ -1376,6 +1376,21 @@
    "pasta": "media/2026-12-28/stories",
    "horario": "20:00",
    "postiz_id": "cmy745de8009e1m7ebs2x6dty"
+  },
+  {
+   "data": "2026-12-29",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "ótica",
+   "tipo_gancho": "frase polêmica/opinião",
+   "pilar": "ATRAIR",
+   "tema": "Dona Marlene (ótica) manda o orçamento na hora; a Renata diz 'vou ver e te falo', a Marlene não quer ser chata e não chama mais; 3 dias depois a Renata compra na ótica do shopping, que chamou de novo; virada: follow-up automático do WavooAI (Scale/Elite, dito na legenda)",
+   "gancho": "Cliente que some não desistiu. Ele esqueceu.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-29/reel-3d-otica-followup",
+   "horario": "18:30",
+   "status": "renderizando no PC"
   }
  ]
 }

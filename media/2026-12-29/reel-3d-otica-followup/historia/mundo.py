@@ -12,7 +12,7 @@ def oculos(x,y,z,cor='#1A1418',s=1.,rot=0.):
     m=mat('arm'+cor,cor,rug=.3,esp=.8); r=.034*s; e=.040*s; ca,sa=math.cos(rot),math.sin(rot)
     P=lambda dx,dy,dz:(x+dx*ca-dy*sa,y+dx*sa+dy*ca,z+dz)
     for k in (-1,1):
-        tubo('aro',[P(k*e+r*math.cos(t),0,r*.82*math.sin(t)) for t in np.linspace(0,2*math.pi,25)],.0055*s,m,6)
+        tubo('aro',[P(k*e+r*math.cos(t),0,r*.82*math.sin(t)) for t in np.linspace(0,2*math.pi,25)],.008*s,m,6)
         tubo('has',[P(k*(e+r),0,r*.3),P(k*(e+r),.11*s,r*.3),P(k*(e+r)*.95,.13*s,-r*.3)],.004*s,m,5)
     tubo('pon',[P(-e+r,0,r*.35),P(0,0,r*.55),P(e-r,0,r*.35)],.005*s,m,5)
 CORES_ARM=('#1A1418','#8A3A2A','#2563EB','#C8286A','#B88A20','#2E9E6E','#6A3A8A','#E0A83E')
@@ -20,8 +20,8 @@ def expositor(x,y=3.86,w=1.5,seed=0,linhas=(1.15,1.50,1.85,2.20)):
     """painel claro na parede com prateleiras de vidro e armações em fila"""
     caixa('exf',(w+.12,.05,1.55),(x,y+.04,1.68),MAD('#F6F0FA',1.2),eixo=0,bis=.02); luz((x,y-.6,2.6),18,'#FFF0D8',.3,True)
     for i,z in enumerate(linhas):
-        caixa('exp',(w,.20,.018),(x,y-.08,z),vidro(),eixo=0,bis=.004); n=int(w/.24)
-        for k in range(n): oculos(x-w/2+.16+k*(w-.32)/max(1,n-1),y-.12,z+.04,CORES_ARM[(k+i*3+seed)%8],.95)
+        caixa('exp',(w,.20,.018),(x,y-.08,z),vidro(),eixo=0,bis=.004); n=int(w/.27)
+        for k in range(n): oculos(x-w/2+.16+k*(w-.32)/max(1,n-1),y-.12,z+.05,CORES_ARM[(k+i*3+seed)%8],1.3)
 def torre(x,y,seed=2):
     """expositor de chão giratório com armações"""
     cil('tp',.035,1.75,(x,y,.875),cromo()); torno('tb',[(.001,0),(.26,0),(.24,.04),(.001,.04)],(x,y,0),cromo(),n=30)
