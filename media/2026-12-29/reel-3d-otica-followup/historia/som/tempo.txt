@@ -1,0 +1,18 @@
+duracao 35.7 s -> no plano.py use NQ=1096
+  q0-91 Cliente que some não desistiu. Ele esqueceu.
+  q111-131 Dez da manhã.
+  q138-189 A Dona Marlene abre a ótica.
+  q202-239 A Renata pergunta no WhatsApp:
+  q259-309 "Quanto fica o óculos com a lente nova?"
+  q321-375 A Marlene manda o orçamento na hora.
+  q388-474 A Renata responde: "Vou ver e te falo."
+  q485-528 A Marlene não quer ser chata.
+  q535-559 E não chama mais.
+  q580-674 Três dias depois, a Renata compra na ótica do shopping.
+  q688-722 A de lá chamou de novo.
+  q735-800 Não faltou preço. Faltou chamar de volta.
+  q800-931 No WavooAI, o follow-up automático chama de novo sozinho.
+  q944-969 Cliente que some
+  q969-1021 quase sempre só esqueceu.
+  q1031-1062 Segue o @wavoo.ai
+  Cliente@0 que@17 some@24 não@34 desistiu.@47 Ele@72 esqueceu.@77 Dez@111 da@117 manhã.@121 A@138 Dona@142 Marlene@148 abre@161 a@172 ótica.@177 A@202 Renata@204 pergunta@213 no@224 WhatsApp:@232 "Quanto@259 fica@264 o@274 óculos@280 com@287 a@292 lente@296 nova?"@300 A@321 Marlene@325 manda@336 o@346 orçamento@349 na@360 hora.@367 A@388 Renata@392 responde:@401 "Vou@432 ver@436 e@448 te@456 falo."@460 A@485 Marlene@489 não@500 quer@505 ser@511 chata.@517 E@535 não@540 chama@544 mais.@551 Três@580 dias@590 depois,@597 a@618 Renata@622 compra@633 na@643 ótica@651 do@661 shopping.@665 A@688 de@692 lá@696 chamou@702 de@712 novo.@715 Não@735 faltou@740 preço.@750 Faltou@770 chamar@778 de@789 volta.@793 No@800 WavooAI,@822 o@856 follow-up@859 automático@874 chama@892 de@901 novo@907 sozinho.@913 Cliente@944 que@956 some@961 quase@969 sempre@984 só@999 esqueceu.@1007 Segue@1031 o@1042 @wavoo.ai@1047
