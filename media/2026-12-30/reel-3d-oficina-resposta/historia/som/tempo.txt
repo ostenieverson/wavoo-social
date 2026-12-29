@@ -1,0 +1,18 @@
+duracao 39.5 s -> no plano.py use NQ=1208
+  q0-150 Ninguém te conta: o cliente manda a mesma mensagem pra várias oficinas.
+  q169-190 Oito da manhã.
+  q202-249 O Seu Valdir abre a oficina.
+  q263-301 O Paulo pergunta no WhatsApp:
+  q322-355 "Consegue olhar meu carro hoje?"
+  q373-423 O Valdir tá embaixo de um carro.
+  q435-531 Só vê a mensagem duas horas depois: "Consigo sim!"
+  q548-580 Mas não tem resposta.
+  q600-622 Tarde demais.
+  q643-715 A oficina da esquina respondeu em cinco minutos.
+  q727-769 E o Paulo já tá lá.
+  q787-865 Não faltou serviço. Faltou responder primeiro.
+  q865-1037 No WavooAI, a Nexus IA responde na hora e já passa a conversa pro Valdir.
+  q1050-1082 Quem responde primeiro
+  q1082-1122 leva o cliente.
+  q1131-1171 Segue o @wavoo.ai
+  Ninguém@0 te@22 conta:@32 o@55 cliente@58 manda@71 a@78 mesma@82 mensagem@93 pra@112 várias@119 oficinas.@132 Oito@169 da@177 manhã.@182 O@202 Seu@204 Valdir@208 abre@220 a@229 oficina.@234 O@263 Paulo@266 pergunta@274 no@287 WhatsApp:@292 "Consegue@322 olhar@331 meu@336 carro@340 hoje?"@347 O@373 Valdir@376 tá@387 embaixo@391 de@405 um@410 carro.@412 Só@435 vê@441 a@445 mensagem@447 duas@460 horas@472 depois:@480 "Consigo@508 sim!"@522 Mas@548 não@558 tem@565 resposta.@570 Tarde@600 demais.@613 A@643 oficina@647 da@660 esquina@664 respondeu@675 em@690 cinco@694 minutos.@704 E@727 o@732 Paulo@735 já@742 tá@759 lá.@765 Não@787 faltou@793 serviço.@804 Faltou@829 responder@840 primeiro.@854 No@865 WavooAI,@891 a@924 Nexus@926 IA@938 responde@948 na@966 hora@969 e@978 já@990 passa@995 a@1005 conversa@1009 pro@1021 Valdir.@1024 Quem@1050 responde@1056 primeiro@1071 leva@1082 o@1101 cliente.@1107 Segue@1131 o@1144 @wavoo.ai@1149
