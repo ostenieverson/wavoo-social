@@ -1392,6 +1392,58 @@
    "horario": "18:30",
    "status": "rascunho no Postiz",
    "postiz_id": "cmy79waef009j1m7elzhwi1xb"
+  },
+  {
+   "data": "2026-12-29",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-29/stories",
+   "tema": "Dica com chat: em vez de cobrar 'e aí, decidiu?', fazer uma pergunta fácil sobre o orçamento (Paulo, ilustrativo; ponte com o reel da ótica)",
+   "gancho": "Troca o \"e aí, decidiu?\" por isso aqui",
+   "cta": null,
+   "horario": "09:00",
+   "postiz_id": "cmy8m9ehh009l1m7egofqall7"
+  },
+  {
+   "data": "2026-12-29",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-29/stories",
+   "tema": "RECIBO DO ANO (reserva da pesquisa 09/12) em story: cupom 'Seu 2026 no WhatsApp', total: cansaço",
+   "gancho": "Seu 2026 no WhatsApp",
+   "cta": "enviar",
+   "horario": "13:00",
+   "postiz_id": "cmy8m9ehv009m1m7ebm9wleri"
+  },
+  {
+   "data": "2026-12-29",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-29/stories",
+   "tema": "Repost do reel da Dona Marlene (ótica)",
+   "gancho": "Ela não quis ser chata.",
+   "cta": "seguir",
+   "horario": "20:00",
+   "postiz_id": "cmy8m9eiq009n1m7etamn2zjb"
+  },
+  {
+   "data": "2026-12-29",
+   "status": "arte enviada ao Osteni (postar pelo app)",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-29/stories/sticker",
+   "tema": "Sticker real da semana (enquete): chamar de novo quem disse 'vou ver e te falo' (2ª pergunta da semana)",
+   "gancho": "Cliente disse \"vou ver e te falo\". Você chama de novo?",
+   "cta": "enquete",
+   "horario": null,
+   "postiz_id": null
   }
  ]
 }
