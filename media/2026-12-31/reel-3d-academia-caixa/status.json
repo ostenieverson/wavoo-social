@@ -1,9 +1,11 @@
 {
- "status": "preparando",
+ "status": "renderizando no PC",
  "publicar": "2026-12-31T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "academia",
  "slug": "academia-caixa",
  "slug_pc": "beto-academia",
- "render3d": "preparando"
+ "render3d": "renderizando no PC",
+ "enviado_pc": "2026-12-29T20:35:00-03:00",
+ "obs": "Voz Charon 37,7 s (sem aperto). Câmeras e poses da oficina (30/12) levadas aos tempos desta voz por plano._VA. Recurso: caixa única (todos os planos). Zip beto-academia.zip (3,0 MB) na fila do PC às 20:35."
 }

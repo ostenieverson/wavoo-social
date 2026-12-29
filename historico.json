@@ -1461,6 +1461,21 @@
    "status": "rascunho no Postiz",
    "postiz_id": "cmy9bqptd00011m873vws99px",
    "render3d": "PC 90 min"
+  },
+  {
+   "data": "2026-12-31",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "academia",
+   "tipo_gancho": "contraste (ano novo x celular errado)",
+   "pilar": "ATRAIR",
+   "tema": "Júlia quer começar a treinar e pergunta no dia 2/1 pelo WhatsApp da recepção da Academia do Beto; o celular da recepção está na gaveta desde o recesso e o Beto só vê 3 dias depois; a academia da outra rua respondeu na hora e a Júlia já treina lá; virada: caixa única do WavooAI (WhatsApp da recepção e Direct na mesma caixa, com responsável)",
+   "gancho": "Ano novo, aluno novo. Mas a mensagem caiu no celular errado.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-31/reel-3d-academia-caixa",
+   "horario": "18:30",
+   "status": "renderizando no PC"
   }
  ]
 }

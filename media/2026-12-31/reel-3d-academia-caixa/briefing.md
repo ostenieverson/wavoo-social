@@ -7,7 +7,7 @@ Recurso real do WavooAI mostrado: caixa única (WhatsApp da recepção e Direct 
 Estrutura de cenas e câmeras: a mesma da oficina (30/12), que veio da ótica, do pet shop, da confeitaria, do salão, da Rose e do Joel. Mesmas 16 frases-batida; plano.VA leva cada quadro da voz da oficina para esta voz por âncoras de frase.
 
 ## Personagens (ilustrativos)
-- Seu Beto: dono da "Academia do Beto", ~50 anos, careca com barba curta grisalha, camiseta laranja-avermelhada.
+- Seu Beto: dono da "Academia do Beto", ~50 anos, cabelo grisalho e bigode, camiseta laranja-avermelhada.
 - Júlia: quer começar a treinar no ano novo, ~30 anos, em casa no sofá.
 
 ## Cenários

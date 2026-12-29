@@ -105,7 +105,7 @@ def _E():
 def E(Q,q):
     p,z,f=proj(q,(.26,-.34,1.05)); pinta(Q,q,[_E()],frente=.75); Q.brilho(float(p[0]),float(p[1])-50,150,'#A0E8C0',.30*min(1,max(0,q-690)/8))
     hora2(Q,q,P(694),P(792),'05/01 · 08:15'); wa(Q,q,[(P(690),'Dá sim! Pode vir hoje.','08:10',True),(P(690)+2,'Já me matriculei em outra, obrigada.','08:15',False)],'Júlia',P(690),P(794))
-    pilula(Q,q,O(708),P(794),742,'A outra respondeu na hora','#E8322E',380)
+    pilula(Q,q,O(708),P(794),790,'A outra respondeu na hora','#E8322E',380)
 # ------------------------------------------------------------ F : não faltou serviço. Faltou responder primeiro
 sF=M(790,905,782,895)
 @uma
@@ -123,7 +123,7 @@ def _G():
     K={911:dict(E=(-.42,.9),D=(.42,.9),r=8),930:dict(D=(.72,.15,.48),fr=-3,cab=-6,ramp=4),960:dict(D=(.40,.50,-.05),cab=5),988:dict(D=(.70,.15,.50),cab=-5,ramp=4),1010:dict(E=(-.62,.2,.32),D=(.62,.2,.32),cab=4),1036:dict(cab=-4)}
     return Ator2('valdir',PL([(877,(-.10,1.86)),(1058,(-.10,1.86))]),rm(K,mG),rc([(887,'calmo'),(906,'esperto'),(940,'sorri'),(986,'feliz')],sG),P(877),P(1058),U=.62,sem=9,olhar=rc([(887,None),(910,(.2,-.6,2.3)),(984,None)],sG))
 def G(Q,q):
-    pinta(Q,q,[_G()]); painel(Q,q,O(806),P(1052),'Caixa de entrada',[(O(836),'Júlia','WhatsApp da recepção','#C8286A','Responsável','Beto'),(O(878),'Lucas','Direct do Instagram','#2E9E6E','Responsável','Beto')],'Tudo numa caixa só',y=140)
+    pinta(Q,q,[_G()]); painel(Q,q,O(806),P(1052),'Caixa de entrada',[(882,'Júlia','WhatsApp da recepção','#C8286A','Responsável','Beto'),(921,'Lucas','Direct do Instagram','#2E9E6E','Responsável','Beto')],'Tudo numa caixa só',y=140)
 # ------------------------------------------------------------ H : fachada de dia e a frase-tese
 mH=plano.mH; sH=M(1012,1204,1040,1196)
 @uma
