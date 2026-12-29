@@ -1444,6 +1444,21 @@
    "cta": "enquete",
    "horario": null,
    "postiz_id": null
+  },
+  {
+   "data": "2026-12-30",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "oficina mecânica",
+   "tipo_gancho": "ninguém te conta que",
+   "pilar": "ATRAIR",
+   "tema": "Seu Valdir (oficina) está embaixo de um carro e só vê às 10h05 a mensagem do Paulo das 8h02; a oficina da esquina respondeu em 5 minutos e o Paulo já está lá; virada: Nexus IA do WavooAI responde na hora e passa a conversa pro Valdir (Scale/Elite, dito na legenda)",
+   "gancho": "Ninguém te conta: o cliente manda a mesma mensagem pra várias oficinas.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2026-12-30/reel-3d-oficina-resposta",
+   "horario": "18:30",
+   "status": "renderizando no PC"
   }
  ]
 }
