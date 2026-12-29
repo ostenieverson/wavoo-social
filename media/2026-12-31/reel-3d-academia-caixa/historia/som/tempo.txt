@@ -1,0 +1,18 @@
+duracao 37.7 s -> no plano.py use NQ=1154
+  q0-132 Ano novo, aluno novo. Mas a mensagem caiu no celular errado.
+  q150-178 Dois de janeiro.
+  q187-225 O Seu Beto abre a academia.
+  q239-274 A Júlia pergunta no WhatsApp:
+  q291-334 "Ainda dá pra começar essa semana?"
+  q355-416 O celular da recepção tá na gaveta.
+  q432-519 O Beto só vê três dias depois: "Dá sim!"
+  q537-568 Mas não tem resposta.
+  q588-604 Tarde demais.
+  q621-685 A academia da outra rua respondeu na hora.
+  q697-739 E a Júlia já tá treinando lá.
+  q754-825 Não faltou vaga. Faltou ver a mensagem.
+  q844-973 No WavooAI, o WhatsApp da recepção e o Direct caem numa caixa só.
+  q988-1049 Ano novo: nenhuma mensagem
+  q1049-1076 fica na gaveta.
+  q1088-1125 Segue o @wavoo.ai
+  Ano@0 novo,@11 aluno@30 novo.@40 Mas@66 a@75 mensagem@79 caiu@92 no@105 celular@108 errado.@120 Dois@150 de@160 janeiro.@164 O@187 Seu@189 Beto@195 abre@202 a@210 academia.@214 A@239 Júlia@244 pergunta@248 no@261 WhatsApp:@266 "Ainda@291 dá@299 pra@304 começar@308 essa@318 semana?"@324 O@355 celular@360 da@369 recepção@375 tá@391 na@398 gaveta.@402 O@432 Beto@438 só@445 vê@450 três@453 dias@465 depois:@474 "Dá@483 sim!"@508 Mas@537 não@549 tem@555 resposta.@559 Tarde@588 demais.@597 A@621 academia@626 da@636 outra@642 rua@649 respondeu@658 na@673 hora.@677 E@697 a@699 Júlia@702 já@709 tá@714 treinando@720 lá.@733 Não@754 faltou@759 vaga.@769 Faltou@789 ver@801 a@808 mensagem.@811 No@844 WavooAI,@851 o@879 WhatsApp@882 da@892 recepção@899 e@916 o@921 Direct@923 caem@930 numa@946 caixa@951 só.@964 Ano@988 novo:@998 nenhuma@1018 mensagem@1028 fica@1049 na@1058 gaveta.@1063 Segue@1088 o@1100 @wavoo.ai@1110
