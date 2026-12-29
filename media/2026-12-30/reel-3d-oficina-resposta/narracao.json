@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Abra em tom de segredo revelado. Ritmo animado, pausas curtas entre os horários, tom de pressa na pergunta do Paulo, leve aperto em 'embaixo de um carro', um 'consigo sim' animado seguido de um 'mas não tem resposta' murcho, 'tarde demais' seco, leve ironia em 'já tá lá' e virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Ninguém te conta: o cliente manda a mesma mensagem pra várias oficinas. Oito da manhã. O Seu Valdir abre a oficina. O Paulo pergunta no WhatsApp: \"Consegue olhar meu carro hoje?\" O Valdir tá embaixo de um carro. Só vê a mensagem duas horas depois: \"Consigo sim!\" Mas não tem resposta. Tarde demais. A oficina da esquina respondeu em cinco minutos. E o Paulo já tá lá. Não faltou serviço. Faltou responder primeiro. No WavooAI, a Nexus IA responde na hora e já passa a conversa pro Valdir. Quem responde primeiro, leva o cliente. Segue o WavooAI."
+  }
+ ]
+}
