@@ -1,51 +1,62 @@
 {
- "conta_instagram": "@wavoo.ai",
- "perfil_pessoal": "@ostenisilva",
- "postiz_canal": {
-  "nome": "Wavoo",
-  "id": "cmwf7p0ds00011m7e4ur6hvyg",
-  "obs": "Único canal deste agente. O Postiz também tem o canal \"Osteni Silva\" (@ostenisilva), do perfil pessoal: nunca publique nele daqui."
- },
- "fuso": "America/Sao_Paulo",
- "modo": "aprovacao",
- "modo_opcoes": "aprovacao = cria rascunho no Postiz (ou envia os arquivos no chat) | automatico = agenda direto no Postiz",
- "horarios": {
-  "feed": "12:00",
-  "reel": "18:30",
-  "stories": [
-   "09:00",
-   "13:00",
-   "20:00"
-  ]
- },
- "keywords_ativas": [
-  {
-   "palavra": "AGENTE",
-   "canal": "comentario"
+  "conta_instagram": "@wavoo.ai",
+  "perfil_pessoal": "@ostenisilva",
+  "postiz_canal": {
+    "nome": "Wavoo",
+    "id": "cmwf7p0ds00011m7e4ur6hvyg",
+    "obs": "Único canal deste agente. O Postiz também tem o canal \"Osteni Silva\" (@ostenisilva), do perfil pessoal: nunca publique nele daqui."
   },
-  {
-   "palavra": "GUIA",
-   "canal": "comentario"
+  "fuso": "America/Sao_Paulo",
+  "modo": "aprovacao",
+  "modo_opcoes": "aprovacao = cria rascunho no Postiz (ou envia os arquivos no chat) | automatico = agenda direto no Postiz",
+  "horarios": {
+    "feed": "12:00",
+    "reel": "18:30",
+    "stories": [
+      "09:00",
+      "13:00",
+      "20:00"
+    ]
   },
-  {
-   "palavra": "AGENTE",
-   "canal": "direct"
+  "keywords_ativas": [
+    {
+      "palavra": "AGENTE",
+      "canal": "comentario"
+    },
+    {
+      "palavra": "GUIA",
+      "canal": "comentario"
+    },
+    {
+      "palavra": "AGENTE",
+      "canal": "direct"
+    }
+  ],
+  "keywords_obs": "Formato: [{\"palavra\":\"AGENTE\",\"canal\":\"direct\"}] ou canal \"comentario\". CTA: direct = \"Manda AGENTE no Direct\"; comentario = \"Comenta AGENTE\". Só inclua quando a automação (WavooAI para direct, N8N para comentário) estiver respondendo. Vazio = CTA de salvar/enviar/link na bio.",
+  "repo_media_raw": "https://raw.githubusercontent.com/ostenieverson/wavoo-social/main/",
+  "isca_digital": {
+    "nome": "Guia gratuito: Cliente sumiu?",
+    "url": "https://www.wavoo.com.br/wp-content/uploads/2026/11/guia-cliente-sumiu-wavooai.pdf",
+    "palavra": "GUIA",
+    "cta": "Comenta GUIA que eu te mando o guia grátis no Direct"
+  },
+  "voz_padrao": {
+    "provedor": "gemini",
+    "voz": "Charon",
+    "acelerar": 1.12,
+    "sem_pausas": true,
+    "aprovada_em": "2026-11-14",
+    "obs": "Escolhida pelo Osteni no teste de 6 vozes grátis; mixar com trilha baixa e loudnorm -15"
+  },
+  "rotulo_ia": {
+    "campo": "made_with_ai",
+    "ligar_em": [
+      "reel com voz de IA (Charon), 3D ou mini-filme",
+      "carrossel, post ou story com foto realista de IA (imagens.json)"
+    ],
+    "nao_ligar_em": [
+      "arte só com texto, chat, kanban ou foto real"
+    ],
+    "obs": "Decisão do Osteni em 29/12/2026. O Postiz 2.31.0 manda perguntar a cada post: não pergunte, siga esta regra."
   }
- ],
- "keywords_obs": "Formato: [{\"palavra\":\"AGENTE\",\"canal\":\"direct\"}] ou canal \"comentario\". CTA: direct = \"Manda AGENTE no Direct\"; comentario = \"Comenta AGENTE\". Só inclua quando a automação (WavooAI para direct, N8N para comentário) estiver respondendo. Vazio = CTA de salvar/enviar/link na bio.",
- "repo_media_raw": "https://raw.githubusercontent.com/ostenieverson/wavoo-social/main/",
- "isca_digital": {
-  "nome": "Guia gratuito: Cliente sumiu?",
-  "url": "https://www.wavoo.com.br/wp-content/uploads/2026/11/guia-cliente-sumiu-wavooai.pdf",
-  "palavra": "GUIA",
-  "cta": "Comenta GUIA que eu te mando o guia grátis no Direct"
- },
- "voz_padrao": {
-  "provedor": "gemini",
-  "voz": "Charon",
-  "acelerar": 1.12,
-  "sem_pausas": true,
-  "aprovada_em": "2026-11-14",
-  "obs": "Escolhida pelo Osteni no teste de 6 vozes grátis; mixar com trilha baixa e loudnorm -15"
- }
 }
