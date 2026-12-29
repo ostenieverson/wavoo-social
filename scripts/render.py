@@ -137,6 +137,12 @@ def body_for(slide, fmt, idx, total, theme):
         main = (f'{kick}<div class="tw"><div class="tw-h"><div class="tw-av">{html.escape(slide.get("emoji", "🛍️"))}</div>'
                 f'<div><b>{html.escape(slide.get("autor", "Quem vende pelo WhatsApp"))}</b><small>{html.escape(slide.get("quando", "agora"))}</small></div></div>'
                 f'{rp}<div class="tw-t">{rich(slide.get("titulo", ""))}</div></div>{texto}')
+    elif lay == "recibo":  # cupom de papel (humor): titulo no topo do cupom, itens [[nome, valor]], total [nome, valor]
+        linhas = "".join(f'<div class="rc-i"><span>{rich(a)}</span><i></i><b>{rich(b)}</b></div>' for a, b in slide.get("itens", []))
+        ta, tb = slide.get("total", ["TOTAL", ""])
+        main = (f'{kick}<div class="rc"><div class="rc-t">{titulo}</div><div class="rc-s">{rich(slide.get("sub", ""))}</div><hr>'
+                f'{linhas}<hr><div class="rc-i rc-tot"><span>{rich(ta)}</span><i></i><b>{rich(tb)}</b></div>'
+                f'<hr><div class="rc-s">{rich(slide.get("rodape", ""))}</div></div>{texto}')
     elif lay == "enquete":  # story: deixa espaço para o sticker
         main = f'{kick}<h1 class="t-xl center">{titulo}</h1>{texto}<div class="sticker">{rich(slide.get("sticker","espaço do sticker"))}</div>'
     elif lay == "cena":  # reel
@@ -263,6 +269,12 @@ body:has(.bgimg)::before{{display:none}}
 .hw{{font:700 76px/1.1 Caveat;color:#1B2440;margin-top:4px}}
 .hw.strike{{color:#8A8FA0;text-decoration:line-through;text-decoration-color:#D64545;text-decoration-thickness:5px}}
 .pl.good .hw span{{background:linear-gradient(transparent 58%,#FFE36E 58%);box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+.recibo .kicker{{align-self:center}} .recibo .txt{{text-align:center}}
+.rc{{align-self:center;width:800px;background:#FFFDF6;color:#1B2440;padding:64px 54px;font:600 35px/1.3 'DejaVu Sans Mono','Liberation Mono',monospace;letter-spacing:-1.5px;display:flex;flex-direction:column;gap:22px;transform:rotate(-1.5deg);filter:drop-shadow(0 26px 40px #0008);clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),{",".join(f"{100 - (i + 1) * 2.5}% {'100%' if i % 2 == 0 else 'calc(100% - 22px)'}" for i in range(40))})}}
+.rc hr{{border:0;border-top:4px dashed #1B244066;margin:6px 0}}
+.rc-t{{font:900 60px/1.05 Outfit;text-align:center;letter-spacing:-1px}} .rc-s{{text-align:center;font-size:29px;color:#55607A}}
+.rc-i{{display:flex;align-items:flex-end;gap:12px}} .rc-i i{{flex:1;min-width:20px;border-bottom:4px dotted #1B244055;margin-bottom:10px}} .rc-i b{{text-align:right;font-weight:700}}
+.rc-tot{{font-size:46px;font-weight:700}}
 .selo{{position:absolute;top:70px;right:60px;z-index:5;background:#FFD43B;color:#101A31;font:900 34px/1.05 Outfit;padding:20px 28px;border-radius:22px;transform:rotate(6deg);box-shadow:0 14px 40px #0006;text-align:center;max-width:380px}}
 </style></head><body>{inner}</body></html>"""
 

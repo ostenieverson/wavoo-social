@@ -1,0 +1,69 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-29/stories",
+ "slides": [
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "kicker": "Dica de terça",
+   "titulo": "Troca o \"e aí, decidiu?\" ==por isso aqui==",
+   "contato": "Paulo",
+   "status_contato": "orçamento parado desde sábado",
+   "mensagens": [
+    {
+     "de": "empresa",
+     "texto": "Oi, Paulo! Seu orçamento tá separado aqui. Ficou dúvida no preço ou no prazo?",
+     "hora": "09:02"
+    },
+    {
+     "de": "cliente",
+     "texto": "Nossa, esqueci total 😅 Era o prazo. Fica pronto até sexta?",
+     "hora": "09:10"
+    }
+   ],
+   "texto": "\"Decidiu?\" cobra. Uma pergunta fácil **faz a conversa voltar.**"
+  },
+  {
+   "layout": "recibo",
+   "tema": "azul",
+   "titulo": "SEU 2026 NO WHATSAPP",
+   "sub": "cupom sem valor fiscal, só emocional",
+   "itens": [
+    [
+     "\"oi\" e mais nada",
+     "todo dia"
+    ],
+    [
+     "\"qual o valor?\"",
+     "sem parar"
+    ],
+    [
+     "\"vou ver e te falo\"",
+     "tô esperando"
+    ],
+    [
+     "áudio de 4 min",
+     "ouvi no 2x"
+    ],
+    [
+     "\"tá aberto?\" às 23h",
+     "tava não"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    "cansaço"
+   ],
+   "rodape": "não aceitamos devolução do ano",
+   "texto": "Manda pra quem dividiu esse balcão com você. 😂"
+  },
+  {
+   "layout": "frase",
+   "imagem": "fundo-reel.png",
+   "kicker": "Reel de hoje",
+   "titulo": "Ela não quis ==ser chata.==",
+   "texto": "A ótica do shopping chamou de novo. Adivinha quem vendeu?\n**Segue o perfil: todo dia tem história de quem vende no WhatsApp.**"
+  }
+ ]
+}
