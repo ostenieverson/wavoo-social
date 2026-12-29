@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Abra animado com 'ano novo, aluno novo' e vire para um tom de 'ih, deu ruim' em 'caiu no celular errado'. Ritmo animado, pausas curtas entre as frases, pergunta da Júlia empolgada, leve suspense em 'tá na gaveta', um 'dá sim' animado seguido de um 'mas não tem resposta' murcho, 'tarde demais' seco, leve ironia em 'já tá treinando lá' e virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Ano novo, aluno novo. Mas a mensagem caiu no celular errado. Dois de janeiro. O Seu Beto abre a academia. A Júlia pergunta no WhatsApp: \"Ainda dá pra começar essa semana?\" O celular da recepção tá na gaveta. O Beto só vê três dias depois: \"Dá sim!\" Mas não tem resposta. Tarde demais. A academia da outra rua respondeu na hora. E a Júlia já tá treinando lá. Não faltou vaga. Faltou ver a mensagem. No WavooAI, o WhatsApp da recepção e o Direct caem numa caixa só. Ano novo: nenhuma mensagem fica na gaveta. Segue o WavooAI."
+  }
+ ]
+}
