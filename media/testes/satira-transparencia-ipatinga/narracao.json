@@ -1,11 +1,15 @@
 {
  "provedor": "gemini",
  "voz": "Charon",
- "instrucoes": "Narre como o narrador irônico de um curta de animação brasileiro de sátira, voz masculina próxima e bem-humorada, com cara de quem conta um causo. Abra em tom de suspense brincalhão. 'E se deu noventa e dois!' com falso orgulho. 'Vinte. De cem.' seco e com pausa. Os três 'zero' secos, em ritmo de martelada. 'Selo Prata!' empolgado. Nas perguntas, a voz curiosa do cidadão; nas respostas 'em atualização' e 'em manutenção', voz de atendente robótico entediado. Pausa dramática antes de 'que o senhor olha e não vê nada'. Final calmo e sincero. Ritmo ágil, pausas curtas. Nada de locutor de propaganda.",
+ "instrucoes": "Narre como o narrador irônico de um curta de animação brasileiro de sátira, voz masculina próxima e bem-humorada, com cara de quem conta um causo. Abra em tom de suspense brincalhão. 'E se deu noventa e dois!' com falso orgulho. 'Vinte. De cem.' seco e com pausa. Os três 'zero' secos, em ritmo de martelada. 'Selo Prata!' empolgado. Nas perguntas, a voz curiosa do cidadão; nas respostas 'em atualização' e 'em manutenção', voz de atendente robótico entediado. Pausa dramática antes de 'que o senhor olha e não vê nada'. Final calmo e sincero. Ritmo ágil, pausas curtas. Nada de locutor de propaganda. No segundo arquivo (trecho 2) o tom muda: sério, indignado e triste, sem gritar, como quem desabafa; pausa curta depois de cada 'sem ...'; 'caos' pesado e lento.",
  "falas": [
   {
    "arquivo": "voz/narracao.mp3",
    "texto": "Ipatinga fez a prova da transparência. A Câmara corrigiu a própria prova. E se deu noventa e dois! Aí o Tribunal de Contas pegou a caneta vermelha. Vinte. De cem. Despesa: zero. Contrato: zero. Diária: zero. Já a Prefeitura levou selo Prata! O Seu Geraldo foi lá conferir. Contratos? Em atualização. Terceirizados? Em manutenção. Obras? Em manutenção. Lei de Acesso à Informação? Em atualização! Ô, Seu Geraldo, o portal é tão transparente, que o senhor olha e não vê nada. Transparência não é selo. É o cidadão conseguir ver."
+  },
+  {
+   "arquivo": "voz/trecho2.mp3",
+   "texto": "Em Ipatinga, quem deveria fiscalizar o Executivo não dá exemplo, e quem paga a conta é o cidadão. Sem transparência, sem fiscalização dos vereadores e sem atuação firme do Ministério Público, vamos assistindo Ipatinga se transformar num caos."
   }
  ]
 }
