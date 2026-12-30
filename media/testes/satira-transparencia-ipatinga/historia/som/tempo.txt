@@ -1,0 +1,20 @@
+duracao 41.5 s -> no plano.py use NQ=1268
+  q12-78 Ipatinga fez a prova da transparência.
+  q90-150 A Câmara corrigiu a própria prova.
+  q163-210 E se deu noventa e dois!
+  q231-324 Aí o Tribunal de Contas pegou a caneta vermelha.
+  q341-374 Vinte. De cem.
+  q388-426 Despesa: zero.
+  q439-477 Contrato: zero.
+  q493-526 Diária: zero.
+  q540-604 Já a Prefeitura levou selo Prata!
+  q616-663 O Seu Geraldo foi lá conferir.
+  q674-729 Contratos? Em atualização.
+  q744-801 Terceirizados? Em manutenção.
+  q801-862 Obras? Em manutenção.
+  q873-953 Lei de Acesso à Informação? Em atualização!
+  q974-1052 Ô, Seu Geraldo, o portal é tão transparente,
+  q1052-1106 que o senhor olha e não vê nada.
+  q1127-1176 Transparência não é selo.
+  q1183-1231 É o cidadão conseguir ver.
+  Ipatinga@12 fez@19 a@27 prova@30 da@40 transparência.@46 A@90 Câmara@96 corrigiu@108 a@122 própria@128 prova.@138 E@163 se@166 deu@170 noventa@177 e@202 dois!@204 Aí@231 o@240 Tribunal@246 de@258 Contas@266 pegou@279 a@291 caneta@295 vermelha.@307 Vinte.@341 De@361 cem.@363 Despesa:@388 zero.@415 Contrato:@439 zero.@466 Diária:@493 zero.@514 Já@540 a@548 Prefeitura@552 levou@568 selo@584 Prata!@593 O@616 Seu@622 Geraldo@627 foi@639 lá@644 conferir.@649 Contratos?@674 Em@702 atualização.@710 Terceirizados?@744 Em@777 manutenção.@783 Obras?@801 Em@841 manutenção.@844 Lei@873 de@882 Acesso@886 à@894 Informação?@900 Em@928 atualização!@934 Ô,@974 Seu@981 Geraldo,@984 o@1005 portal@1007 é@1015 tão@1021 transparente,@1028 que@1052 o@1061 senhor@1063 olha@1069 e@1079 não@1090 vê@1094 nada.@1099 Transparência@1127 não@1144 é@1157 selo.@1162 É@1183 o@1187 cidadão@1190 conseguir@1207 ver.@1219
