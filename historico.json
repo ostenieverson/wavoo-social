@@ -1478,6 +1478,59 @@
    "status": "rascunho no Postiz",
    "postiz_id": "cmy9f061r00021m87f49saner",
    "render3d": "PC 71 min"
+  },
+  {
+   "data": "2026-12-30",
+   "status": "rascunho no Postiz",
+   "palavra_chave": "GUIA",
+   "formato": "carrossel-ia",
+   "pilar": "SUPORTE",
+   "segmento": "marcenaria",
+   "tema": "Qualificação de leads: 3 perguntas antes do orçamento (o que resolver, pra quando, quanto quer investir); marceneiro ilustrativo, clientes Renato, Carol e Lia; prova: Kanban (Grow). Tema do post do blog de 28/12, mas texto próprio: blog e home inacessíveis nesta execução, artigo não lido nem citado; produto.md mantido",
+   "gancho": "Curioso ou cliente? 3 perguntas mostram",
+   "cta": "comentar GUIA",
+   "pasta": "media/2026-12-30/carrossel-3-perguntas",
+   "horario": "12:00",
+   "postiz_id": "cmy9yzm2g00031m87cb7vbv2o"
+  },
+  {
+   "data": "2026-12-30",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-30/stories",
+   "tema": "Dica com chat: avisar hoje no status o horário do dia 31",
+   "gancho": "Amanhã é dia 31. Avisa o horário hoje.",
+   "cta": null,
+   "horario": "09:00",
+   "postiz_id": "cmy9yzm2z00041m87stkkdajj"
+  },
+  {
+   "data": "2026-12-30",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-30/stories",
+   "tema": "Repost do carrossel do dia",
+   "gancho": "\"Só pesquisando\" não é um não.",
+   "cta": null,
+   "horario": "13:00",
+   "postiz_id": "cmy9yzm3y00051m87z2hf7mmw"
+  },
+  {
+   "data": "2026-12-30",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-30/stories",
+   "tema": "Repost do reel do Seu Valdir (oficina)",
+   "gancho": "O Valdir respondeu. Duas horas depois.",
+   "cta": "seguir",
+   "horario": "20:00",
+   "postiz_id": "cmy9yzm4n00061m87x7930hb3"
   }
  ]
 }
