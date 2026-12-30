@@ -1,0 +1,127 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2026-12-30/carrossel-3-perguntas",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01-topo.png",
+   "selo": "Antes de\nmandar preço",
+   "titulo": "Curioso ou cliente? ==3 perguntas mostram==",
+   "texto": "Faz antes de perder a noite **montando orçamento.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "img02.png",
+   "notificacoes": [
+    {
+     "app": "WhatsApp",
+     "hora": "19:42",
+     "nome": "Carol",
+     "texto": "Quanto fica um armário?"
+    },
+    {
+     "app": "WhatsApp",
+     "hora": "19:50",
+     "nome": "Renato",
+     "texto": "Preciso da cozinha pronta até março"
+    },
+    {
+     "app": "WhatsApp",
+     "hora": "20:03",
+     "nome": "Lia",
+     "texto": "Só pesquisando por enquanto 😊"
+    }
+   ],
+   "titulo": "Três pedidos. ==Qual vem primeiro?==",
+   "texto": "Se todo mundo entra na mesma fila, **quem tem pressa espera junto com quem só tá olhando.**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 1,
+   "kicker": "Pergunta 1",
+   "titulo": "“O que você ==quer resolver?==”",
+   "texto": "Pede a medida, uma foto do lugar e o que incomoda hoje.\n**Quem conta o problema te ajuda a acertar o orçamento de primeira.**"
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 2,
+   "kicker": "Pergunta 2",
+   "imagem": "img03.png",
+   "titulo": "“Pra quando ==você precisa?==”",
+   "texto": "Tem data? **Vai pro topo da fila.**\nNão tem? Combina o dia de voltar a falar."
+  },
+  {
+   "layout": "texto",
+   "numero_etapa": 3,
+   "kicker": "Pergunta 3",
+   "tema": "claro",
+   "titulo": "“Já pensou em ==quanto quer investir?==”",
+   "texto": "Explica o motivo: “assim eu monto algo que cabe pra você”.\n**Não respondeu? Tudo bem. Manda uma faixa de preço e segue a conversa.**"
+  },
+  {
+   "layout": "chat",
+   "kicker": "Na prática",
+   "titulo": "Uma por vez. ==Não é formulário.==",
+   "contato": "Renato · WhatsApp",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Quanto fica uma cozinha planejada?",
+     "hora": "08:10"
+    },
+    {
+     "de": "empresa",
+     "texto": "Oi, Renato! Me conta: o que você quer resolver nela?",
+     "hora": "08:12"
+    },
+    {
+     "de": "cliente",
+     "texto": "Falta armário. Mudo em março!",
+     "hora": "08:15"
+    },
+    {
+     "de": "empresa",
+     "texto": "Março dá pra planejar 👍 Já pensou em quanto quer investir? Assim eu monto algo que cabe pra você.",
+     "hora": "08:16"
+    }
+   ],
+   "texto": "Ele já disse a data? **Pula essa pergunta.**"
+  },
+  {
+   "layout": "kanban",
+   "tema": "claro",
+   "kicker": "No WavooAI",
+   "titulo": "A resposta vira ==lugar na fila==",
+   "colunas": [
+    {
+     "titulo": "Tem data",
+     "cards": [
+      "**Renato** cozinha pra março"
+     ]
+    },
+    {
+     "titulo": "Retornar",
+     "cards": [
+      "**Carol** armário, sem data"
+     ]
+    },
+    {
+     "titulo": "Só olhando",
+     "cards": [
+      "**Lia** pesquisando"
+     ]
+    }
+   ],
+   "texto": "Cada conversa vira um card com **etapa, valor e responsável.** CRM Kanban a partir do plano Grow."
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04-topo.png",
+   "titulo": "Mandou o orçamento e ==ele sumiu?==",
+   "texto": "O guia grátis tem **4 toques e 20 mensagens** pra chamar de volta. Eu te mando no Direct.",
+   "palavra": "GUIA",
+   "canal": "comentario"
+  }
+ ]
+}

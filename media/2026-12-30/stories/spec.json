@@ -1,0 +1,42 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-30/stories",
+ "slides": [
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "kicker": "Dica de quarta",
+   "titulo": "Amanhã é dia 31. ==Avisa o horário hoje.==",
+   "contato": "Status da loja",
+   "status_contato": "hoje",
+   "mensagens": [
+    {
+     "de": "empresa",
+     "texto": "Amanhã, 31/12, atendemos até as 13h. Voltamos dia 2, às 9h. Precisa de algo antes da virada? Me chama hoje 😉",
+     "hora": "09:00"
+    },
+    {
+     "de": "cliente",
+     "texto": "Ainda bem que avisou! Separa o meu que eu passo aí hoje",
+     "hora": "09:06"
+    }
+   ],
+   "texto": "Troca pelo seu horário e posta no status. **Leva um minuto.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "../carrossel-3-perguntas/img02.png",
+   "kicker": "Post novo no perfil",
+   "titulo": "“Só pesquisando” ==não é um não.==",
+   "texto": "É um “ainda não”. O que falta é combinar quando voltar a falar.\n**No carrossel de hoje: 3 perguntas pra fazer antes do orçamento.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "fundo-reel.png",
+   "kicker": "Reel de hoje",
+   "titulo": "O Valdir respondeu. ==Duas horas depois.==",
+   "texto": "A oficina da esquina levou cinco minutos. Adivinha onde o carro foi parar?\n**Segue o perfil: todo dia tem história de quem vende no WhatsApp.**"
+  }
+ ]
+}
