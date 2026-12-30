@@ -1,20 +1,27 @@
-duracao 41.5 s -> no plano.py use NQ=1268
+duracao 61.2 s -> no plano.py use NQ=1859
   q12-78 Ipatinga fez a prova da transparência.
-  q90-150 A Câmara corrigiu a própria prova.
-  q163-210 E se deu noventa e dois!
+  q88-150 A Câmara corrigiu a própria prova.
+  q150-210 E se deu noventa e dois!
   q231-324 Aí o Tribunal de Contas pegou a caneta vermelha.
   q341-374 Vinte. De cem.
-  q388-426 Despesa: zero.
+  q389-426 Despesa: zero.
   q439-477 Contrato: zero.
   q493-526 Diária: zero.
   q540-604 Já a Prefeitura levou selo Prata!
-  q616-663 O Seu Geraldo foi lá conferir.
-  q674-729 Contratos? Em atualização.
+  q618-663 O Seu Geraldo foi lá conferir.
+  q675-729 Contratos? Em atualização.
   q744-801 Terceirizados? Em manutenção.
-  q801-862 Obras? Em manutenção.
+  q801-861 Obras? Em manutenção.
   q873-953 Lei de Acesso à Informação? Em atualização!
-  q974-1052 Ô, Seu Geraldo, o portal é tão transparente,
-  q1052-1106 que o senhor olha e não vê nada.
-  q1127-1176 Transparência não é selo.
-  q1183-1231 É o cidadão conseguir ver.
-  Ipatinga@12 fez@19 a@27 prova@30 da@40 transparência.@46 A@90 Câmara@96 corrigiu@108 a@122 própria@128 prova.@138 E@163 se@166 deu@170 noventa@177 e@202 dois!@204 Aí@231 o@240 Tribunal@246 de@258 Contas@266 pegou@279 a@291 caneta@295 vermelha.@307 Vinte.@341 De@361 cem.@363 Despesa:@388 zero.@415 Contrato:@439 zero.@466 Diária:@493 zero.@514 Já@540 a@548 Prefeitura@552 levou@568 selo@584 Prata!@593 O@616 Seu@622 Geraldo@627 foi@639 lá@644 conferir.@649 Contratos?@674 Em@702 atualização.@710 Terceirizados?@744 Em@777 manutenção.@783 Obras?@801 Em@841 manutenção.@844 Lei@873 de@882 Acesso@886 à@894 Informação?@900 Em@928 atualização!@934 Ô,@974 Seu@981 Geraldo,@984 o@1005 portal@1007 é@1015 tão@1021 transparente,@1028 que@1052 o@1061 senhor@1063 olha@1069 e@1079 não@1090 vê@1094 nada.@1099 Transparência@1127 não@1144 é@1157 selo.@1162 É@1183 o@1187 cidadão@1190 conseguir@1207 ver.@1219
+  q972-1051 Ô, Seu Geraldo, o portal é tão transparente,
+  q1057-1106 que o senhor olha e não vê nada.
+  q1123-1255 Em Ipatinga, quem deveria fiscalizar o Executivo não dá exemplo,
+  q1266-1325 e quem paga a conta é o cidadão.
+  q1343-1372 Sem transparência,
+  q1381-1432 sem fiscalização dos vereadores
+  q1432-1521 e sem atuação firme do Ministério Público,
+  q1525-1575 vamos assistindo Ipatinga
+  q1575-1618 se transformar num caos.
+  q1618-1695 Transparência não é selo.
+  q1704-1752 É o cidadão conseguir ver.
+  Ipatinga@12 fez@19 a@27 prova@30 da@40 transparência.@46 A@88 Câmara@96 corrigiu@108 a@122 própria@127 prova.@138 E@150 se@166 deu@170 noventa@177 e@202 dois!@204 Aí@231 o@240 Tribunal@246 de@258 Contas@266 pegou@279 a@291 caneta@295 vermelha.@307 Vinte.@341 De@361 cem.@363 Despesa:@389 zero.@416 Contrato:@439 zero.@466 Diária:@493 zero.@514 Já@540 a@548 Prefeitura@552 levou@568 selo@588 Prata!@593 O@618 Seu@622 Geraldo@627 foi@639 lá@644 conferir.@649 Contratos?@675 Em@701 atualização.@710 Terceirizados?@744 Em@777 manutenção.@783 Obras?@801 Em@833 manutenção.@844 Lei@873 de@882 Acesso@886 à@894 Informação?@900 Em@928 atualização!@934 Ô,@972 Seu@981 Geraldo,@984 o@1005 portal@1008 é@1015 tão@1021 transparente,@1029 que@1057 o@1061 senhor@1064 olha@1069 e@1079 não@1090 vê@1094 nada.@1098 Em@1123 Ipatinga,@1129 quem@1161 deveria@1164 fiscalizar@1177 o@1199 Executivo@1203 não@1223 dá@1236 exemplo,@1242 e@1266 quem@1269 paga@1274 a@1282 conta@1286 é@1296 o@1306 cidadão.@1309 Sem@1343 transparência,@1350 sem@1381 fiscalização@1386 dos@1412 vereadores@1417 e@1432 sem@1450 atuação@1455 firme@1471 do@1485 Ministério@1488 Público,@1503 vamos@1525 assistindo@1533 Ipatinga@1554 se@1575 transformar@1581 num@1600 caos.@1605 Transparência@1618 não@1663 é@1677 selo.@1683 É@1704 o@1707 cidadão@1710 conseguir@1728 ver.@1740
