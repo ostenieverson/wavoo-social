@@ -1,5 +1,5 @@
 {
- "status": "renderizado (subindo ao Postiz)",
+ "status": "rascunho no Postiz",
  "publicar": "2026-12-31T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "academia",
@@ -7,5 +7,6 @@
  "slug_pc": "beto-academia",
  "render3d": "pronto",
  "enviado_pc": "2026-12-29T20:29:00-03:00",
- "obs": "Voz Charon 37,7 s (sem aperto). Câmeras e poses da oficina (30/12) levadas aos tempos desta voz por plano._VA. Recurso: caixa única (todos os planos). Zip beto-academia.zip (3,0 MB) na fila do PC às 20:29. Render PRONTO no PC às 21:43 (71 min), 38,5 s; conferido às 21:55."
+ "obs": "Voz Charon 37,7 s (sem aperto). Câmeras e poses da oficina (30/12) levadas aos tempos desta voz por plano._VA. Recurso: caixa única (todos os planos). Zip beto-academia.zip (3,0 MB) na fila do PC às 20:29. Render PRONTO no PC às 21:43 (71 min), 38,5 s; conferido às 21:55. Trilha no Postiz: Happy Days (10/100), made_with_ai.",
+ "postiz_id": "cmy9f061r00021m87f49saner"
 }
