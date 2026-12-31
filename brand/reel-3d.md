@@ -11,7 +11,7 @@ De 25/12 a 31/12 todos os reels usaram a mesma planta (balcão de madeira, mesin
 4. O cliente aparece onde o problema dele acontece (na beira da piscina verde, no carro parado, na academia), não sempre num sofá.
 5. Pelo menos 5 lugares ou estados diferentes por reel; hora, luz e estado do lugar mudam com a história (aberto/fechado, sujo/limpo, dia/noite). Câmeras novas em cada reel.
 6. Efeitos sonoros do lugar (porta de aço, água, ferramenta). Nada de som de lanchonete fora de lanchonete.
-7. TESTE antes de enviar ao PC: abra as provas sem ler os textos. Dá para dizer qual é o negócio e o que está acontecendo em cada quadro? Ponha lado a lado com os 2 últimos reels: parece o mesmo lugar? Se falhar em qualquer um, refaça o cenário; não envie.
+7. TESTE antes de enviar ao PC: abra as provas sem ler os textos. Dá para dizer qual é o negócio e o que está acontecendo em cada quadro? Ponha lado a lado com os 2 últimos reels: parece o mesmo lugar? Ambiente interno tem teto (nada de céu aparecendo) e o letreiro cabe inteiro? Se falhar em qualquer um, refaça o cenário; não envie.
 Referência desta regra: `media/2027-01-01/reel-3d-piscina-feriado/historia` (9 cenas, 7 cenários). Copie o MÉTODO, não o cenário.
 
 ## A linguagem do padrão (copiar sempre)

@@ -121,7 +121,7 @@ def loja(escura=False):
     if escura: mundo('ceu4_noite',amb='#3A50B0',forca=.40,chao='#1E2450'); sol((.5,.3,-.7),.25,'#7C94FF')
     else: mundo('ceu4_dia',amb='#DCE8FF',forca=1.2,chao='#D8E4EA'); sol((-.45,.55,-.70),2.4,'#FFF4E0',2.)
     ret_('piso',-5,5,-7,4,0,mtex('pf','marmore_x',(.22,.22),alt='marmore',fb=.05,rug=.25,esp=.5,tinta='#BFE8F0',cor_mul=1.25)); pa=liso('ljP',BRC,.8,.1); caixa('pf',(10,.2,3.7),(0,4.1,1.85),pa,bis=0); [caixa('pl',(.2,11,3.7),(s*4.4,-1.4,1.85),pa,bis=0) for s in (-1,1)]
-    caixa('faixa',(10,.05,.80),(0,3.98,3.02),liso('fxA',AQ,.5),bis=0); PC.letreiro('PISCINAS DO RENATO',(0,3.90,3.02),4.3,'#FFFFFF'); te=caixa('forro',(9.4,11,.12),(0,-1.4,3.70),liso('forro','#FFFFFF',.9),bis=0); te.visible_shadow=False; te.visible_diffuse=False
+    caixa('faixa',(10,.05,.80),(0,3.98,3.02),liso('fxA',AQ,.5),bis=0); PC.letreiro('PISCINAS DO RENATO',(0,3.90,3.02),3.0,'#FFFFFF'); te=caixa('forro',(9.4,11,.12),(0,-1.4,3.70),liso('forro','#FFFFFF',.9),bis=0); te.visible_shadow=False; te.visible_diffuse=False
     for x in (-1.9,1.9):
         for y in (-1.2,1.4): l=caixa('lum',(1.5,.32,.05),(x,y,3.62),mat('lum'+str(escura),'#FFFFFF' if not escura else '#5A6A9A',emi=2.2 if not escura else .0),bis=.01); l.visible_shadow=False
     prateleiras(-2.75,3.62,2.2,(.35,.95,1.55),'gpg'); prateleiras(2.75,3.62,2.2,(.35,.95,1.55),'pgp')
@@ -150,4 +150,6 @@ def G():   # depósito: cloro até o teto
         [caixa('pal',(.95,.12,.10),(x,y-.35+k*.35,.05),MAD('#C09060'),bis=.01) for k in range(3)]
         for a in range(3):
             for b in range(2): galao(x-.30+a*.30,y-.20+b*.32,.10,CORES[i*2],.42,.14); galao(x-.30+a*.30,y-.20+b*.32,.54,CORES[i*2],.42,.14)
+    zi=mtex('zi','zinco',(.35,.35),alt='zinco',fb=.4,rug=.6,esp=.3,tinta='#C8D4E0',cor_mul=1.1); te=[caixa('teto',(10,13,.12),(0,-1.5,4.20),zi,eixo=2,bis=0)]+[caixa('vig',(10,.14,.22),(0,y,4.02),liso('vigA','#E07A20',.5),bis=.01) for y in (-3.2,-1.,1.2,3.4)]+[caixa('lat',(.2,13,4.4),(s*3.9,-1.5,2.2),tj,eixo=2,bis=0) for s in (-1,1)]
+    for o in te: o.visible_shadow=False; o.visible_diffuse=False
     for y in (0,2.4): tubo('fl',[(0,y,4.2),(0,y,3.45)],.012,liso('fio','#2A3442'),6); torno('cup',[(.04,.18),(.10,.12),(.34,-.02),(.32,-.03)],(0,y,3.35),liso('cupG','#2A3A4A',.4),n=30); luz((0,y-.05,3.15),70,'#FFE0A8',.15,True)
