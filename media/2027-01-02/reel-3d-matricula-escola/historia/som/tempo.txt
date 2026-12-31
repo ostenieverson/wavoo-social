@@ -1,0 +1,19 @@
+duracao 40.5 s -> no plano.py use NQ=1239
+  q0-66 Matrícula não se perde em janeiro.
+  q78-142 Se perde numa conversa de dezembro.
+  q162-220 A Dona Sônia tem uma escola de inglês.
+  q235-258 A Patrícia pergunta:
+  q279-316 "Quanto é a matrícula do Pedro?"
+  q337-370 A Sônia manda o valor.
+  q393-422 "Vou ver com meu marido."
+  q445-475 Aí chega o Natal,
+  q487-555 e a conversa desce, desce, desce.
+  q567-601 Ninguém perguntou de novo.
+  q627-693 Em fevereiro, o Pedro começa as aulas.
+  q705-734 Em outra escola.
+  q761-946 No WavooAI, cada conversa vira um card no Kanban, com etapa, valor e responsável.
+  q966-1024 A Patrícia fica em "decidindo".
+  q1042-1095 A Sônia vê quem espera retorno.
+  q1115-1153 Ninguém some do quadro.
+  q1175-1203 Segue o @wavoo.ai
+  Matrícula@0 não@25 se@30 perde@36 em@48 janeiro.@52 Se@78 perde@86 numa@96 conversa@102 de@124 dezembro.@127 A@162 Dona@166 Sônia@172 tem@184 uma@190 escola@194 de@202 inglês.@208 A@235 Patrícia@238 pergunta:@248 "Quanto@279 é@284 a@290 matrícula@292 do@307 Pedro?"@310 A@337 Sônia@342 manda@352 o@361 valor.@363 "Vou@393 ver@397 com@403 meu@408 marido."@411 Aí@445 chega@453 o@459 Natal,@463 e@487 a@488 conversa@491 desce,@506 desce,@526 desce.@543 Ninguém@567 perguntou@577 de@592 novo.@595 Em@627 fevereiro,@632 o@657 Pedro@660 começa@667 as@677 aulas.@685 Em@705 outra@713 escola.@721 No@761 WavooAI,@771 cada@806 conversa@811 vira@829 um@837 card@840 no@849 Kanban,@856 com@876 etapa,@882 valor@905 e@915 responsável.@925 A@966 Patrícia@972 fica@987 em@994 "decidindo".@1002 A@1042 Sônia@1047 vê@1057 quem@1064 espera@1069 retorno.@1079 Ninguém@1115 some@1126 do@1135 quadro.@1141 Segue@1175 o@1186 @wavoo.ai@1189
