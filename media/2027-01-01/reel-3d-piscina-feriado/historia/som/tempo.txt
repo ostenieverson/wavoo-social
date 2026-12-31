@@ -1,0 +1,18 @@
+duracao 38.5 s -> no plano.py use NQ=1178
+  q0-93 Sua loja fecha no feriado. E o seu WhatsApp?
+  q120-154 Trinta e um de dezembro.
+  q164-230 O Seu Renato fecha a loja de piscinas.
+  q245-299 No dia primeiro, a Carla manda:
+  q306-379 "Minha piscina ficou verde! Vocês abrem amanhã?"
+  q392-442 O WhatsApp da loja fica mudo.
+  q454-531 O Renato só vê no dia dois: "Abrimos sim!"
+  q542-570 Mas não tem resposta.
+  q588-604 Tarde demais.
+  q620-686 A loja do outro bairro respondeu na hora.
+  q695-732 E a Carla comprou lá.
+  q742-805 Não faltou cloro. Faltou responder.
+  q805-994 No WavooAI, um fluxo automático responde fora do horário e deixa a conversa pra equipe.
+  q1008-1059 Feriado: a loja fecha.
+  q1069-1092 A conversa, não.
+  q1105-1141 Segue o @wavoo.ai
+  Sua@0 loja@18 fecha@26 no@38 feriado.@41 E@65 o@73 seu@78 WhatsApp?@83 Trinta@120 e@127 um@132 de@135 dezembro.@139 O@164 Seu@168 Renato@174 fecha@186 a@201 loja@205 de@214 piscinas.@218 No@245 dia@250 primeiro,@256 a@277 Carla@280 manda:@287 "Minha@306 piscina@314 ficou@325 verde!@331 Vocês@353 abrem@358 amanhã?"@368 O@392 WhatsApp@397 da@406 loja@414 fica@423 mudo.@430 O@454 Renato@459 só@471 vê@478 no@483 dia@486 dois:@491 "Abrimos@511 sim!"@522 Mas@542 não@550 tem@556 resposta.@561 Tarde@588 demais.@596 A@620 loja@623 do@633 outro@637 bairro@645 respondeu@657 na@673 hora.@678 E@695 a@701 Carla@704 comprou@713 lá.@725 Não@742 faltou@748 cloro.@761 Faltou@781 responder.@793 No@805 WavooAI,@829 um@859 fluxo@864 automático@876 responde@894 fora@912 do@919 horário@925 e@936 deixa@946 a@955 conversa@960 pra@976 equipe.@980 Feriado:@1008 a@1035 loja@1038 fecha.@1045 A@1069 conversa,@1072 não.@1090 Segue@1105 o@1119 @wavoo.ai@1123
