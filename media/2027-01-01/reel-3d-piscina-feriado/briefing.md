@@ -4,23 +4,21 @@ Padrão: brand/reel-3d.md (referência Seu Joel, 24/12). Segmento novo: loja de 
 Gancho: "Sua loja fecha no feriado. E o seu WhatsApp?" (tipo: pergunta direta; ontem foi contraste). CTA único: seguir.
 Dor nova no rodízio: atendimento fora do horário (feriado de Ano-Novo, loja fechada e WhatsApp mudo, sem nenhum aviso).
 Recurso real do WavooAI mostrado: fluxo automático (bots e fluxos automáticos, brand/produto.md) que responde fora do horário e deixa a conversa na caixa de entrada com responsável para a equipe. Sem citar plano, IA ou números.
-Estrutura de cenas e câmeras: a mesma da academia (31/12), que veio da oficina, da ótica, do pet shop, da confeitaria, do salão, da Rose e do Joel. Mesmas 16 frases-batida; plano.NV leva cada quadro da voz da academia para esta voz por âncoras de frase.
+v2 (31/12, pedido do Osteni): cenários e câmeras refeitos do zero para mostrar o que a fala diz. A v1 reaproveitava a planta da academia e parecia lanchonete.
 
 ## Personagens (ilustrativos)
 - Seu Renato: dono da "Piscinas do Renato", ~55 anos, cabelo branco e bigode, camisa polo turquesa.
-- Carla: cliente, ~35 anos, em casa no sofá no dia 1º, piscina verde depois da festa.
+- Carla: cliente, ~35 anos, no quintal, na beira da piscina verde depois da festa.
 
-## Cenários
-1. "PISCINAS DO RENATO" por dentro: parede amarelo-areia, balcão, estantes de galões de cloro, boias coloridas, escovas, luzinhas de Ano-Novo.
-2. Sala da Carla: sofá, janela, abajur.
-3. Fachada da loja de dia, toldo, porta aberta (dia 2).
-
-## Cenas
-- A (31/12, 18:00): gancho com notificação "Carla: Minha piscina ficou verde!" + selos "FERIADO" / "WHATSAPP MUDO"; Renato fecha a loja olhando o celular.
-- B (01/01, 10:02): Carla no sofá manda a pergunta pro "Piscinas do Renato".
-- C: cartão "WhatsApp da loja: Sem resposta, sem aviso."; selo "NO DIA 2"; "Abrimos sim!"; selo "SEM RESPOSTA".
-- D: conversa da Loja do Outro Bairro 10:02 (resposta automática): "Oi, Carla! Hoje estamos fechados. Amanhã às 8h seu pedido sai primeiro." / "Separa pra mim!".
-- E: Renato no banquinho vê "Já comprei em outra loja, obrigada."; pílula "A outra respondeu na hora".
-- F: NÃO FALTOU CLORO. / FALTOU RESPONDER.
-- G (virada): painel do WavooAI "Caixa de entrada": Carla (WhatsApp, fluxo fora do horário: respondida) e Marcos (Direct, responsável Renato).
-- H (fachada, dia): Renato acenando; fecho "FERIADO:" "A LOJA FECHA." "A CONVERSA, NÃO." + logo + "Segue o @wavoo.ai".
+## Fala x cenário
+| Cena | Fala | Lugar | O que se vê |
+|---|---|---|---|
+| A | Sua loja fecha no feriado... O Seu Renato fecha a loja de piscinas | fachada, fim de tarde de 31/12 | Renato baixa a porta de aço |
+| B | A Carla manda: "Minha piscina ficou verde!" | quintal, dia 1º | piscina verde com folhas, restos da festa, Carla assustada |
+| C | O WhatsApp da loja fica mudo | loja fechada, escura | celular vibra e acende sozinho no balcão |
+| D | O Renato só vê no dia dois... não tem resposta | loja aberta, clara | Renato lê e responde tarde |
+| E | Tarde demais. A loja do outro bairro respondeu na hora | quintal, piscina verde | Carla recebe a resposta |
+| F | E a Carla comprou lá | quintal | piscina azul, galões ao lado, Carla feliz |
+| G | Não faltou cloro. Faltou responder | depósito | cloro até o teto, Renato triste |
+| H | No WavooAI... | loja aberta | painel da caixa de entrada |
+| I | Feriado: a loja fecha. A conversa, não | fachada de dia | porta de aço fechada, placa FECHADO |

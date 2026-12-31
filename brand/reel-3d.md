@@ -3,8 +3,19 @@
 Referência aprovada: reel do Seu Joel, 24/12/2026 (media/2026-12-24/reel-joel-3d/reel.mp4).
 Motor: skill historias-em-codigo (LABS, github.com/paullabs, uso livre com crédito; ver motor3d/LICENSE), copiado em `motor3d/motor`. O RENDER 3D RODA SÓ NO PC DO OSTENI (RTX 4050). NUNCA renderize o 3D no GitHub Actions nem na nuvem: lá não há placa de vídeo (decisão do Osteni, 25/12/2026). O GitHub continua valendo para voz, fotos IA, alinhamento da voz e guardar os arquivos; provas de poucos quadros em baixa resolução podem ser feitas na nuvem.
 
+## REGRA Nº 1: O CENÁRIO MOSTRA O QUE A FALA DIZ (Osteni, 31/12/2026)
+De 25/12 a 31/12 todos os reels usaram a mesma planta (balcão de madeira, mesinhas de café, sala com sofá, fachada com toldo) e só trocaram adereços. A oficina parecia uma lanchonete enquanto a voz dizia "embaixo de um carro". A audiência caiu. Agora:
+1. ANTES de programar, escreva no briefing a tabela `fala | lugar | o que se vê | o que o personagem faz`, uma linha por frase. Se a fala diz "embaixo de um carro", há um carro no elevador e o personagem embaixo dele. Se diz "a loja fecha", a porta desce.
+2. mundo.py é escrito do zero para a história: arquitetura, piso, parede, teto, luz e móveis do lugar de verdade (oficina: elevador, carro, piso de cimento, portão; salão: cadeiras e espelhos; clínica: maca e recepção). NUNCA copie o mundo.py, as funções de cenário ou as câmeras de outro reel. Só peças soltas podem ser reaproveitadas, e só se existirem naquele lugar.
+3. Proibido, a não ser que a história se passe ali: mesinhas de café, clientes sentados em banquinho, balcão de madeira com almofadas, `sala3`, piso de parquet, vigas de madeira, luzinhas penduradas, sala com sofá e janela, toldo listrado.
+4. O cliente aparece onde o problema dele acontece (na beira da piscina verde, no carro parado, na academia), não sempre num sofá.
+5. Pelo menos 5 lugares ou estados diferentes por reel; hora, luz e estado do lugar mudam com a história (aberto/fechado, sujo/limpo, dia/noite). Câmeras novas em cada reel.
+6. Efeitos sonoros do lugar (porta de aço, água, ferramenta). Nada de som de lanchonete fora de lanchonete.
+7. TESTE antes de enviar ao PC: abra as provas sem ler os textos. Dá para dizer qual é o negócio e o que está acontecendo em cada quadro? Ponha lado a lado com os 2 últimos reels: parece o mesmo lugar? Se falhar em qualquer um, refaça o cenário; não envie.
+Referência desta regra: `media/2027-01-01/reel-3d-piscina-feriado/historia` (9 cenas, 7 cenários). Copie o MÉTODO, não o cenário.
+
 ## A linguagem do padrão (copiar sempre)
-- 30–43 s, vertical 1080x1920, 7–8 cenas com câmera em movimento e emendas entre cenários.
+- 30–43 s, vertical 1080x1920, 7–10 cenas com câmera em movimento e emendas entre cenários.
 - Protagonista dono de pequeno negócio, com nome, num cenário 3D caprichado do segmento. Segmento, personagem, cor da parede, dor e gancho mudam a cada reel. Personagens ilustrativos (dizer na legenda).
 - Relógio no topo que avança; balões de WhatsApp com hora e ✓✓; celular com lista de conversas; selos e placas que saltam.
 - Narração Charon, frases curtas; legenda palavra a palavra (y=1376: deixe essa faixa livre de texto); trilha e efeitos.
@@ -16,10 +27,10 @@ Motor: skill historias-em-codigo (LABS, github.com/paullabs, uso livre com créd
 briefing.md · roteiro.tsv · narracao.json · legenda.txt · status.json · **historia/** (abaixo) · no fim: reel.mp4 e capa.jpg
 
 historia/: roteiro.tsv (igual ao do pacote) · voz.mp3 (opcional; se faltar, usa ../voz/narracao.mp3) · plano.py · mundo.py · cena2d.py · som/cena.py
-Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia-26/historia` (Rose, boutique: o melhor ponto de partida, usa as bibliotecas) e `motor3d/exemplos/joel`.
+Exemplos para entender o código (não para copiar cenário, câmera ou poses; ver REGRA Nº 1): `media/2027-01-01/reel-3d-piscina-feriado/historia` e `motor3d/exemplos/joel`.
 
 ## Bibliotecas prontas (use antes de inventar)
-- `motor3d/comum/wavoo3d.py`: sala3 (loja por dentro), balcao, placa, pendente, lampadas, guirlanda, pinheiro, presente, balde, vaso, Buque/flores, caixa, cil, torno, tubo, malha, MAD (madeira), mtex (texturas), luz. Na história da Rose: roupa, manequim, bolsa, perfume, sacola, estante, fachada(noite, aberto).
+- `motor3d/comum/wavoo3d.py`: sala3 e balcao (já gastos: não usar, ver REGRA Nº 1), placa, pendente, lampadas, guirlanda, pinheiro, presente, balde, vaso, Buque/flores, caixa, cil, torno, tubo, malha, MAD (madeira), mtex (texturas), luz. Na história da Rose: roupa, manequim, bolsa, perfume, sacola, estante, fachada(noite, aberto).
 - `motor3d/comum/wavoo2d.py`: pessoa(...) e avental(cor) para personagens novos, balao/conversa, hora, lista (celular com conversas), fone, painel (cartão WavooAI), fecho (cena final), petalas, titulo, confete, exclama.
 
 ## Passo a passo
@@ -28,7 +39,7 @@ Exemplos completos para copiar e adaptar: `media/2026-12-25/reel-3d-boutique-dia
 2. Aperte a voz se passar de 41 s: `ffmpeg -i voz/narracao.mp3 -af "silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-40dB:stop_silence=0.34,atempo=1.08" historia/voz.mp3`.
 3. Push de historia/roteiro.tsv (e voz.mp3) → Action "Preparar voz do reel 3D" grava som/tempo.txt (quadro exato de cada palavra, 30 qps), tempo.json, legendas.tsv e voz.wav. ~2 min.
 4. Escreva plano.py (cenas com ~18 quadros de sobreposição e EMENDAS no meio dela; NQ do tempo.txt), mundo.py (uma função por cena), cena2d.py (uma função por cena) e som/cena.py, com todos os tempos tirados do tempo.txt: balão enviado na hora em que a frase é dita.
-5. PROVAS: `scripts/prova3d.sh media/…/historia "A:70 B:290 C:380" /tmp/p.jpg` (pelo menos 2 quadros por cena) e abra com Read. Compare com a referência. Corrija: texto cortado ou sobreposto, personagem tapado, objeto fora do quadro, parede da cor da roupa, cena vazia. Teste o som: `python3 motor3d/motor/som/som.py media/…/historia` (depois apague som/mix.wav).
+5. PROVAS: `scripts/prova3d.sh media/…/historia "A:70 B:290 C:380" /tmp/p.jpg` (pelo menos 2 quadros por cena) e abra com Read. Compare com a referência. Corrija: texto cortado ou sobreposto, cenário que não mostra a fala (REGRA Nº 1), personagem tapado, objeto fora do quadro, parede da cor da roupa, cena vazia. Teste o som: `python3 motor3d/motor/som/som.py media/…/historia` (depois apague som/mix.wav).
 6. RENDER NO PC (pasta D:\Source\reels-3d; não precisa de shell):
    a) `scripts/empacota_pc.sh media/…/historia /mnt/user-data/outputs/<slug>.zip` (~4 MB; acima de ~10 MB o envio ao PC expira).
    b) Confira com get_device_info se D:\Source\reels-3d está conectada; se não, peça com device_request_folder_access. Envie com device_commit_files para D:\Source\reels-3d\fila\<slug>.zip.

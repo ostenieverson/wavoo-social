@@ -15,6 +15,12 @@ class _XW:
     def amb(s,som,q0,q1,*a,**k): return s.X.amb(som,W(q0),W(q1),*a,**k)
 PANCADAS=((47,4,.3),(702,3,.3),(874,3,.3),(969,3,.3)); CAM=-13
 def efeitos(X):
+    # sons dos cenários desta história (quadros desta voz): passos até a porta, porta de aço, água e passarinho, celular vibrando
+    [X(passo(i),112+i*7,-20,.1) for i in range(5)]
+    for i in range(16): X(clique(.05,900,5000,.012,i),168+i*3,-19,.1)
+    X(baque(.6,58,5),221,-8); X(pancada(150,.7,.6,3),221,-20)
+    for a_,b_ in ((240,388),(582,742)): X.amb(norm(pf(branco(5.,7),250,1100)),a_,b_,-38)
+    for i in range(3): X(norm(pf(branco(.42,i+3),90,320)),382+i*26,-17)
     X=_XW(X)
     ping=lambda q,g=-12,p=.2: (X(tinido(1760,.35,q),q,g,p),X(tinido(2350,.4,q+1),q+3,g-1,p))   # mensagem do WhatsApp
     ping(4,-10); X(pop(300,900),30,-10); X(baque(.6,50,3),62,-7); X(pop(260,800),62,-9)
@@ -22,8 +28,7 @@ def efeitos(X):
     X(pop(260,900),226,-9,.3); ping(238,-14,.3)
     for i in range(6): X(clique(.05,2500,8000,.004,i),318+i*4,-23,.2)
     ping(344,-10,-.2); X(zunido(.25,700,2200,344),345,-19,.3)
-    X(passa(.6,.4,300,2000,.6,3),389,-15); [X(passo(i+3),395+i*7,-19,-.3+.08*i) for i in range(12)]
-    X.amb(norm(gente_(5.,14,4)),412,500,-24)
+    X(passa(.6,.4,300,2000,.6,3),389,-15)
     X(pop(420,1300),389,-10); X(baque(.45,56,3),465,-11); X(pop(520,1500),513,-10,.2)
     for i in range(6): X(clique(.05,2500,8000,.004,i+9),660+i*4,-23,.2)
     ping(670,-10,-.2); ping(690,-11,-.2); X(baque(.5,48,4),700,-12); X(passa(.8,.6,300,1800,.6,4),722,-20)
