@@ -1,0 +1,42 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2026-12-31/stories",
+ "slides": [
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "kicker": "Antes de fechar hoje",
+   "titulo": "Não deixa o celular da loja ==na gaveta.==",
+   "contato": "WhatsApp da loja",
+   "status_contato": "mensagem de ausência ligada",
+   "mensagens": [
+    {
+     "de": "cliente",
+     "texto": "Oi! Vocês abrem dia 2?",
+     "hora": "19:40"
+    },
+    {
+     "de": "empresa",
+     "texto": "Oi! Hoje já fechamos. Voltamos dia 2, às 9h. Me conta o que você precisa que eu te respondo assim que abrir 😉",
+     "hora": "19:40"
+    }
+   ],
+   "texto": "Liga a mensagem de ausência com o dia da volta e **leva o celular com você.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "fundo-reel.png",
+   "kicker": "Reel de hoje",
+   "titulo": "“Dá sim!” ==Três dias depois.==",
+   "texto": "Quando o Beto respondeu, a Júlia já treinava na academia da outra rua.\n**Segue o perfil: todo dia tem história de quem vende no WhatsApp.**"
+  },
+  {
+   "layout": "frase",
+   "tema": "escuro",
+   "kicker": "Opinião de 31/12",
+   "titulo": "Hoje à noite, o WhatsApp da loja ==pode esperar.==",
+   "texto": "A mensagem de ausência segura as pontas. Dia 2 você responde por ordem de chegada.\n**Feliz 2027 pra quem já respondeu cliente até na fila do mercado. 🥂**"
+  }
+ ]
+}
