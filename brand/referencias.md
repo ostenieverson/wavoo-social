@@ -134,7 +134,7 @@ Formatos novos (detalhe na tabela acima):
 
 Plano de quinta 17/12 a quarta 23/12 (até a próxima pesquisa):
 - Qui 17/12 — já publicado: laboratório CORRIDA DE PLACAR (trial reel). Aguardando números.
-- Sex 18/12 11h30 — CARROSSEL CONVERTER: ENTÃO x AGORA (formato 5), último slide "2027 começa organizado: plano Free".
+- Sex 18/12 11h30 — CARROSSEL CONVERTER: ENTÃO x AGORA (formato 5), último slide "2027 começa organizado: escolha seu plano" (o plano Free acabou em 31/12/2026).
 - Sáb 19/12 18h30 — REEL DE HISTÓRIA: MINI-FILME (render_filme.py com voz) da véspera de Natal (última encomenda às 23h, horários avançando).
 - Dom 20/12 — stories.
 - Seg 21/12 11h30 — CARROSSEL ATRAIR: AFASTA x ATRAI EM LIVRO ABERTO (formato 3). CTA salvar.

@@ -1,7 +1,7 @@
 # Estratégia Instagram — @wavoo.ai
 
 ## Objetivo
-1. Atrair leads de PMEs que vendem pelo WhatsApp e levá-los ao plano Free.
+1. Atrair leads de PMEs que vendem pelo WhatsApp e levá-los a contratar um plano (Grow, Scale ou Elite). Não existe mais plano gratuito (31/12/2026).
 2. Construir comunidade em torno do ecossistema (clientes, parceiros/indicadores, agências, fundadores).
 
 ## O que o algoritmo premia (Mosseri, 2025–2026)
@@ -27,7 +27,7 @@ Regra desde 25/12/2026 (Osteni): 1 reel 3D por dia (padrão Seu Joel, brand/reel
 - PROVAR (20%): o produto funcionando. Tela do Kanban, cadência de retomada, Nexus IA sugerindo resposta, inbox com 12 canais. Só o que existe.
 - SUPORTE (15%): como fazer no WavooAI, boas práticas, templates de mensagem.
 - COMUNIDADE (15%): bastidores do time, perguntas para a audiência, destaques de parceiros, "o que vocês querem que a gente construa?", ponte com o perfil @ostenisilva.
-- CONVERTER (10%): Free para sempre, comparação de planos, programa de indicação, implantação assistida.
+- CONVERTER (10%): garantia de 15 dias, comparação de planos, programa de indicação, implantação assistida.
 
 ## Formatos
 - Carrossel 1080x1350, 6–9 slides: capa com gancho → problema → virada → passos/lista → prova/produto → CTA. Último slide pede envio ou palavra-chave.
@@ -122,7 +122,7 @@ Inspiração de FORMATO (não de assunto): @lemoncaps.br, reel de 13/11/2026 —
 ## Legendas
 - Primeira linha = gancho (aparece antes do "mais", ~125 caracteres).
 - Corpo curto, parágrafos de 1–2 linhas, emojis com moderação.
-- CTA único: "Comenta WAVOO que eu te mando o acesso" / "Manda pra quem ainda controla venda no caderninho" / "Link na bio: plano Free para sempre".
+- CTA único: "Comenta WAVOO que eu te mando o acesso" / "Manda pra quem ainda controla venda no caderninho" / "Link na bio: escolha seu plano, com 15 dias de garantia".
 - 3–5 hashtags de nicho no fim (#atendimentowhatsapp #crm #vendaspelowhatsapp #pequenasempresas #automacao). Nunca 30.
 
 ## Isca digital (desde 13/11/2026)
