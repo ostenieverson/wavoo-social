@@ -1,0 +1,10 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Português do Brasil, voz masculina próxima e confiante, falando com o dono de um pequeno negócio num vídeo de vendas curto. Energia alta, ritmo rápido, entonação variada, nada de locutor de propaganda. Pronúncia da marca: 'Uavú' tem A bem aberto na primeira sílaba (UÁ, como em 'água'), nunca 'uêi'; depois diga 'êi ái', as letras A e I em inglês. Tudo junto, sem pausa: 'Uavú-êi-ái'.",
+ "falas": [
+  {"arquivo": "voz/fala8.mp3", "texto": "Uavú êi-ái. Toda conversa é uma venda. Escolha seu plano, e coloque sua equipe no comando!"},
+  {"arquivo": "voz/fala3.mp3", "texto": "Com o Uavú êi-ái, todas as conversas chegam em uma única tela."},
+  {"arquivo": "voz/fala7.mp3", "texto": "Você acompanha a operação inteira, em tempo real."}
+ ]
+}
