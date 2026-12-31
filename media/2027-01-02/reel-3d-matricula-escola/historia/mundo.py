@@ -79,7 +79,7 @@ def F(): sala(True)
 # ------------------------------------------------------------ C : cozinha da Patrícia, em casa
 def C():
     mundo('ceu4_dia',amb='#FFE0C8',forca=1.1,chao='#E8D0B8'); sol((.5,.55,-.65),3.2,'#FFE8C8',2.)
-    ret_('piso',-5,5,-7,4,0,mtex('lajC','mosaico',(.4,.4),fb=.1,rug=.45,esp=.4,tinta='#E8D8C4',cor_mul=1.05))
+    ret_('piso',-5,5,-7,4,0,mtex('lajC','xadrez',(.6,.6),fb=.05,rug=.4,esp=.45,tinta='#F2DCC0',cor_mul=1.15))
     az=liso('azuC','#D2ECEA',.4,.5); pa=liso('parC','#FFF1DE',.85,.1)
     caixa('pfa',(10,.2,1.6),(0,4.1,2.9),pa,bis=0); caixa('pl',(.2,11,3.7),(4.4,-1.4,1.85),pa,bis=0); caixa('pl',(.2,11,3.7),(-4.4,-1.4,1.85),pa,bis=0)
     for i in range(40):
@@ -122,9 +122,9 @@ def recepcao(natal=False,noite=False):
     for i in range(9): c=('#FFF07A','#FFB8C8','#B8E8FF','#C8F0B0')[i%4]; caixa('rec',(.24,.012,.22),(-3.3+(i%3)*.52+r.uniform(-.06,.06),3.94,2.05-(i//3)*.30+r.uniform(-.04,.04)),liso('rec'+c,c,.8),(0,r.uniform(-.15,.15),0),bis=.004)
     estante(2.95,3.72,1.3,1.75,'#FFFFFF',5)
     # balcão da recepção branco com faixa amarela, computador e globo
-    caixa('bc',(2.8,.62,1.0),(0,1.30,.50),liso('bcB','#FFFFFF',.4,.5),bis=.04); caixa('bcf',(2.8,.04,.16),(0,.97,.78),liso('bcF',AMA,.4,.5),bis=.02); caixa('bct',(2.95,.78,.06),(0,1.30,1.03),liso('bcT','#E8ECF2',.3,.6),bis=.03)
-    caixa('mon',(.62,.04,.40),(-.55,1.50,1.36),liso('monP','#1B2230',.3,.5),(.0,0,.25),bis=.02); caixa('monT',(.56,.01,.34),(-.56,1.475,1.36),mat('monT','#BFD8FF',emi=.6 if not noite else 0.),(.0,0,.25),bis=.01); cil('mpe',.03,.25,(-.53,1.56,1.15),liso('monP','#1B2230'),n=12)
-    V0,F0=ico(3); malha('glb',V0*.15+np.array([.85,1.35,1.30]),F0,liso('glbA','#4AA8E8',.4,.6),liso=True); tubo('glbE',[(.72,1.35,1.10),(.72,1.35,1.30),(.85,1.35,1.46)],.012,ouro(),8); cil('glbB',.09,.04,(.85,1.35,1.08),ouro(),n=20)
+    caixa('bc',(2.8,.62,.80),(0,1.30,.40),liso('bcB','#FFFFFF',.4,.5),bis=.04); caixa('bcf',(2.8,.04,.14),(0,.97,.62),liso('bcF',AMA,.4,.5),bis=.02); caixa('bct',(2.95,.78,.06),(0,1.30,.83),liso('bcT','#E8ECF2',.3,.6),bis=.03)
+    caixa('mon',(.62,.04,.40),(-1.05,1.50,1.16),liso('monP','#1B2230',.3,.5),(.0,0,.25),bis=.02); caixa('monT',(.56,.01,.34),(-1.06,1.475,1.16),mat('monT','#BFD8FF',emi=.6 if not noite else 0.),(.0,0,.25),bis=.01); cil('mpe',.03,.25,(-1.03,1.56,.95),liso('monP','#1B2230'),n=12)
+    V0,F0=ico(3); malha('glb',V0*.15+np.array([1.05,1.35,1.10]),F0,liso('glbA','#4AA8E8',.4,.6),liso=True); tubo('glbE',[(.92,1.35,.90),(.92,1.35,1.10),(1.05,1.35,1.26)],.012,ouro(),8); cil('glbB',.09,.04,(1.05,1.35,.88),ouro(),n=20)
     # cadeiras de espera laranja do lado esquerdo
     for i in range(3):
         x=-3.6+i*.62; m=liso('cesp','#F08A24',.4,.5); caixa('cs',(.52,.48,.05),(x,.2,.46),m,bis=.03); caixa('cc',(.52,.05,.46),(x,.42,.72),m,(-.12,0,0),bis=.03)
@@ -134,7 +134,7 @@ def recepcao(natal=False,noite=False):
     if noite: luz((2.35,2.3,1.2),60,'#FFD08A',.3,True)
 def D(): recepcao(True)
 def E():   # noite de Natal, escola fechada: só o pinheiro e o celular da recepção acesos
-    recepcao(True,True); v=vazio('cel',(.10,1.10,1.065)); v.rotation_euler=(0,0,-.15); caixa('cel',(.30,.56,.035),(0,0,0),liso('celP','#10141E',.3),pai=v,bis=.03); caixa('celT',(.26,.50,.01),(0,0,.022),mat('celT','#8AF0B8',emi=2.4),pai=v,bis=.004); luz((.10,1.0,1.45),14,'#8AF0B8',.12,True)
+    recepcao(True,True); v=vazio('cel',(.10,1.10,.865)); v.rotation_euler=(0,0,-.15); caixa('cel',(.30,.56,.035),(0,0,0),liso('celP','#10141E',.3),pai=v,bis=.03); caixa('celT',(.26,.50,.01),(0,0,.022),mat('celT','#8AF0B8',emi=2.4),pai=v,bis=.004); luz((.10,1.0,1.25),14,'#8AF0B8',.12,True)
 def H(): recepcao(False)
 # ------------------------------------------------------------ A, I : fachada da escola, de dia, faixa de matrículas
 def fachada(festa=False):

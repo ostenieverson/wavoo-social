@@ -1588,6 +1588,22 @@
    "postiz_id": "cmyc6mchl000r1m874lcj2qwi",
    "render3d": "PC 58 min (v2, cenários novos)",
    "render": "v2 (cenários novos), 58 min no PC"
+  },
+  {
+   "data": "2027-01-02",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "escola de idiomas",
+   "tipo_gancho": "frase polêmica/opinião",
+   "pilar": "ATRAIR",
+   "tema": "Patrícia pergunta em dezembro o valor da matrícula do Pedro na escola de inglês da Dona Sônia; 'vou ver com meu marido'; a conversa desce na lista no Natal, ninguém pergunta de novo e em fevereiro o Pedro começa em outra escola; virada: Kanban do WavooAI (card com etapa, valor e responsável)",
+   "gancho": "Matrícula não se perde em janeiro. Se perde numa conversa de dezembro.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2027-01-02/reel-3d-matricula-escola",
+   "horario": "18:30",
+   "status": "renderizando no PC",
+   "render3d": "PC (sonia-escola)"
   }
  ]
 }

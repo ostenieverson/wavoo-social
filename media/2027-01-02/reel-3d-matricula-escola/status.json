@@ -1,8 +1,11 @@
 {
- "status": "preparando",
+ "status": "renderizando no PC",
  "publicar": "2027-01-02T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "escola de idiomas",
  "slug": "matricula-escola",
- "slug_pc": "sonia-escola"
+ "slug_pc": "sonia-escola",
+ "render3d": "enviado ao PC",
+ "obs": "Voz Charon 40,5 s (sem aperto). Cenários e câmeras novos (escola, sala, cozinha, recepção dez/Natal/jan, outra escola). Recurso: Kanban (card com etapa, valor, responsável). Provas conferidas em 31/12 ~20:35. Zip sonia-escola.zip (3,4 MB) na fila do PC às 20:33.",
+ "enviado_pc": "2026-12-31T20:33:00-03:00"
 }
