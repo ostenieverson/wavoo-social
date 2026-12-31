@@ -1531,6 +1531,45 @@
    "cta": "seguir",
    "horario": "20:00",
    "postiz_id": "cmy9yzm4n00061m87x7930hb3"
+  },
+  {
+   "data": "2026-12-31",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-31/stories",
+   "tema": "Dica com chat: levar o celular da loja no recesso e ligar a mensagem de ausência com o dia da volta (ponte com o reel da academia)",
+   "gancho": "Não deixa o celular da loja na gaveta.",
+   "cta": null,
+   "horario": "17:00",
+   "postiz_id": "cmybu6hd9000d1m87efs0mhz1"
+  },
+  {
+   "data": "2026-12-31",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-31/stories",
+   "tema": "Repost do reel do Seu Beto (academia)",
+   "gancho": "\"Dá sim!\" Três dias depois.",
+   "cta": "seguir",
+   "horario": "19:30",
+   "postiz_id": "cmybu6hdp000e1m878w2l9tw8"
+  },
+  {
+   "data": "2026-12-31",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2026-12-31/stories",
+   "tema": "Opinião de virada: hoje à noite o WhatsApp da loja pode esperar; feliz 2027",
+   "gancho": "Hoje à noite, o WhatsApp da loja pode esperar.",
+   "cta": null,
+   "horario": "21:30",
+   "postiz_id": "cmybu6he6000f1m87k1x50kvz"
   }
  ]
 }
