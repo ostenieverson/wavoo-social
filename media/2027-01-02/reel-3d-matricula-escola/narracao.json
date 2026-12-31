@@ -1,0 +1,11 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "instrucoes": "Narre como o narrador de um curta de animação brasileiro, voz masculina próxima e bem-humorada, falando com o dono de um pequeno negócio. Abra com uma frase de opinião firme e provocadora. Ritmo animado, pausas curtas, a pergunta da Patrícia simpática, o 'vou ver com meu marido' educado e vago, 'desce, desce, desce' acelerando como quem rola a tela, 'ninguém disse não' em tom de constatação, leve suspense em 'em outra escola', virada confiante e calorosa no final. Nada de locutor de propaganda.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Matrícula não se perde em janeiro. Se perde numa conversa de dezembro. A Dona Sônia tem uma escola de inglês. A Patrícia pergunta: \"Quanto é a matrícula do Pedro?\" A Sônia manda o valor. \"Vou ver com meu marido.\" Aí chega o Natal, e a conversa desce, desce, desce. Ninguém perguntou de novo. Em fevereiro, o Pedro começa as aulas. Em outra escola. No WavooAI, cada conversa vira um card no Kanban, com etapa, valor e responsável. A Patrícia fica em \"decidindo\". A Sônia vê quem espera retorno. Ninguém some do quadro. Segue o WavooAI"
+  }
+ ]
+}
