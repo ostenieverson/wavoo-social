@@ -1,0 +1,77 @@
+{
+ "img01.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 11
+ },
+ "img02.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 13
+ },
+ "img03.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 10
+ },
+ "img04.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 13
+ },
+ "img05.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 10
+ },
+ "img06.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 10
+ },
+ "img07.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 9
+ },
+ "img08.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 9
+ },
+ "img09.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 9
+ },
+ "img10.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 10
+ },
+ "img11.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 10
+ },
+ "img12.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 11
+ },
+ "img13.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 10
+ },
+ "img14.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 12
+ },
+ "img15.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 9
+ }
+}
