@@ -77,7 +77,7 @@ def _C():
     c2=Ator2('cli2',PL([(354,(1.05,2.38,.0))]),PD({354:dict(E=(-.28,.52,-.25),D=(.28,.52,-.25),ag=.48,r=0),470:dict(cab=-6),530:dict(cab=4)}),PL([(354,'sorri'),(475,'feliz')]),P(354),P(580),U=.60,sem=5,pes='sentado',sombra=0)
     return t,c1,c2
 def C(Q,q):
-    pinta(Q,q,list(_C())); hora2(Q,q,P(382),O(410),'01/01 · 10:03'); hora2(Q,q,O(410),P(470),'02/01 · 08:10')
+    pinta(Q,q,list(_C())); hora2(Q,q,P(382),P(470),'02/01 · 08:10')
     if O(330)<=q<P(575):
         a=min(1,(P(575)-q)/4)
         def g(c):
@@ -123,7 +123,7 @@ def _G():
     K={911:dict(E=(-.42,.9),D=(.42,.9),r=8),930:dict(D=(.72,.15,.48),fr=-3,cab=-6,ramp=4),960:dict(D=(.40,.50,-.05),cab=5),988:dict(D=(.70,.15,.50),cab=-5,ramp=4),1010:dict(E=(-.62,.2,.32),D=(.62,.2,.32),cab=4),1036:dict(cab=-4)}
     return Ator2('valdir',PL([(877,(-.10,1.86)),(1058,(-.10,1.86))]),rm(K,mG),rc([(887,'calmo'),(906,'esperto'),(940,'sorri'),(986,'feliz')],sG),P(877),P(1058),U=.62,sem=9,olhar=rc([(887,None),(910,(.2,-.6,2.3)),(984,None)],sG))
 def G(Q,q):
-    pinta(Q,q,[_G()]); painel(Q,q,O(806),P(1052),'Caixa de entrada',[(882,'Carla','WhatsApp · 01/01, 10:02','#8450C8','Fora do horário','Respondida'),(921,'Marcos','Direct · 01/01, 15:40','#2E9E6E','Responsável','Renato')],'Fluxo automático no feriado',y=140)
+    pinta(Q,q,[_G()]); painel(Q,q,O(806),P(1052),'Caixa de entrada',[(866,'Carla','WhatsApp · 01/01, 10:02','#8450C8','Fora do horário','Respondida'),(946,'Marcos','Direct · 01/01, 15:40','#2E9E6E','Responsável','Renato')],'Fluxo automático no feriado',y=140)
 # ------------------------------------------------------------ H : fachada de dia e a frase-tese
 mH=plano.mH; sH=M(1012,1204,1040,1196)
 @uma

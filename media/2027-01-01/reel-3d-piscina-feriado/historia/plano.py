@@ -1,14 +1,16 @@
-# plano.py : "Mensagem na gaveta" (academia). 8 cenas, 30 quadros por segundo
-# Câmeras e poses da ótica (29/12), que vieram do pet shop, da confeitaria, do salão, da Rose e do Seu Joel.
-# PET leva um quadro do pet shop para o da voz da ótica; OT leva esse para a voz da oficina (_OT) e dela para esta voz (_VA) (âncoras = início das frases em som/tempo.txt)
+# plano.py : "A piscina verde da Carla" (loja de piscinas). 8 cenas, 30 quadros por segundo
+# Câmeras e poses da academia (31/12) e da ótica (29/12), que vieram do pet shop, da confeitaria, do salão, da Rose e do Seu Joel.
+# PET leva um quadro do pet shop para o da voz da ótica; OT leva esse para a voz da oficina (_OT) e dela para a voz da academia (_VA) e dela para esta voz (_NV) (âncoras = início das frases em som/tempo.txt)
 import json, os
 H = os.path.dirname(os.path.abspath(__file__))
-NQ = 1154
+NQ = 1178
 import numpy as _np0
 _PA=((0,0),(108,111),(151,138),(222,202),(298,259),(382,321),(456,425),(505,482),(587,535),(640,580),(694,688),(725,702),(812,735),(853,770),(901,800),(996,874),(1064,944),(1090,969),(1132,1031),(1197,1096))
 _OT=((0,0),(111,169),(138,202),(202,263),(259,322),(321,373),(388,435),(432,508),(485,548),(535,600),(580,643),(688,727),(735,787),(770,829),(800,865),(856,924),(944,1050),(969,1082),(1031,1131),(1096,1208))
 _VA=((0, 0), (169, 150), (202, 187), (263, 239), (322, 291), (373, 355), (435, 432), (508, 483), (548, 537), (600, 588), (643, 621), (727, 697), (787, 754), (829, 789), (865, 844), (1050, 988), (1082, 1049), (1131, 1088), (1208, 1154))
-def OT(q): return int(round(float(_np0.interp(float(_np0.interp(q,[a for a,b in _OT],[b for a,b in _OT])),[a for a,b in _VA],[b for a,b in _VA]))))
+_NV=((0,0),(150,120),(187,164),(239,245),(291,306),(355,392),(432,454),(483,511),(537,542),(588,588),(621,620),(697,695),(754,742),(789,781),(844,805),(988,1008),(1049,1069),(1088,1105),(1154,1178))
+def _i(q,T): return float(_np0.interp(q,[a for a,b in T],[b for a,b in T]))
+def OT(q): return int(round(_i(_i(_i(q,_OT),_VA),_NV)))
 def PET0(q): return float(_np0.interp(q,[a for a,b in _PA],[b for a,b in _PA]))
 def PET(q): return OT(PET0(q))
 try: BOCA = json.load(open(H + '/som/tempo.json'))['boca'] or [0] * NQ

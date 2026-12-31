@@ -1570,6 +1570,21 @@
    "cta": null,
    "horario": "21:30",
    "postiz_id": "cmybu6he6000f1m87k1x50kvz"
+  },
+  {
+   "data": "2027-01-01",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "loja de piscinas",
+   "tipo_gancho": "pergunta direta",
+   "pilar": "ATRAIR",
+   "tema": "Carla acorda no dia 1º com a piscina verde e manda mensagem pra loja do Seu Renato; loja fechada no feriado e WhatsApp mudo, sem aviso; Renato só vê no dia 2; a loja do outro bairro respondeu na hora (mensagem automática) e a Carla comprou lá; virada: fluxo automático do WavooAI responde fora do horário e deixa a conversa na caixa com responsável",
+   "gancho": "Sua loja fecha no feriado. E o seu WhatsApp?",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2027-01-01/reel-3d-piscina-feriado",
+   "horario": "18:30",
+   "status": "renderizando no PC"
   }
  ]
 }

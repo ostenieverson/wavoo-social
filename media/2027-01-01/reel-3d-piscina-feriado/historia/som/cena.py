@@ -1,12 +1,14 @@
 # trilha e efeitos: 112,5 BPM (16 quadros por batida). Alegre de manhã, corre no recado, tensa no 'tarde demais' e na academia da outra rua, volta alegre na virada
-# Base: som da ótica (29/12), que veio do pet shop e da confeitaria. W leva confeitaria -> pet shop -> ótica -> esta voz (âncoras = início das frases em som/tempo.txt)
+# Base: som da ótica (29/12), que veio do pet shop e da confeitaria. W leva confeitaria -> pet shop -> ótica -> oficina -> academia -> esta voz (âncoras = início das frases em som/tempo.txt)
 from sons import *
 import numpy as _np
 _ANC=((0,0),(108,108),(189,151),(270,222),(342,298),(412,382),(507,456),(570,505),(639,587),(711,694),(824,725),(865,812),(985,901),(1080,1064),(1167,1132),(1227,1197))
 _PA=((0,0),(108,111),(151,138),(222,202),(298,259),(382,321),(456,425),(505,482),(587,535),(640,580),(694,688),(725,702),(812,735),(853,770),(901,800),(996,874),(1064,944),(1090,969),(1132,1031),(1197,1096))
 _OT=((0,0),(111,169),(138,202),(202,263),(259,322),(321,373),(388,435),(432,508),(485,548),(535,600),(580,643),(688,727),(735,787),(770,829),(800,865),(856,924),(944,1050),(969,1082),(1031,1131),(1096,1208))
 _VA=((0, 0), (169, 150), (202, 187), (263, 239), (322, 291), (373, 355), (435, 432), (508, 483), (548, 537), (600, 588), (643, 621), (727, 697), (787, 754), (829, 789), (865, 844), (1050, 988), (1082, 1049), (1131, 1088), (1208, 1154))
-def W(q): return int(round(float(_np.interp(float(_np.interp(float(_np.interp(float(_np.interp(q,[a for a,b in _ANC],[b for a,b in _ANC])),[a for a,b in _PA],[b for a,b in _PA])),[a for a,b in _OT],[b for a,b in _OT])),[a for a,b in _VA],[b for a,b in _VA]))))
+_NV=((0,0),(150,120),(187,164),(239,245),(291,306),(355,392),(432,454),(483,511),(537,542),(588,588),(621,620),(697,695),(754,742),(789,781),(844,805),(988,1008),(1049,1069),(1088,1105),(1154,1178))
+def _i(q,T): return float(_np.interp(q,[a for a,b in T],[b for a,b in T]))
+def W(q): return int(round(_i(_i(_i(_i(_i(q,_ANC),_PA),_OT),_VA),_NV)))
 class _XW:
     def __init__(s,X): s.X=X
     def __call__(s,som,q,*a,**k): return s.X(som,W(q),*a,**k)

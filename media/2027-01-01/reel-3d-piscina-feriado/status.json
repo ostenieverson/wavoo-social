@@ -1,8 +1,11 @@
 {
- "status": "preparando",
+ "status": "renderizando no PC",
  "publicar": "2027-01-01T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "loja de piscinas",
  "slug": "piscina-feriado",
- "slug_pc": "renato-piscinas"
+ "slug_pc": "renato-piscinas",
+ "render3d": "renderizando no PC",
+ "enviado_pc": "2026-12-31T14:35:00-03:00",
+ "obs": "Voz Charon 38,5 s (sem aperto). Câmeras e poses da academia (31/12) levadas aos tempos desta voz por plano._NV. Recurso: fluxo automático fora do horário + caixa de entrada com responsável. Zip renato-piscinas.zip (3,1 MB) na fila do PC às 14:35."
 }
