@@ -1,1 +1,12 @@
-[{"arquivo":"capa.png","prompt":"Fotografia editorial realista: dona de um pequeno salão e loja de bairro brasileira, vista de costas em três quartos, sentada a uma mesa de madeira clara, segurando um celular com a tela totalmente desfocada em uma mão enquanto a outra repousa sobre uma caixa de fichas de clientes em cartões de papel lisos e em branco, algumas fichas separadas em dois montinhos sobre a mesa, sugerindo a retomada de contato com clientes antigos. Ao fundo, desfocado, o interior aconchegante do pequeno negócio vazio no começo da manhã, com a porta de vidro aberta. Celular, mãos e fichas no centro da imagem, bastante respiro nas bordas, luz natural suave, profundidade de campo rasa.","formato":"paisagem"}]
+[
+ {
+  "arquivo": "capa.png",
+  "prompt": "Fotografia editorial realista: dona de um pequeno salão e loja de bairro brasileira, vista de costas em três quartos, sentada a uma mesa de madeira clara, segurando um celular com a tela totalmente desfocada em uma mão enquanto a outra repousa sobre uma caixa de fichas de clientes em cartões de papel lisos e em branco, algumas fichas separadas em dois montinhos sobre a mesa, sugerindo a retomada de contato com clientes antigos. Ao fundo, desfocado, o interior aconchegante do pequeno negócio vazio no começo da manhã, com a porta de vidro aberta. Celular, mãos e fichas no centro da imagem, bastante respiro nas bordas, luz natural suave, profundidade de campo rasa.",
+  "formato": "paisagem"
+ },
+ {
+  "arquivo": "capa2.png",
+  "formato": "paisagem",
+  "prompt": "Fotografia editorial realista, plano médio aberto, composição simétrica com o assunto exatamente no centro horizontal e vertical do quadro: dona de um pequeno salão de bairro brasileiro, vista totalmente de costas, sentada a uma mesa de madeira clara no centro da imagem, erguendo um celular visto por cima do ombro, com a tela desfocada e sem conteúdo; ao lado dela, sobre a mesa, uma caixa com fichas de clientes em cartões lisos em branco e alguns cartões separados. Ao fundo, desfocadas, cadeiras de atendimento vazias e a porta de vidro aberta com luz da manhã, sugerindo clientes que deixaram de vir. Muito espaço vazio à esquerda, à direita, acima e abaixo da pessoa, luz natural suave, profundidade de campo rasa."
+ }
+]
