@@ -1604,6 +1604,59 @@
    "horario": "18:30",
    "status": "renderizando no PC",
    "render3d": "PC (sonia-escola)"
+  },
+  {
+   "data": "2027-01-01",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "carrossel-ia",
+   "pilar": "CONVERTER",
+   "segmento": "costureira (MEI)",
+   "tema": "O QUE MUDA PRA VOCÊ (formato 5 da pesquisa 31/12): teto do MEI de R$ 81 mil para R$ 110 mil em 2027 (LC 238/2026, conferido em contabeis.com.br e esimplesauditoria.com); conta de R$ 29 mil a mais = umas 16 vendas de R$ 150 por mês; quem responde? Prova: caixa de entrada compartilhada, Grow, garantia 15 dias. Home não lida nesta execução (acesso pediu permissão); produto.md de 31/12 mantido",
+   "gancho": "O MEI pode vender mais. Você dá conta?",
+   "cta": "salvar",
+   "pasta": "media/2027-01-01/carrossel-teto-mei",
+   "horario": "12:00",
+   "postiz_id": "cmycu1vcn000u1m87bvnlolq9"
+  },
+  {
+   "data": "2027-01-01",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "tema": "Opinião de 1º de janeiro: meta é todo cliente ter resposta",
+   "gancho": "Meta: em 2027, todo cliente tem resposta.",
+   "cta": null,
+   "pasta": "media/2027-01-01/stories",
+   "horario": "10:00",
+   "postiz_id": "cmycu1vda000v1m87khjit56i"
+  },
+  {
+   "data": "2027-01-01",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do carrossel do teto do MEI",
+   "gancho": "O teto do MEI subiu. E o seu tempo?",
+   "cta": null,
+   "pasta": "media/2027-01-01/stories",
+   "horario": "13:00",
+   "postiz_id": "cmycu1vdt000w1m872z76ckn7"
+  },
+  {
+   "data": "2027-01-01",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "tema": "Repost do reel do Seu Renato (piscinas)",
+   "gancho": "A piscina ficou verde. A loja ficou muda.",
+   "cta": "seguir",
+   "pasta": "media/2027-01-01/stories",
+   "horario": "20:00",
+   "postiz_id": "cmycu1vec000x1m87ymu0oa1y"
   }
  ]
 }
