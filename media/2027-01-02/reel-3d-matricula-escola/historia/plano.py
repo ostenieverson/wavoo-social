@@ -39,7 +39,7 @@ CLIPES = dict(
     # I fachada, fecho: "Ninguém some do quadro. Segue o @wavoo.ai"
     I=dict(q=(1098, 1238), sol=DIA, fo=[(1098, 5.0), (1238, 6.2)], ab=5.,
            cam=[E(1098, (1.6, -4.0, 1.10), (.2, 1.6, 2.40), 1010), E(1238, (.3, -5.0, 1.50), (.25, 1.6, 2.85), 1010)]))
-EMENDAS = [('A', 'B', 152, (1, 0), 'poste'), ('B', 'C', 228, (-1, 0), 'coluna'), ('C', 'D', 328, (1, 0), 'viga'), ('D', 'E', 440, (-1, 0), 'coluna'),
-           ('E', 'F', 562, (1, 0), 'viga'), ('F', 'G', 620, (-1, 0), 'tronco'), ('G', 'H', 752, (1, 0), 'poste'), ('H', 'I', 1108, (-1, 0), 'coluna')]
+EMENDAS = [('A', 'B', 152, (1, 0), 'poste'), ('B', 'C', 228, (-1, 0), 'coluna'), ('C', 'D', 328, (1, 0), 'cortina'), ('D', 'E', 440, (-1, 0), 'coluna'),
+           ('E', 'F', 562, (1, 0), 'cortina'), ('F', 'G', 620, (-1, 0), 'tronco'), ('G', 'H', 752, (1, 0), 'poste'), ('H', 'I', 1108, (-1, 0), 'coluna')]
 import camera as _CM
 _CM.liga_emendas(CLIPES, EMENDAS)
