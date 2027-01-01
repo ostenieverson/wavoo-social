@@ -1,11 +1,12 @@
 {
- "status": "renderizando no PC",
+ "status": "rascunho no Postiz",
  "publicar": "2027-01-02T18:30:00-03:00",
  "cta": "seguir",
  "segmento": "escola de idiomas",
  "slug": "matricula-escola",
  "slug_pc": "sonia-escola",
- "render3d": "reenviado ao PC (só montagem)",
- "obs": "Voz Charon 40,5 s (sem aperto). Cenários e câmeras novos (escola, sala, cozinha, recepção dez/Natal/jan, outra escola). Recurso: Kanban (card com etapa, valor, responsável). Provas conferidas em 31/12 ~20:35. Zip sonia-escola.zip (3,4 MB) na fila do PC às 20:33. Na fila atrás da renato-piscinas-v3 (em render desde ~20:30); previsão de PRONTO perto de 22:30. 01/01 08:15: render do PC deu ERRO na montagem (22:43 de 31/12): a emenda 'viga' só tem passe vertical e foi usada na horizontal (C-D e E-F). Trocadas por 'cortina' (mesma direção, câmeras iguais); as 9 cenas já estavam prontas no PC. Zip sonia-escola.zip reenviado à fila às 08:15.",
- "enviado_pc": "2026-12-31T20:33:00-03:00"
+ "render3d": "pronto",
+ "obs": "Voz Charon 40,5 s (sem aperto). Cenários e câmeras novos (escola, sala, cozinha, recepção dez/Natal/jan, outra escola). Recurso: Kanban (card com etapa, valor, responsável). Provas conferidas em 31/12 ~20:35. Zip sonia-escola.zip (3,4 MB) na fila do PC às 20:33. Na fila atrás da renato-piscinas-v3 (em render desde ~20:30); previsão de PRONTO perto de 22:30. 01/01 08:15: render do PC deu ERRO na montagem (22:43 de 31/12): a emenda 'viga' só tem passe vertical e foi usada na horizontal (C-D e E-F). Trocadas por 'cortina' (mesma direção, câmeras iguais); as 9 cenas já estavam prontas no PC. Zip sonia-escola.zip reenviado à fila às 08:15. Montagem PRONTA no PC às 08:23 (6 min; cenas de 31/12 levaram ~66 min), 41,3 s; conferido às 08:25 (emendas com cortina ok, letreiro e Kanban inteiros). Rascunho cmycwo2hx000y1m877sb0lp2m para 02/01 18:30, Happy Days 10/100, made_with_ai.",
+ "enviado_pc": "2026-12-31T20:33:00-03:00",
+ "postiz_id": "cmycwo2hx000y1m877sb0lp2m"
 }

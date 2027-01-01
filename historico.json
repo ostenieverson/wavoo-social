@@ -1602,8 +1602,10 @@
    "cta": "seguir",
    "pasta": "media/2027-01-02/reel-3d-matricula-escola",
    "horario": "18:30",
-   "status": "renderizando no PC",
-   "render3d": "PC (sonia-escola)"
+   "status": "rascunho no Postiz",
+   "render3d": "PC (sonia-escola), cenas ~66 min + montagem refeita 6 min em 01/01",
+   "postiz_id": "cmycwo2hx000y1m877sb0lp2m",
+   "duracao_s": 41.3
   },
   {
    "data": "2027-01-01",
