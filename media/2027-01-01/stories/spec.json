@@ -1,0 +1,28 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2027-01-01/stories",
+ "slides": [
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Opinião de 1º de janeiro",
+   "titulo": "Meta: em 2027, ==todo cliente tem resposta.==",
+   "texto": "Nem que a resposta seja “vi sua mensagem, amanhã cedo te falo”.\n**Feliz ano novo pra quem vende conversando. 🥂**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "../carrossel-teto-mei/img03.png",
+   "kicker": "Novo no feed",
+   "titulo": "O teto do MEI subiu. ==E o seu tempo?==",
+   "texto": "R$ 110 mil por ano, valendo desde hoje. Fiz a conta de **quantas vendas a mais isso dá por mês.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "fundo-reel.png",
+   "kicker": "Reel de hoje",
+   "titulo": "A piscina ficou verde. ==A loja ficou muda.==",
+   "texto": "Bastava um aviso automático.\n**Segue o perfil: aqui você aprende a responder até de porta fechada.**"
+  }
+ ]
+}

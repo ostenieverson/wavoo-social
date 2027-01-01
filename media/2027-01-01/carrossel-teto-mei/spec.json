@@ -1,0 +1,109 @@
+{
+ "formato": "carrossel",
+ "tema": "escuro",
+ "saida": "media/2027-01-01/carrossel-teto-mei",
+ "slides": [
+  {
+   "layout": "capa",
+   "imagem": "img01-topo.png",
+   "selo": "Vale a partir\nde hoje",
+   "titulo": "O MEI pode vender mais. ==Você dá conta?==",
+   "texto": "O teto subiu. **Falta saber quem responde.**"
+  },
+  {
+   "layout": "numero",
+   "kicker": "Teto do MEI em 2027",
+   "numero": "110 mil",
+   "titulo": "reais por ano. ==Era 81 mil.==",
+   "texto": "É o limite de faturamento do ano inteiro, valendo desde hoje, 1º de janeiro.\n**Fonte: Lei Complementar 238/2026.**"
+  },
+  {
+   "layout": "lista",
+   "tema": "claro",
+   "kicker": "Faz a conta",
+   "titulo": "Quanto isso dá ==em vendas?==",
+   "numerada": true,
+   "itens": [
+    "**R$ 29 mil** a mais no ano",
+    "Uns **R$ 2.417** a mais por mês",
+    "Com venda média de R$ 150: **umas 16 vendas a mais por mês**"
+   ],
+   "texto": "É só um exemplo. Troca os R$ 150 pela **sua** venda média."
+  },
+  {
+   "layout": "frase",
+   "imagem": "img02.png",
+   "notificacoes": [
+    {
+     "app": "WhatsApp",
+     "hora": "10:14",
+     "nome": "Joana",
+     "texto": "Você faz barra de vestido?"
+    },
+    {
+     "app": "WhatsApp",
+     "hora": "10:31",
+     "nome": "Marcos",
+     "texto": "Fica pronto até sexta?"
+    },
+    {
+     "app": "WhatsApp",
+     "hora": "11:02",
+     "nome": "Bete",
+     "texto": "Oi, conseguiu ver meu orçamento?"
+    }
+   ],
+   "titulo": "16 vendas não são ==16 conversas==",
+   "texto": "Tem quem só pergunta, quem pede prazo e quem some. **E você está com as mãos ocupadas.**"
+  },
+  {
+   "layout": "lista",
+   "tema": "escuro",
+   "kicker": "Antes de vender mais",
+   "titulo": "Responde ==essas três==",
+   "numerada": true,
+   "itens": [
+    "Quem atende enquanto **você trabalha?**",
+    "Onde fica anotado **o que foi combinado?**",
+    "Quem chama de volta **quem sumiu?**"
+   ],
+   "texto": "Se a resposta das três é “eu, quando dá”, **começa por aí.**"
+  },
+  {
+   "layout": "frase",
+   "imagem": "img03-topo.png",
+   "kicker": "Dever de casa",
+   "titulo": "Conta uma semana ==de conversas==",
+   "texto": "Quantas chegaram? Quantas compraram? Quantas ficaram sem resposta?\n**Começa pelas últimas: elas já te procuraram.**"
+  },
+  {
+   "layout": "comparacao",
+   "tema": "claro",
+   "kicker": "No WavooAI",
+   "titulo": "Crescer sem ==perder conversa==",
+   "antes": {
+    "titulo": "Só no celular",
+    "itens": [
+     "Uma pessoa vê as mensagens",
+     "O combinado fica na memória",
+     "Ninguém sabe quem responde"
+    ]
+   },
+   "depois": {
+    "titulo": "No WavooAI",
+    "itens": [
+     "Você e quem te ajuda na mesma caixa de entrada",
+     "Histórico completo da conversa",
+     "Um responsável por conversa"
+    ]
+   },
+   "texto": "A partir do plano Grow, com 3 usuários. **15 dias de garantia na primeira contratação.**"
+  },
+  {
+   "layout": "cta",
+   "imagem": "img04-topo.png",
+   "titulo": "Salva pra fazer ==a sua conta==",
+   "texto": "29 mil ÷ 12 ÷ sua venda média.\n**O resultado é quantas vendas a mais por mês cabem no novo teto.**"
+  }
+ ]
+}
