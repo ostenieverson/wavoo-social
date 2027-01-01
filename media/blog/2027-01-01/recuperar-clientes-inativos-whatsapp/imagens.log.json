@@ -3,5 +3,10 @@
   "status": "ok",
   "modelo": "gpt-image-2",
   "segundos": 13
+ },
+ "capa2.png": {
+  "status": "ok",
+  "modelo": "gpt-image-2",
+  "segundos": 15
  }
 }
