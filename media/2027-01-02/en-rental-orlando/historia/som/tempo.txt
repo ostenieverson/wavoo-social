@@ -1,0 +1,20 @@
+duracao 41.5 s -> no plano.py use NQ=1268
+  q0-58 You have a minivan sitting empty.
+  q67-115 And a family looking for one.
+  q132-201 Sofia runs a car rental near the Orlando airport.
+  q214-276 She's at the counter, her team is washing cars,
+  q283-339 and the messages keep piling up.
+  q353-410 WhatsApp. Instagram. Messenger.
+  q434-499 The Carters land on Friday. Family of five.
+  q510-591 They ask: "Do you have a minivan? And a car seat?"
+  q609-652 Everyone on the team sees it.
+  q664-710 Everyone thinks someone else replied.
+  q725-750 Nobody did.
+  q760-805 So the Carters book somewhere else,
+  q805-871 and the minivan sits all weekend.
+  q897-993 With WavooAI, every message lands in one inbox,
+  q1002-1035 with one person in charge.
+  q1051-1101 No more "I thought you had it."
+  q1114-1189 Parked cars don't make money. Fast replies do.
+  q1204-1233 Follow @wavoo.ai
+  You@0 have@12 a@19 minivan@22 sitting@36 empty.@48 And@67 a@73 family@77 looking@87 for@102 one.@108 Sofia@132 runs@140 a@153 car@157 rental@162 near@169 the@175 Orlando@178 airport.@187 She's@214 at@223 the@226 counter,@229 her@245 team@248 is@257 washing@259 cars,@266 and@283 the@289 messages@293 keep@306 piling@318 up.@331 WhatsApp.@353 Instagram.@376 Messenger.@404 The@434 Carters@436 land@447 on@453 Friday.@459 Family@481 of@487 five.@491 They@510 ask:@516 "Do@537 you@541 have@544 a@549 minivan?@551 And@573 a@578 car@581 seat?"@584 Everyone@609 on@625 the@633 team@634 sees@642 it.@648 Everyone@664 thinks@675 someone@685 else@694 replied.@701 Nobody@725 did.@739 So@760 the@765 Carters@768 book@780 somewhere@787 else,@795 and@805 the@817 minivan@821 sits@836 all@847 weekend.@860 With@897 WavooAI,@901 every@939 message@946 lands@955 in@966 one@973 inbox,@981 with@1002 one@1006 person@1014 in@1023 charge.@1029 No@1051 more@1054 "I@1062 thought@1074 you@1083 had@1090 it."@1097 Parked@1114 cars@1125 don't@1130 make@1139 money.@1143 Fast@1164 replies@1168 do.@1181 Follow@1204 @wavoo.ai@1212

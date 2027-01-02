@@ -1,0 +1,18 @@
+duracao 39.2 s -> no plano.py use NQ=1200
+  q0-79 Your next buyer just messaged you. You're asleep.
+  q99-186 It's Saturday night in Orlando. Ray's car lot is closed.
+  q202-241 Ashley needs a car by Monday.
+  q258-327 She asks: "Is the white SUV still available?"
+  q348-372 Nobody answers.
+  q388-461 So she messages the next dealer. And the next one.
+  q480-566 Monday morning, Ray writes back: "Yes! Come on by!"
+  q583-594 Too late.
+  q609-685 Ashley drives past his lot in another dealer's SUV.
+  q703-738 Ray didn't lose on price.
+  q748-786 He lost on response time.
+  q786-924 With WavooAI, the AI replies right away, even on a Saturday night,
+  q933-976 then hands the buyer over to Ray.
+  q995-1079 Now Monday starts with a handshake, not an apology.
+  q1095-1128 Speed sells cars.
+  q1139-1167 Follow @wavoo.ai
+  Your@0 next@7 buyer@16 just@25 messaged@36 you.@50 You're@66 asleep.@70 It's@99 Saturday@106 night@114 in@124 Orlando.@129 Ray's@157 car@164 lot@169 is@174 closed.@178 Ashley@202 needs@212 a@221 car@225 by@229 Monday.@234 She@258 asks:@262 "Is@286 the@289 white@293 SUV@298 still@308 available?"@319 Nobody@348 answers.@360 So@388 she@394 messages@399 the@410 next@417 dealer.@423 And@444 the@446 next@450 one.@456 Monday@480 morning,@487 Ray@510 writes@513 back:@520 "Yes!@538 Come@553 on@556 by!"@560 Too@583 late.@587 Ashley@609 drives@619 past@628 his@637 lot@645 in@651 another@656 dealer's@664 SUV.@676 Ray@703 didn't@713 lose@721 on@726 price.@731 He@748 lost@753 on@759 response@766 time.@772 With@786 WavooAI,@805 the@841 AI@844 replies@851 right@865 away,@876 even@892 on@898 a@904 Saturday@907 night,@914 then@933 hands@940 the@949 buyer@953 over@960 to@966 Ray.@971 Now@995 Monday@1005 starts@1022 with@1032 a@1039 handshake,@1042 not@1063 an@1066 apology.@1069 Speed@1095 sells@1105 cars.@1117 Follow@1139 @wavoo.ai@1149
