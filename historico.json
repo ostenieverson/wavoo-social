@@ -1659,6 +1659,45 @@
    "pasta": "media/2027-01-01/stories",
    "horario": "20:00",
    "postiz_id": "cmycu1vec000x1m87ymu0oa1y"
+  },
+  {
+   "data": "2027-01-02",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2027-01-02/stories",
+   "tema": "Dica com chat: rolar o WhatsApp até dezembro e chamar 3 clientes que ficaram de responder (Camila, sofá, ilustrativo). Home não lida nesta execução (acesso pediu permissão); stories não citam plano nem preço",
+   "gancho": "Rola seu WhatsApp até dezembro.",
+   "cta": null,
+   "horario": "09:00",
+   "postiz_id": "cmye96kjw00131m8771frkmjg"
+  },
+  {
+   "data": "2027-01-02",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2027-01-02/stories",
+   "tema": "Pergunta aberta do dia (3ª e última da semana)",
+   "gancho": "Qual foi a primeira mensagem de cliente em 2027?",
+   "cta": "responder",
+   "horario": "13:00",
+   "postiz_id": "cmye96kkd00141m87lxv32jee"
+  },
+  {
+   "data": "2027-01-02",
+   "status": "rascunho no Postiz",
+   "palavra_chave": null,
+   "formato": "story",
+   "pilar": "COMUNIDADE",
+   "pasta": "media/2027-01-02/stories",
+   "tema": "Repost do reel da Dona Sônia (escola de inglês)",
+   "gancho": "A matrícula sumiu no meio do Natal.",
+   "cta": "seguir",
+   "horario": "20:00",
+   "postiz_id": "cmye96kkw00151m87c7u9sx3g"
   }
  ]
 }
