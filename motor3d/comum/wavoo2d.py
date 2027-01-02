@@ -118,12 +118,12 @@ def painel(Q,q,q0,q1,titulo_,linhas,rodape=None,y=205):
             w=larg(va,34,'Bold'); X=x+W-50+d; c.drawPath(ret(X-w-84,yy+48,X,yy+108,30),FF('#22B866',a)); c.drawPath(pol([(X-w-60,yy+78),(X-w-51,yy+88),(X-w-35,yy+67)],False),S(6,'#FFFFFF',a)); txt(c,va,X-22,yy+90,34,'#FFFFFF','Bold',1.,a); txt(c,et,X-10,yy+36,24,'#3E5488','SemiBold',1.,a)
         rodape and txt(c,rodape,540,y+A-32,34,'#3E5488','SemiBold',.5); c.restore()
     Q.pinta(fn,alfa=min(1,(q1-q)/5))
-def fecho(Q,q,q0,l1,l2,q2=None,qs=None,t1=84,t2=92):
+def fecho(Q,q,q0,l1,l2,q2=None,qs=None,t1=84,t2=92,segue='Segue o @wavoo.ai'):
     """cena final: frase-tese em duas linhas e o cartao com a logo e Segue o @wavoo.ai. q0, q2 = quadros das linhas; qs = quadro do cartao"""
     q2=q2 or q0+8; qs=qs or q0+30
     if q<q0: return
     def fn(c):
         for s,qe,y,t,cr in ((l1[0],q0,215,t1,'#FFFFFF'),(l1[1],q0+4,310,t1,'#FFFFFF'),(l2,q2,425,t2,'#FFD23E')):
             if s and q>=qe: k=salta(q-qe,.9,.36,.48); c.save(); c.translate(540,y); c.scale(k,k); letra(c,s,0,0,t,cr,larg=980); c.restore()
-        if q>=qs: k=salta(q-qs,1.,.36,.46); c.save(); c.translate(540,605); c.scale(k,k); g=ret(-300,-92,300,92,46); c.drawPath(ret(-294,-78,306,108,46),bonecos.SOMB(.35,9)); c.drawPath(g,S(12)); c.drawPath(g,FF('#FFFFFF')); logo(c,'wavoo-logo-marinho.png',-125,-64,250); txt(c,'Segue o @wavoo.ai',0,62,42,'#14203F','Bold',.5); c.restore()
+        if q>=qs: k=salta(q-qs,1.,.36,.46); c.save(); c.translate(540,605); c.scale(k,k); g=ret(-300,-92,300,92,46); c.drawPath(ret(-294,-78,306,108,46),bonecos.SOMB(.35,9)); c.drawPath(g,S(12)); c.drawPath(g,FF('#FFFFFF')); logo(c,'wavoo-logo-marinho.png',-125,-64,250); txt(c,segue,0,62,42,'#14203F','Bold',.5); c.restore()
     Q.pinta(fn)

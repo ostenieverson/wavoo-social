@@ -1,0 +1,12 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "idioma": "en-US",
+ "instrucoes": "Narrate in natural American English (General American accent), adult male voice, close and warm, like the narrator of a smart animated short talking straight to a small business owner. Energetic, quick pace, short pauses, punchy US business tone. Never a commercial announcer voice. Open like a secret: 'Your next buyer just messaged you' bright, 'You're asleep' dry. 'Nobody answers' flat. 'Too late' low. Turn confident and warm from 'With WavooAI'. 'Speed sells cars' is the punch line.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "Your next buyer just messaged you. You're asleep. It's Saturday night in Orlando. Ray's car lot is closed. Ashley needs a car by Monday. She asks: \"Is the white SUV still available?\" Nobody answers. So she messages the next dealer. And the next one. Monday morning, Ray writes back: \"Yes! Come on by!\" Too late. Ashley drives past his lot in another dealer's SUV. Ray didn't lose on price. He lost on response time. With WavooAI, the AI replies right away, even on a Saturday night, then hands the buyer over to Ray. Now Monday starts with a handshake, not an apology. Speed sells cars. Follow WavooAI."
+  }
+ ]
+}

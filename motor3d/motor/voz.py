@@ -4,13 +4,14 @@ import sys,os,json,subprocess,tempfile,numpy as np,soundfile as sf
 D=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[D]; from sint import *; import trata as TR, legendas as LG
 H,G=os.path.abspath(sys.argv[1]),os.path.abspath(sys.argv[2]); T=H+'/som'; os.makedirs(T,exist_ok=True)
 L=[c[2] if len(c)>2 else c[-1] for c in (l.rstrip('\n').split('\t') for l in open(H+'/roteiro.tsv',encoding='utf-8') if l.strip())]
+ID=open(H+'/idioma.txt').read().strip() if os.path.exists(H+'/idioma.txt') else 'pt'   # historia/idioma.txt = en para narração em inglês
 w=os.path.join(tempfile.mkdtemp(),'v.wav'); subprocess.run(['ffmpeg','-y','-loglevel','error','-i',G,'-ar',str(SR),'-ac','1',w],check=True); x,_=sf.read(w)
 def ouve(f):
     try:
         from faster_whisper import WhisperModel
-        s,_=WhisperModel(os.environ.get('WHISPER','small'),compute_type='int8').transcribe(__import__('scipy.signal',fromlist=['x']).resample_poly(sf.read(f)[0],16000//1000,SR//1000).astype(np.float32),language='pt',word_timestamps=True,initial_prompt=' '.join(L)[:600]); return [[a.start,a.end,a.word.strip()] for z in s for a in (z.words or [])]
+        s,_=WhisperModel(os.environ.get('WHISPER','small'),compute_type='int8').transcribe(__import__('scipy.signal',fromlist=['x']).resample_poly(sf.read(f)[0],16000//1000,SR//1000).astype(np.float32),language=ID,word_timestamps=True,initial_prompt=' '.join(L)[:600]); return [[a.start,a.end,a.word.strip()] for z in s for a in (z.words or [])]
     except ImportError: pass
-    d=os.path.dirname(f); subprocess.run(['mlx_whisper',f,'--model','mlx-community/whisper-large-v3-turbo','--language','pt','--word-timestamps','True','--output-format','json','--output-dir',d,'--output-name','o','--verbose','False'],check=True,capture_output=True)
+    d=os.path.dirname(f); subprocess.run(['mlx_whisper',f,'--model','mlx-community/whisper-large-v3-turbo','--language',ID,'--word-timestamps','True','--output-format','json','--output-dir',d,'--output-name','o','--verbose','False'],check=True,capture_output=True)
     return [[a['start'],a['end'],a['word'].strip()] for z in json.load(open(d+'/o.json'))['segments'] for a in z['words']]
 try: W=ouve(w)
 except FileNotFoundError: sys.exit('Falta quem transcreva. Rode: pip install faster-whisper')

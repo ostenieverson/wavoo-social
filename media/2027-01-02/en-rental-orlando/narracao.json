@@ -1,0 +1,12 @@
+{
+ "provedor": "gemini",
+ "voz": "Charon",
+ "idioma": "en-US",
+ "instrucoes": "Narrate in natural American English (General American accent), adult male voice, close and warm, like the narrator of a smart animated short talking straight to a small business owner. Energetic, quick pace, short pauses, punchy US business tone. Never a commercial announcer voice. Open with a raised eyebrow. 'WhatsApp. Instagram. Messenger.' piling up fast. 'Nobody did' dry, with a beat before it. Turn confident and warm from 'With WavooAI'. 'Parked cars don't make money. Fast replies do.' is the punch line.",
+ "falas": [
+  {
+   "arquivo": "voz/narracao.mp3",
+   "texto": "You have a minivan sitting empty. And a family looking for one. Sofia runs a car rental near the Orlando airport. She's at the counter, her team is washing cars, and the messages keep piling up. WhatsApp. Instagram. Messenger. The Carters land on Friday. Family of five. They ask: \"Do you have a minivan? And a car seat?\" Everyone on the team sees it. Everyone thinks someone else replied. Nobody did. So the Carters book somewhere else, and the minivan sits all weekend. With WavooAI, every message lands in one inbox, with one person in charge. No more \"I thought you had it.\" Parked cars don't make money. Fast replies do. Follow WavooAI."
+  }
+ ]
+}
