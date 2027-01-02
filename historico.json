@@ -1713,6 +1713,32 @@
    "horario": "18:30",
    "status": "rascunho no Postiz",
    "postiz_id": "cmyeepgy700191m87e69g5jeq"
+  },
+  {
+   "data": "2027-01-02",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "revenda de carros usados (EN, Orlando)",
+   "tema": "Lead de sábado à noite sem resposta; Nexus AI responde e passa para o Ray",
+   "gancho": "Your next buyer just messaged you. You're asleep.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2027-01-02/en-dealer-orlando",
+   "status": "entrega manual (EN), fora do @wavoo.ai",
+   "postiz_id": null
+  },
+  {
+   "data": "2027-01-02",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "locadora de carros (EN, Orlando)",
+   "tema": "Mensagem que a equipe viu e ninguém respondeu; caixa única com responsável",
+   "gancho": "You have a minivan sitting empty. And a family looking for one.",
+   "palavra_chave": null,
+   "cta": "seguir",
+   "pasta": "media/2027-01-02/en-rental-orlando",
+   "status": "entrega manual (EN), fora do @wavoo.ai",
+   "postiz_id": null
   }
  ]
 }
