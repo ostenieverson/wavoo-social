@@ -1698,6 +1698,20 @@
    "cta": "seguir",
    "horario": "20:00",
    "postiz_id": "cmye96kkw00151m87c7u9sx3g"
+  },
+  {
+   "data": "2027-01-03",
+   "formato": "reel",
+   "formato_reel": "HISTÓRIA ANIMADA 3D",
+   "segmento": "pousada",
+   "tipo_gancho": "cena com horário",
+   "pilar": "ATRAIR",
+   "tema": "Dona Graça (pousada na praia, alta temporada) arruma quartos e limpa a piscina com o celular na recepção; a Fernanda pergunta às 9h12 se tem quarto e se aceita cachorro, ninguém responde até a noite e ela reserva em outra pousada. Virada: Nexus IA aprende as regras e responde na hora, chama a Graça para fechar (Scale/Elite). Personagens ilustrativos.",
+   "gancho": "Sete da manhã. A pousada está lotada. E o WhatsApp também.",
+   "cta": "seguir",
+   "pasta": "media/2027-01-03/reel-3d-reserva-pousada",
+   "horario": "18:30",
+   "status": "renderizando no PC"
   }
  ]
 }

@@ -49,9 +49,9 @@ def janela_mar(x,y,z,w,h,eixo_x=True,noite=False):
         else: caixa('jfv',(.07,.09,h+.1),(x+s*w/2,y-.03,z),fr,bis=.01); caixa('jfh',(w+.1,.09,.07),(x,y-.03,z+s*h/2),fr,bis=.01)
 # ------------------------------------------------------------ A, J : fachada da pousada na praia
 def fachada(manha=True):
-    if manha: mundo('ceu4_por',amb='#F0B890',forca=.95,chao='#F2C89A'); sol((.70,.50,-.35),2.6,'#FFC890',1.4)
+    if manha: mundo('ceu4_por',amb='#F0B890',forca=.95,chao='#F2C89A'); sol((.70,.50,-.35),2.4,'#FFD8B0',1.4)
     else: mundo('ceu4_dia',amb='#C8E4FF',forca=1.2,chao='#F2E4C8'); sol((.40,.55,-.70),3.8,'#FFF2D8',1.5)
-    ar=mtex('areiaP','areia',(.6,.6),alt='areia',fb=.3,rug=.95,esp=.05,tinta='#F6E2B8',cor_mul=1.1)
+    ar=liso('areiaP','#F4E4C4' if manha else '#F2DFB8',.95,.05)
     ret_('areia',-30,30,-16,6,0,ar); mar(14)
     pa=liso('faP',AQUA,.85,.1); br=liso('faB','#FFFFFF',.5); W0,W1,H_=-3.6,3.6,5.6
     caixa('casa',(W1-W0,3.4,H_),(0,4.0,H_/2),pa,bis=.02); caixa('cimo',(W1-W0+.3,3.6,.18),(0,4.0,H_+.05),br,bis=.03)
@@ -72,8 +72,7 @@ def fachada(manha=True):
     caixa('plac',(4.8,.16,.62),(0,2.18,5.0),liso('placP','#FFFFFF',.5),bis=.05); PC.letreiro('POUSADA MARÉ MANSA',(0,2.08,5.0),4.4,'#1E6FA8')
     # placa LOTADO pendurada ao lado da porta
     caixa('lot',(.95,.05,.42),(1.25,.50,2.15),liso('lotV','#E8322E',.5),bis=.03); PC.letreiro('LOTADO',(1.25,.46,2.15),.8,'#FFFFFF'); [tubo('lotF',[(1.25+s*.35,.50,2.36),(1.25+s*.20,.55,2.80)],.008,liso('fio','#2A3442'),4) for s in (-1,1)]
-    # rede na varanda, prancha de surfe, coqueiros e vasos
-    tubo('rede',[(-3.7,.9,2.0)]+[(-3.7+.62*i,.9,2.0-.55*math.sin(math.pi*i/4)) for i in range(1,4)]+[(-1.2,.9,2.0)],.16,liso('redeL','#F2B632',.9,.05),10)
+    # prancha de surfe, coqueiros e vasos
     v=vazio('prancha',(3.3,1.6,.22)); v.rotation_euler=(-.2,0,.2); V0,F0=ico(2); malha('pr',V0*[.28,.05,1.0]+[0,0,1.0],F0,liso('prA','#F0629A',.3,.6),liso=True,pai=v)
     for x,h,i,s in ((-5.2,4.6,.7,1),(5.4,5.0,-.7,2),(-7.6,4.0,.5,3),(8.0,4.4,-.5,4)): coqueiro(x,1.5+s*.6,h,i,s)
     for x in (-4.3,4.3): vaso((x,-.1,0),.28,.50,'#E8733A'); BB=Buque(); BB.ramo((x,-.1,.95),.48,14,'marga',('#FFFFFF','#F0629A'),.09,rg(int(x+20))); BB.fecha('flP%d'%int(x+9))
@@ -122,7 +121,7 @@ def guardasol_(x,y,c1,c2='#FFFFFF',h=2.4):
     o=malha('gsL',V,[(0,1+i,1+(i+1)%n) for i in range(n)],None,None,False,[(i//3)%2 for i in range(n)],mats=[liso('gsl'+c1,c1,.8,.1),liso('gsl'+c2,c2,.8,.1)]); o.location=(x,y,h-.3)
 def area_piscina():
     mundo('ceu4_dia',amb='#C8E4FF',forca=1.2,chao='#E8D8C0'); sol((.45,.55,-.68),3.8,'#FFF2D8',1.4)
-    x0,x1,y0,y1=-2.4,2.4,1.6,5.0; dk=mtex('deckP','tabuas',(.7,.7),fb=.2,rug=.7,esp=.2,tinta='#C89A68',cor_mul=1.25)
+    x0,x1,y0,y1=-2.4,2.4,1.6,5.0; dk=mtex('deckP','pranchas16',(.8,.8),fb=.1,rug=.6,esp=.3,tinta='#E8D0A8',cor_mul=1.2)
     for i,(a,b,c,d) in enumerate(((-9,9,-7,y0-.3),(-9,9,y1+.3,8),(-9,x0-.3,y0-.3,y1+.3),(x1+.3,9,y0-.3,y1+.3))): ret_('dk%d'%i,a,b,c,d,0,dk)
     piscina_(x0,x1,y0,y1)
     # fundos da pousada: parede água-marinha com janelas e varal de toalhas
@@ -132,7 +131,6 @@ def area_piscina():
     for i,c in enumerate(('#F0629A','#FFFFFF','#2A9AD8','#F2B632','#FFFFFF')): caixa('tv',(.42,.02,.62),(-6.0+i*1.15,7.6,1.62),liso('tv'+c,c,.9,.05),bis=.01)
     espreg(-3.6,1.0,'#2A9AD8',.2); espreg(-3.6,3.0,'#F08A24',.2); espreg(3.7,1.6,'#2A9AD8',-.2); guardasol_(-4.5,2.0,'#E8733A'); guardasol_(4.7,3.2,'#2A9AD8')
     for x,y,h,i,s in ((-6.8,6.0,4.6,.6,5),(6.6,6.4,5.0,-.6,6),(-8.5,3.0,4.2,.4,7)): coqueiro(x,y,h,i,s)
-    V0,F0=ico(2); malha('boia',V0*[.40,.40,.10]+[.9,3.6,-.07],F0,liso('boiaR','#F0629A',.3,.6),liso=True)
     for s in (0,.42): tubo('escP',[(x1-.9+s,y0-.32,.02),(x1-.9+s,y0-.32,.62),(x1-.9+s,y0-.16,.74),(x1-.9+s,y0+.02,.62),(x1-.9+s,y0+.04,-.5)],.025,cromo(),10)
     caixa('mesinha',(.5,.5,.45),(-2.9,-.2,.23),MAD('#C8925A',1.5),bis=.02); cil('suco',.05,.16,(-2.9,-.2,.53),liso('suco','#F2A81E',.2,.6),n=16)
 def C(): area_piscina()
@@ -170,7 +168,7 @@ def recepcao(hora='manha'):
     vaso((3.7,.6,0),.26,.48,'#E8733A'); BB=Buque(); BB.folhas((3.7,.6,.85),.55,40,rg(13),'#2F8A3E',.34,.8); BB.fecha('plR')
     if not noite and hora!='tarde': cil('vdec',.12,.25,(-1.0,1.15,1.09),liso('vdA','#2A9AD8',.2,.6),n=18); BB=Buque(); BB.ramo((-1.0,1.15,1.30),.18,7,'marga',('#F0629A','#FFFFFF'),.06,rg(8)); BB.fecha('flR')
 def cel_balcao(cor='#8AF0B8',forca=2.4):
-    v=vazio('cel',(-.25,1.05,.965)); v.rotation_euler=(0,0,.25); caixa('cel',(.16,.30,.02),(0,0,0),liso('celP','#10141E',.3),pai=v,bis=.02); caixa('celT',(.14,.27,.01),(0,0,.012),mat('celT'+cor,cor,emi=forca),pai=v,bis=.004); luz((-.25,1.0,1.2),10,cor,.08,True)
+    v=vazio('cel',(-.25,1.05,.965)); v.rotation_euler=(0,0,.25); caixa('cel',(.24,.46,.025),(0,0,0),liso('celP','#10141E',.3),pai=v,bis=.03); caixa('celT',(.21,.42,.01),(0,0,.016),mat('celT'+cor,cor,emi=forca),pai=v,bis=.004); luz((-.25,1.0,1.2),22,cor,.08,True)
 def D(): recepcao('manha'); cel_balcao()
 def F(): recepcao('tarde'); cel_balcao('#D8FFE8',1.6)
 def H(): recepcao('noite')
@@ -178,10 +176,10 @@ def H(): recepcao('noite')
 def E():
     mundo('ceu4_dia',amb='#D0E0FF',forca=1.15,chao='#C8D0DC'); sol((.40,.55,-.70),3.4,'#FFF2DA',1.6)
     ret_('piso',-4,4,-6,2.6,0,mtex('pisoV','xadrez',(.45,.45),fb=.05,rug=.4,esp=.45,tinta='#E8E2DA',cor_mul=1.1))
-    caixa('laje',(8,8.6,.3),(0,-1.7,-.15),liso('laje','#F4F0EA',.8),bis=.02)
+    caixa('laje',(8,8.6,.3),(0,-1.7,-.17),liso('laje','#F4F0EA',.8),bis=.02)
     # parede do apartamento à esquerda com porta de vidro
     caixa('pap',(.2,8.6,3.2),(-3.0,-1.7,1.6),liso('papV','#F6D8C8',.85,.1),bis=0); caixa('pvid',(.05,1.6,2.2),(-2.88,.2,1.1),mtex('vidV','vidraca',(1,1),fb=.1,rug=.08,esp=.9,tinta='#B8D8F0'),bis=.01)
-    caixa('tetoV',(8,8.6,.2),(0,-1.7,3.3),liso('tetoV','#FFFFFF',.9),bis=0)
+    tv=caixa('tetoV',(8,1.2,.2),(0,2.2,3.3),liso('tetoV','#FFFFFF',.9),bis=0); tv.visible_shadow=False
     # guarda-corpo de vidro com corrimão
     caixa('gvid',(8,.04,1.05),(0,2.55,.55),mat('gvid','#CFE8F4',rug=.05,esp=.9),bis=0); caixa('gcor',(8,.10,.06),(0,2.55,1.10),cromo(),bis=.01)
     # prédios da cidade ao fundo
@@ -199,7 +197,7 @@ def E():
 # ------------------------------------------------------------ G : outra pousada, casa amarela de telhado vermelho
 def G():
     mundo('ceu4_dia',amb='#C8E4FF',forca=1.2,chao='#F2E4C8'); sol((-.45,.50,-.72),3.8,'#FFF2D8',1.5)
-    ret_('areiaG',-30,30,-16,12,0,mtex('areiaG','areia',(.6,.6),alt='areia',fb=.3,rug=.95,esp=.05,tinta='#F2DCB0',cor_mul=1.1)); mar(16,'#2A9AD8')
+    ret_('areiaG',-30,30,-16,12,0,liso('areiaG','#F2DFB8',.95,.05)); mar(16,'#2A9AD8')
     am=liso('amG','#F6CF5A',.85,.1); br=liso('brG','#FFFFFF',.5); W=9.0; Hc=3.0
     caixa('casaG',(W,3.2,Hc),(0,4.4,Hc/2),am,bis=.02)
     tl=liso('telha','#C8502E',.7,.2); caixa('telh',(W+.8,4.2,.12),(0,4.4,Hc+.55),tl,bis=.02)
