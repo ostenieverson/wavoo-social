@@ -1,0 +1,19 @@
+duracao 39.5 s -> no plano.py use NQ=1209
+  q0-105 Sete da manhã. A pousada da Dona Graça está lotada.
+  q118-150 E o WhatsApp também.
+  q169-198 Ela arruma os quartos,
+  q205-228 limpa a piscina,
+  q238-284 e o celular fica na recepção.
+  q302-323 A Fernanda pergunta:
+  q343-402 "Tem quarto no sábado? Aceita cachorro?"
+  q422-519 Dez horas. Meio-dia. Três da tarde.
+  q539-568 Ninguém responde.
+  q583-634 A Fernanda reserva em outra pousada.
+  q655-724 À noite, a Graça responde: "Temos sim!"
+  q744-763 Tarde demais.
+  q782-886 No WavooAI, a Nexus IA aprende as regras da pousada
+  q886-1000 e responde na hora: pet, café, horário de entrada.
+  q1020-1068 Na hora de fechar, chama a Graça.
+  q1084-1128 Cliente de férias não espera.
+  q1146-1176 Segue o @wavoo.ai
+  Sete@0 da@21 manhã.@27 A@45 pousada@49 da@61 Dona@65 Graça@72 está@81 lotada.@86 E@118 o@127 WhatsApp@130 também.@139 Ela@169 arruma@174 os@181 quartos,@186 limpa@205 a@214 piscina,@219 e@238 o@239 celular@241 fica@251 na@260 recepção.@265 A@302 Fernanda@306 pergunta:@314 "Tem@343 quarto@347 no@354 sábado?@359 Aceita@381 cachorro?"@390 Dez@422 horas.@433 Meio-dia.@460 Três@498 da@505 tarde.@509 Ninguém@539 responde.@549 A@583 Fernanda@586 reserva@597 em@610 outra@613 pousada.@620 À@655 noite,@659 a@676 Graça@678 responde:@685 "Temos@709 sim!"@717 Tarde@744 demais.@754 No@782 WavooAI,@793 a@820 Nexus@825 IA@834 aprende@844 as@857 regras@860 da@871 pousada@873 e@886 responde@897 na@911 hora:@914 pet,@936 café,@954 horário@977 de@987 entrada.@991 Na@1020 hora@1023 de@1027 fechar,@1032 chama@1049 a@1056 Graça.@1059 Cliente@1084 de@1097 férias@1102 não@1114 espera.@1118 Segue@1146 o@1159 @wavoo.ai@1162
