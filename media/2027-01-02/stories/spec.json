@@ -1,0 +1,35 @@
+{
+ "formato": "story",
+ "tema": "escuro",
+ "saida": "media/2027-01-02/stories",
+ "slides": [
+  {
+   "layout": "chat",
+   "tema": "claro",
+   "kicker": "Dica de sábado",
+   "titulo": "Rola seu WhatsApp ==até dezembro.==",
+   "contato": "Camila (sofá)",
+   "status_contato": "online",
+   "mensagens": [
+    {"de": "cliente", "texto": "Vou medir a sala e te falo!", "hora": "18/12"},
+    {"de": "empresa", "texto": "Oi, Camila! Feliz ano novo. Conseguiu medir a sala? Se quiser, me manda a medida que eu vejo se o sofá cabe.", "hora": "09:02"},
+    {"de": "cliente", "texto": "Nossa, esqueci total! São 3,20 m", "hora": "09:10"}
+   ],
+   "texto": "Tem gente lá embaixo esperando só um oi. **Chama três hoje.**"
+  },
+  {
+   "layout": "frase",
+   "tema": "azul",
+   "kicker": "Curiosidade minha",
+   "titulo": "Qual foi a ==primeira mensagem== de cliente em 2027?",
+   "texto": "Aposto que teve um “já voltaram?” no meio da ressaca. 😂 Me conta a sua."
+  },
+  {
+   "layout": "frase",
+   "imagem": "fundo-reel.png",
+   "kicker": "Reel de hoje",
+   "titulo": "A matrícula sumiu ==no meio do Natal.==",
+   "texto": "“Vou ver com meu marido”, e ninguém perguntou de novo.\n**Segue o perfil: todo dia tem uma história de quem vende no WhatsApp.**"
+  }
+ ]
+}
